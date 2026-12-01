@@ -1,0 +1,445 @@
+seq_id,area,true,predicted,confidence,verdict
+SEQ75167,Missouri,mouflon,mouflon,0.6149,known
+SEQ75184,Missouri,european_hare,european_hare,0.9472,known
+SEQ75186,Missouri,mouflon,mouflon,0.9592,known
+SEQ75207,Missouri,european_hare,european_hare,0.9868,known
+SEQ75211,Missouri,red_fox,red_fox,0.9566,known
+SEQ75218,Missouri,european_hare,european_hare,0.9642,known
+SEQ75225,Missouri,red_fox,red_fox,0.9151,known
+SEQ75233,Missouri,red_fox,red_fox,0.5008,known
+SEQ75458,Missouri,mouflon,mouflon,0.957,known
+SEQ75459,Missouri,red_deer,red_deer,0.923,known
+SEQ75481,Missouri,red_squirrel,red_squirrel,0.8953,known
+SEQ75530,Missouri,common_opossum,common_opossum,0.7175,known
+SEQ75593,Missouri,red_squirrel,red_squirrel,0.9547,known
+SEQ75637,Missouri,bird_spec,wild_turkey,0.1799,unsure
+SEQ75665,Missouri,mouflon,mouflon,0.9207,known
+SEQ75738,Missouri,common_opossum,common_opossum,0.9662,known
+SEQ75740,Missouri,common_opossum,common_opossum,0.9412,known
+SEQ75804,Missouri,white_tailed_deer,red_squirrel,0.2719,unsure
+SEQ75848,Missouri,common_opossum,common_opossum,0.6372,known
+SEQ75859,Missouri,great_tinamou,great_tinamou,0.9751,known
+SEQ75930,Missouri,common_opossum,common_opossum,0.9725,known
+SEQ75977,Missouri,great_tinamou,great_tinamou,0.9495,known
+SEQ76011,Missouri,roe_deer,mouflon,0.6803,known
+SEQ76152,Missouri,common_opossum,common_opossum,0.5783,known
+SEQ76166,Missouri,spiny_rat,spiny_rat,0.9451,known
+SEQ76275,Missouri,red_deer,red_deer,0.948,known
+SEQ76336,Missouri,red_fox,wild_boar,0.8978,known
+SEQ76359,Missouri,wild_boar,wild_boar,0.9823,known
+SEQ76362,Missouri,wild_boar,wild_boar,0.9514,known
+SEQ76388,Missouri,european_hare,european_hare,0.4909,known
+SEQ76417,Missouri,wild_boar,wild_boar,0.3641,empty
+SEQ76499,Missouri,wild_boar,wild_boar,0.7183,known
+SEQ76591,Missouri,red_fox,european_hare,0.4914,unsure
+SEQ76593,Missouri,wild_boar,wild_boar,0.8663,known
+SEQ76704,Missouri,red_deer,red_deer,0.7417,known
+SEQ76723,Missouri,roe_deer,roe_deer,0.9328,known
+SEQ76755,Missouri,roe_deer,roe_deer,0.9467,known
+SEQ76766,Missouri,red_fox,roe_deer,0.6507,known
+SEQ76841,Missouri,roe_deer,roe_deer,0.9767,known
+SEQ76865,Missouri,red_deer,red_deer,0.408,unsure
+SEQ76887,Missouri,european_hare,european_hare,0.7229,known
+SEQ76919,Missouri,mouflon,red_deer,0.4115,unsure
+SEQ76941,Missouri,roe_deer,roe_deer,0.4988,unsure
+SEQ76952,Missouri,red_deer,red_deer,0.8721,known
+SEQ77022,Missouri,red_deer,red_deer,0.513,unsure
+SEQ77062,Missouri,wild_boar,red_fox,0.5489,unsure
+SEQ77082,Missouri,red_deer,red_deer,0.9749,known
+SEQ77101,Missouri,red_deer,red_deer,0.9515,known
+SEQ77111,Missouri,european_hare,european_hare,0.9055,known
+SEQ77231,Missouri,red_deer,red_deer,0.9359,known
+SEQ77232,Missouri,mouflon,mouflon,0.7276,known
+SEQ77275,Missouri,red_fox,red_fox,0.9025,known
+SEQ77282,Missouri,mouflon,mouflon,0.5555,known
+SEQ77299,Missouri,european_hare,european_hare,0.9831,known
+SEQ77308,Missouri,mouflon,mouflon,0.9356,known
+SEQ77334,Missouri,european_hare,european_hare,0.973,known
+SEQ77339,Missouri,european_hare,mouflon,0.2374,unsure
+SEQ77419,Missouri,roe_deer,roe_deer,0.4211,unsure
+SEQ77464,Missouri,mouflon,mouflon,0.9665,known
+SEQ77501,Missouri,wood_mouse,wood_mouse,0.9502,known
+SEQ77503,Missouri,wood_mouse,wood_mouse,0.9481,known
+SEQ77593,Missouri,wood_mouse,wood_mouse,0.9352,known
+SEQ77623,Missouri,wood_mouse,wood_mouse,0.9697,known
+SEQ77636,Missouri,wood_mouse,wood_mouse,0.9467,known
+SEQ77640,Missouri,wood_mouse,wood_mouse,0.9539,known
+SEQ77695,Missouri,wood_mouse,wood_mouse,0.9147,known
+SEQ77705,Missouri,wood_mouse,wood_mouse,0.8866,known
+SEQ77707,Missouri,wood_mouse,wood_mouse,0.8846,known
+SEQ77717,Missouri,wood_mouse,wood_mouse,0.9339,known
+SEQ78223,Missouri,wood_mouse,wood_mouse,0.9486,known
+SEQ78226,Missouri,wood_mouse,wood_mouse,0.9191,empty
+SEQ78243,Missouri,wood_mouse,wood_mouse,0.9349,known
+SEQ78247,Missouri,wood_mouse,wood_mouse,0.9517,known
+SEQ78249,Missouri,wood_mouse,wood_mouse,0.9344,known
+SEQ79595,Missouri,coiban_agouti,agouti,0.143,unsure
+SEQ79598,Missouri,coiban_agouti,coiban_agouti,0.954,empty
+SEQ79682,Missouri,european_hare,european_hare,0.6694,unsure
+SEQ79690,Missouri,mouflon,mouflon,0.4171,unsure
+SEQ79764,Missouri,roe_deer,roe_deer,0.9064,known
+SEQ79773,Missouri,wild_boar,wild_boar,0.8116,known
+SEQ79832,Missouri,roe_deer,wild_boar,0.6689,known
+SEQ79854,Missouri,red_fox,red_fox,0.9765,known
+SEQ79862,Missouri,red_fox,red_fox,0.9749,known
+SEQ79864,Missouri,wild_boar,wild_boar,0.5489,unsure
+SEQ79905,Missouri,roe_deer,roe_deer,0.8967,known
+SEQ79954,Missouri,roe_deer,roe_deer,0.9291,known
+SEQ80045,Missouri,bird_spec,bird_spec,0.9774,known
+SEQ80079,Missouri,bird_spec,bird_spec,0.9854,known
+SEQ80085,Missouri,bird_spec,bird_spec,0.9624,known
+SEQ80113,Missouri,coiban_agouti,coiban_agouti,0.8924,known
+SEQ80116,Missouri,bird_spec,bird_spec,0.8493,known
+SEQ80135,Missouri,red_deer,red_deer,0.9406,known
+SEQ80136,Missouri,roe_deer,roe_deer,0.9688,known
+SEQ80226,Missouri,wild_boar,wild_boar,0.9802,known
+SEQ80239,Missouri,roe_deer,roe_deer,0.9299,known
+SEQ80309,Missouri,red_deer,roe_deer,0.8029,known
+SEQ80320,Missouri,wild_boar,wild_boar,0.972,known
+SEQ80331,Missouri,wild_boar,wild_boar,0.9167,known
+SEQ80373,Missouri,roe_deer,red_deer,0.6825,known
+SEQ80376,Missouri,roe_deer,roe_deer,0.9777,known
+SEQ80424,Missouri,red_deer,red_deer,0.9792,known
+SEQ80435,Missouri,red_deer,roe_deer,0.6389,known
+SEQ80463,Missouri,red_deer,red_deer,0.8584,known
+SEQ80544,Missouri,coiban_agouti,bird_spec,0.4157,unsure
+SEQ80619,Missouri,red_deer,red_deer,0.947,known
+SEQ80788,Missouri,mouflon,mouflon,0.938,known
+SEQ80810,Missouri,european_hare,european_hare,0.9952,known
+SEQ80904,Missouri,white-nosed_coati,white-nosed_coati,0.9541,known
+SEQ80930,Missouri,common_opossum,spiny_rat,0.6622,known
+SEQ80932,Missouri,white-nosed_coati,white-nosed_coati,0.6988,known
+SEQ80977,Missouri,spiny_rat,spiny_rat,0.6615,known
+SEQ81008,Missouri,spiny_rat,spiny_rat,0.6057,known
+SEQ81026,Missouri,bird_spec,bird_spec,0.4865,known
+SEQ81055,Missouri,european_hare,european_hare,0.8836,known
+SEQ81066,Missouri,european_hare,european_hare,0.7866,known
+SEQ81296,Missouri,red_fox,red_fox,0.7697,known
+SEQ81303,Missouri,mouflon,mouflon,0.6151,known
+SEQ81374,Missouri,mouflon,red_deer,0.8351,known
+SEQ81383,Missouri,common_opossum,common_opossum,0.3487,unsure
+SEQ81437,Missouri,mouflon,mouflon,0.9469,known
+SEQ81467,Missouri,white_tailed_deer,red_squirrel,0.4953,unsure
+SEQ81481,Missouri,red_squirrel,red_squirrel,0.9162,known
+SEQ81484,Missouri,red_squirrel,red_squirrel,0.9824,known
+SEQ81492,Missouri,wild_boar,roe_deer,0.607,known
+SEQ81507,Missouri,agouti,agouti,0.9235,known
+SEQ81565,Missouri,ocelot,ocelot,0.9833,known
+SEQ81643,Missouri,great_tinamou,great_tinamou,0.9613,known
+SEQ81682,Missouri,mouflon,mouflon,0.9588,known
+SEQ81692,Missouri,roe_deer,red_deer,0.7319,known
+SEQ81782,Missouri,agouti,agouti,0.5985,unsure
+SEQ81847,Missouri,agouti,agouti,0.5606,unsure
+SEQ81978,Missouri,common_opossum,common_opossum,0.9502,known
+SEQ82023,Missouri,great_tinamou,great_tinamou,0.9544,known
+SEQ82236,Missouri,coiban_agouti,coiban_agouti,0.9374,known
+SEQ82282,Missouri,coiban_agouti,coiban_agouti,0.9785,known
+SEQ82288,Missouri,coiban_agouti,coiban_agouti,0.9491,known
+SEQ82303,Missouri,coiban_agouti,coiban_agouti,0.9413,known
+SEQ82359,Missouri,agouti,agouti,0.6745,unsure
+SEQ82453,Missouri,red_squirrel,red_squirrel,0.9875,known
+SEQ82496,Missouri,common_opossum,common_opossum,0.9354,known
+SEQ82521,Missouri,great_tinamou,spiny_rat,0.4814,known
+SEQ82560,Missouri,agouti,agouti,0.4751,unsure
+SEQ82649,Missouri,great_tinamou,great_tinamou,0.9191,known
+SEQ82650,Missouri,great_tinamou,great_tinamou,0.9628,known
+SEQ82799,Missouri,coiban_agouti,coiban_agouti,0.9792,known
+SEQ82806,Missouri,coiban_agouti,coiban_agouti,0.9818,known
+SEQ82837,Missouri,coiban_agouti,coiban_agouti,0.979,known
+SEQ82875,Missouri,coiban_agouti,coiban_agouti,0.9702,known
+SEQ82916,Missouri,coiban_agouti,coiban_agouti,0.9681,known
+SEQ82950,Missouri,coiban_agouti,coiban_agouti,0.91,known
+SEQ83118,Missouri,coiban_agouti,coiban_agouti,0.9554,known
+SEQ83238,Missouri,wild_boar,wild_boar,0.3053,unsure
+SEQ83244,Missouri,wild_boar,wild_boar,0.9807,known
+SEQ83246,Missouri,wild_boar,wild_boar,0.9657,known
+SEQ83408,Missouri,common_opossum,common_opossum,0.9151,known
+SEQ83469,Missouri,spiny_rat,spiny_rat,0.982,known
+SEQ83470,Missouri,bird_spec,bird_spec,0.9865,known
+SEQ83516,Missouri,red_brocket_deer,white_tailed_deer,0.6631,known
+SEQ83536,Missouri,common_opossum,common_opossum,0.9159,known
+SEQ83586,Missouri,red_squirrel,red_squirrel,0.8833,known
+SEQ83661,Missouri,spiny_rat,spiny_rat,0.528,unsure
+SEQ84014,Missouri,ocelot,ocelot,0.9036,known
+SEQ84021,Missouri,red_squirrel,red_squirrel,0.9363,known
+SEQ84064,Missouri,red_squirrel,red_squirrel,0.7619,known
+SEQ84097,Missouri,ocelot,ocelot,0.9675,known
+SEQ84187,Missouri,ocelot,ocelot,0.9786,known
+SEQ84189,Missouri,bird_spec,great_tinamou,0.911,known
+SEQ84259,Missouri,white-nosed_coati,white-nosed_coati,0.977,known
+SEQ84355,Missouri,paca,paca,0.8855,known
+SEQ84513,Missouri,ocelot,ocelot,0.9695,known
+SEQ84571,Missouri,bird_spec,bird_spec,0.9661,known
+SEQ84592,Missouri,red_squirrel,red_squirrel,0.9935,known
+SEQ84624,Missouri,bird_spec,bird_spec,0.7572,known
+SEQ84931,Missouri,spiny_rat,spiny_rat,0.9768,known
+SEQ85023,Missouri,bird_spec,bird_spec,0.9764,known
+SEQ85156,Missouri,red_squirrel,red_squirrel,0.9705,known
+SEQ85159,Missouri,great_tinamou,bird_spec,0.9228,known
+SEQ85175,Missouri,great_tinamou,bird_spec,0.9047,known
+SEQ85318,Missouri,bird_spec,bird_spec,0.9911,known
+SEQ85334,Missouri,bird_spec,bird_spec,0.9852,known
+SEQ85360,Missouri,great_tinamou,great_tinamou,0.9618,known
+SEQ85606,Missouri,agouti,agouti,0.923,known
+SEQ85763,Missouri,collared_peccary,collared_peccary,0.7718,known
+SEQ85868,Missouri,paca,ocelot,0.2123,unsure
+SEQ86041,Missouri,red_brocket_deer,red_brocket_deer,0.9728,known
+SEQ86087,Missouri,red_brocket_deer,red_brocket_deer,0.9829,known
+SEQ86103,Missouri,collared_peccary,collared_peccary,0.7224,known
+SEQ86171,Missouri,ocelot,ocelot,0.958,known
+SEQ86243,Missouri,agouti,agouti,0.5749,unsure
+SEQ86253,Missouri,red_brocket_deer,red_brocket_deer,0.9841,known
+SEQ86325,Missouri,red_brocket_deer,red_brocket_deer,0.81,known
+SEQ86345,Missouri,agouti,agouti,0.9736,known
+SEQ86414,Missouri,red_brocket_deer,red_brocket_deer,0.4669,unsure
+SEQ86530,Missouri,red_brocket_deer,red_brocket_deer,0.9583,known
+SEQ86570,Missouri,ocelot,ocelot,0.9784,known
+SEQ86705,Missouri,ocelot,ocelot,0.9835,known
+SEQ86813,Missouri,red_brocket_deer,white_tailed_deer,0.5981,unsure
+SEQ86819,Missouri,spiny_rat,common_opossum,0.5401,unsure
+SEQ86880,Missouri,great_tinamou,great_tinamou,0.5254,unsure
+SEQ87141,Missouri,red_squirrel,red_squirrel,0.949,known
+SEQ87193,Missouri,spiny_rat,spiny_rat,0.96,known
+SEQ87237,Missouri,red_brocket_deer,white_tailed_deer,0.8478,known
+SEQ87276,Missouri,red_squirrel,red_squirrel,0.9612,known
+SEQ87320,Missouri,spiny_rat,spiny_rat,0.9077,known
+SEQ87365,Missouri,collared_peccary,collared_peccary,0.9625,known
+SEQ87387,Missouri,collared_peccary,collared_peccary,0.4967,unsure
+SEQ87423,Missouri,red_brocket_deer,red_brocket_deer,0.5768,unsure
+SEQ87445,Missouri,white-nosed_coati,white-nosed_coati,0.5773,known
+SEQ87455,Missouri,bird_spec,bird_spec,0.9641,known
+SEQ87489,Missouri,bird_spec,bird_spec,0.9748,known
+SEQ87521,Missouri,paca,paca,0.69,known
+SEQ87687,Missouri,collared_peccary,collared_peccary,0.9634,known
+SEQ87723,Missouri,white_tailed_deer,red_brocket_deer,0.5584,known
+SEQ87745,Missouri,white_tailed_deer,red_brocket_deer,0.5365,unsure
+SEQ87763,Missouri,white_tailed_deer,red_brocket_deer,0.4792,unsure
+SEQ87779,Missouri,white_tailed_deer,white_tailed_deer,0.6571,known
+SEQ87876,Missouri,white_tailed_deer,white_tailed_deer,0.8469,known
+SEQ87924,Missouri,red_brocket_deer,red_brocket_deer,0.8331,known
+SEQ87933,Missouri,red_brocket_deer,red_brocket_deer,0.9588,known
+SEQ87979,Missouri,red_brocket_deer,red_brocket_deer,0.9466,known
+SEQ87980,Missouri,collared_peccary,collared_peccary,0.8707,known
+SEQ88086,Missouri,white-nosed_coati,white-nosed_coati,0.9633,known
+SEQ88162,Missouri,spiny_rat,spiny_rat,0.9925,known
+SEQ88168,Missouri,paca,paca,0.9758,known
+SEQ88170,Missouri,ocelot,ocelot,0.9579,known
+SEQ88200,Missouri,collared_peccary,paca,0.5559,unsure
+SEQ88262,Missouri,paca,paca,0.972,known
+SEQ88464,Missouri,collared_peccary,collared_peccary,0.9776,known
+SEQ88494,Missouri,red_squirrel,red_squirrel,0.9437,known
+SEQ88507,Missouri,spiny_rat,spiny_rat,0.8381,known
+SEQ88547,Missouri,collared_peccary,paca,0.9054,known
+SEQ88615,Missouri,agouti,agouti,0.2903,unsure
+SEQ88676,Missouri,red_brocket_deer,red_brocket_deer,0.9301,known
+SEQ88679,Missouri,agouti,red_brocket_deer,0.8613,known
+SEQ88703,Missouri,red_brocket_deer,agouti,0.4534,unsure
+SEQ88765,Missouri,white-nosed_coati,white-nosed_coati,0.7715,known
+SEQ88823,Missouri,paca,paca,0.9743,known
+SEQ88866,Missouri,paca,paca,0.9216,known
+SEQ88895,Missouri,paca,paca,0.9806,known
+SEQ88933,Missouri,collared_peccary,spiny_rat,0.3081,unsure
+SEQ89013,Missouri,collared_peccary,collared_peccary,0.9794,known
+SEQ89087,Missouri,collared_peccary,collared_peccary,0.9752,known
+SEQ89141,Missouri,collared_peccary,collared_peccary,0.9817,known
+SEQ89679,Missouri,paca,collared_peccary,0.5212,known
+SEQ89741,Missouri,paca,paca,0.7538,known
+SEQ90041,Missouri,great_tinamou,great_tinamou,0.9581,known
+SEQ90156,Missouri,great_tinamou,great_tinamou,0.7715,known
+SEQ90172,Missouri,great_tinamou,great_tinamou,0.9005,known
+SEQ90177,Missouri,white-nosed_coati,white-nosed_coati,0.9646,known
+SEQ90253,Missouri,agouti,agouti,0.9656,known
+SEQ90262,Missouri,red_squirrel,red_squirrel,0.3364,unsure
+SEQ90280,Missouri,white_tailed_deer,white_tailed_deer,0.8441,known
+SEQ90328,Missouri,white-nosed_coati,white-nosed_coati,0.3738,unsure
+SEQ90358,Missouri,spiny_rat,spiny_rat,0.9669,known
+SEQ90406,Missouri,great_tinamou,great_tinamou,0.8732,known
+SEQ90461,Missouri,white_tailed_deer,agouti,0.6264,known
+SEQ90507,Missouri,white_tailed_deer,white_tailed_deer,0.9252,known
+SEQ90539,Missouri,white-nosed_coati,white-nosed_coati,0.9501,known
+SEQ90551,Missouri,white_tailed_deer,white_tailed_deer,0.9063,known
+SEQ90559,Missouri,white_tailed_deer,white_tailed_deer,0.9762,known
+SEQ90578,Missouri,common_opossum,common_opossum,0.9712,known
+SEQ90586,Missouri,white_tailed_deer,white_tailed_deer,0.9513,known
+SEQ90625,Missouri,white-nosed_coati,white-nosed_coati,0.3358,unsure
+SEQ90628,Missouri,spiny_rat,spiny_rat,0.9843,known
+SEQ90656,Missouri,agouti,collared_peccary,0.725,known
+SEQ90696,Missouri,spiny_rat,spiny_rat,0.9896,known
+SEQ90700,Missouri,agouti,agouti,0.9643,known
+SEQ90703,Missouri,white-nosed_coati,white-nosed_coati,0.9363,known
+SEQ90714,Missouri,spiny_rat,spiny_rat,0.986,known
+SEQ90728,Missouri,paca,paca,0.9723,known
+SEQ90762,Missouri,agouti,agouti,0.9581,known
+SEQ90809,Missouri,paca,paca,0.8221,known
+SEQ90819,Missouri,collared_peccary,collared_peccary,0.9648,known
+SEQ91045,Missouri,ocelot,ocelot,0.9905,known
+SEQ91102,Missouri,ocelot,ocelot,0.9911,known
+SEQ91107,Missouri,collared_peccary,collared_peccary,0.6489,unsure
+SEQ91306,Missouri,ocelot,ocelot,0.7651,known
+SEQ91462,Missouri,paca,paca,0.9751,known
+SEQ91482,Missouri,paca,paca,0.9023,known
+SEQ91574,Missouri,red_squirrel,red_squirrel,0.9801,known
+SEQ91577,Missouri,collared_peccary,collared_peccary,0.9615,known
+SEQ91679,Missouri,ocelot,ocelot,0.9281,known
+SEQ91752,Missouri,ocelot,ocelot,0.9878,known
+SEQ91836,Missouri,white-nosed_coati,ocelot,0.3035,unsure
+SEQ91861,Missouri,white-nosed_coati,white-nosed_coati,0.9102,known
+SEQ91868,Missouri,white-nosed_coati,white-nosed_coati,0.9589,known
+SEQ91917,Missouri,white-nosed_coati,red_squirrel,0.2488,unsure
+SEQ92237,Missouri,ocelot,ocelot,0.9874,known
+SEQ92309,Missouri,agouti,agouti,0.238,unsure
+SEQ93248,Missouri,common_opossum,common_opossum,0.9674,known
+SEQ93314,Missouri,paca,paca,0.6967,known
+ENA_144,ENA24,eastern_gray_squirrel,eastern_gray_squirrel,0.7746,known
+ENA_6115,ENA24,eastern_gray_squirrel,eastern_fox_squirrel,0.2112,unsure
+ENA_87,ENA24,eastern_gray_squirrel,eastern_gray_squirrel,0.9675,known
+ENA_277,ENA24,eastern_gray_squirrel,eastern_gray_squirrel,0.9623,known
+ENA_212,ENA24,eastern_gray_squirrel,eastern_gray_squirrel,0.9669,known
+ENA_1037,ENA24,eastern_chipmunk,eastern_chipmunk,0.9798,known
+ENA_1122,ENA24,eastern_chipmunk,eastern_chipmunk,0.9824,known
+ENA_1111,ENA24,eastern_chipmunk,eastern_chipmunk,0.9698,known
+ENA_1117,ENA24,eastern_chipmunk,eastern_chipmunk,0.9859,known
+ENA_1172,ENA24,eastern_chipmunk,eastern_chipmunk,0.9529,known
+ENA_1248,ENA24,woodchuck,woodchuck,0.5791,known
+ENA_1318,ENA24,woodchuck,woodchuck,0.7655,known
+ENA_1225,ENA24,woodchuck,woodchuck,0.7438,known
+ENA_1341,ENA24,woodchuck,woodchuck,0.9608,known
+ENA_1299,ENA24,woodchuck,woodchuck,0.917,known
+ENA_1400,ENA24,wild_turkey,wild_turkey,0.7663,known
+ENA_5916,ENA24,wild_turkey,wild_turkey,0.9635,known
+ENA_1395,ENA24,wild_turkey,wild_turkey,0.935,known
+ENA_1496,ENA24,wild_turkey,wild_turkey,0.7945,known
+ENA_6004,ENA24,wild_turkey,wild_turkey,0.9671,known
+ENA_1811,ENA24,white_tailed_deer,white_tailed_deer,0.8572,known
+ENA_1895,ENA24,white_tailed_deer,white_tailed_deer,0.504,unsure
+ENA_1836,ENA24,white_tailed_deer,white_tailed_deer,0.7825,known
+ENA_1903,ENA24,white_tailed_deer,white_tailed_deer,0.5386,unsure
+ENA_3663,ENA24,white_tailed_deer,white_tailed_deer,0.4586,unsure
+ENA_2555,ENA24,virginia_opossum,virginia_opossum,0.9408,known
+ENA_2520,ENA24,virginia_opossum,wild_boar,0.134,unsure
+ENA_2288,ENA24,virginia_opossum,virginia_opossum,0.9213,known
+ENA_2638,ENA24,virginia_opossum,virginia_opossum,0.9329,known
+ENA_2144,ENA24,virginia_opossum,virginia_opossum,0.9523,known
+ENA_8415,ENA24,eastern_cottontail,eastern_cottontail,0.8556,known
+ENA_8411,ENA24,eastern_cottontail,eastern_cottontail,0.4304,unsure
+ENA_775,ENA24,eastern_cottontail,eastern_cottontail,0.8224,known
+ENA_821,ENA24,eastern_cottontail,eastern_cottontail,0.3882,unsure
+ENA_787,ENA24,eastern_cottontail,eastern_cottontail,0.665,known
+ENA_3095,ENA24,striped_skunk,striped_skunk,0.3796,empty
+ENA_3240,ENA24,striped_skunk,striped_skunk,0.8803,known
+ENA_2992,ENA24,striped_skunk,striped_skunk,0.9857,known
+ENA_3086,ENA24,striped_skunk,white_tailed_deer,0.1075,empty
+ENA_3252,ENA24,striped_skunk,striped_skunk,0.4375,unsure
+ENA_3389,ENA24,red_fox,red_fox,0.639,known
+ENA_3416,ENA24,red_fox,red_fox,0.7214,known
+ENA_3321,ENA24,red_fox,red_fox,0.7631,known
+ENA_3291,ENA24,red_fox,red_fox,0.8717,known
+ENA_3594,ENA24,red_fox,red_fox,0.3378,unsure
+ENA_638,ENA24,eastern_fox_squirrel,eastern_fox_squirrel,0.9242,known
+ENA_412,ENA24,eastern_fox_squirrel,eastern_fox_squirrel,0.8603,known
+ENA_458,ENA24,eastern_fox_squirrel,eastern_fox_squirrel,0.8819,known
+ENA_482,ENA24,eastern_fox_squirrel,eastern_fox_squirrel,0.9384,known
+ENA_571,ENA24,eastern_fox_squirrel,eastern_fox_squirrel,0.9161,known
+ENA_3911,ENA24,northern_raccoon,northern_raccoon,0.8769,known
+ENA_3766,ENA24,northern_raccoon,northern_raccoon,0.9619,known
+ENA_3699,ENA24,northern_raccoon,northern_raccoon,0.5243,known
+ENA_3901,ENA24,northern_raccoon,northern_raccoon,0.7039,known
+ENA_3826,ENA24,northern_raccoon,northern_raccoon,0.7743,known
+ENA_4572,ENA24,grey_fox,grey_fox,0.9022,known
+ENA_4567,ENA24,grey_fox,grey_fox,0.9228,known
+ENA_4445,ENA24,grey_fox,domestic_cat,0.275,unsure
+ENA_4662,ENA24,grey_fox,grey_fox,0.6995,known
+ENA_4385,ENA24,grey_fox,grey_fox,0.9009,known
+ENA_5302,ENA24,domestic_dog,domestic_dog,0.9709,known
+ENA_5618,ENA24,domestic_dog,domestic_dog,0.8656,known
+ENA_5579,ENA24,domestic_dog,red_fox,0.2355,unsure
+ENA_5374,ENA24,domestic_dog,domestic_dog,0.9756,known
+ENA_5747,ENA24,domestic_dog,domestic_dog,0.9013,known
+ENA_7813,ENA24,american_crow,american_crow,0.7629,known
+ENA_8484,ENA24,american_crow,eastern_cottontail,0.5439,unsure
+ENA_8182,ENA24,american_crow,american_crow,0.9615,known
+ENA_8021,ENA24,american_crow,american_crow,0.2673,unsure
+ENA_8749,ENA24,american_crow,american_crow,0.9489,known
+ENA_6156,ENA24,domestic_chicken,domestic_chicken,0.8785,known
+ENA_6522,ENA24,domestic_chicken,domestic_chicken,0.9604,known
+ENA_6564,ENA24,domestic_chicken,domestic_chicken,0.948,known
+ENA_6321,ENA24,domestic_chicken,domestic_chicken,0.5975,known
+ENA_6176,ENA24,domestic_chicken,domestic_chicken,0.8003,known
+ENA_6828,ENA24,domestic_cat,domestic_cat,0.9549,known
+ENA_7073,ENA24,domestic_cat,domestic_cat,0.755,known
+ENA_6618,ENA24,domestic_cat,northern_raccoon,0.3344,unsure
+ENA_6767,ENA24,domestic_cat,domestic_cat,0.8324,known
+ENA_7059,ENA24,domestic_cat,domestic_cat,0.5796,known
+ENA_7363,ENA24,coyote,red_fox,0.447,unsure
+ENA_7434,ENA24,coyote,coyote,0.3907,unsure
+ENA_7389,ENA24,coyote,coyote,0.8109,known
+ENA_7246,ENA24,coyote,coyote,0.9248,known
+ENA_7242,ENA24,coyote,coyote,0.9595,known
+ENA_7687,ENA24,bobcat,striped_skunk,0.1641,unsure
+ENA_7478,ENA24,bobcat,bobcat,0.5419,unsure
+ENA_7685,ENA24,bobcat,bobcat,0.4028,unsure
+ENA_7529,ENA24,bobcat,coyote,0.1409,unsure
+ENA_7481,ENA24,bobcat,bobcat,0.7167,known
+ENA_9497,ENA24,american_black_bear,american_black_bear,0.9349,known
+ENA_9614,ENA24,american_black_bear,american_black_bear,0.8454,known
+ENA_9140,ENA24,american_black_bear,american_black_bear,0.869,known
+ENA_9225,ENA24,american_black_bear,american_black_bear,0.8798,known
+ENA_9217,ENA24,american_black_bear,american_black_bear,0.5659,known
+KRU_KRU_S1_5_1_177,Snapshot Kruger,plains_zebra,spotted_hyena,0.2912,unsure
+KRU_KRU_S1_22_1_62,Snapshot Kruger,plains_zebra,plains_zebra,0.9621,known
+KRU_KRU_S1_6_1_19,Snapshot Kruger,plains_zebra,plains_zebra,0.1735,empty
+KRU_KRU_S1_4_1_14,Snapshot Kruger,plains_zebra,plains_zebra,0.3276,unsure
+KRU_KRU_S1_22_1_47,Snapshot Kruger,warthog,warthog,0.9089,known
+KRU_KRU_S1_27_1_114,Snapshot Kruger,warthog,plains_zebra,0.3411,empty
+KRU_KRU_S1_45_1_321,Snapshot Kruger,warthog,warthog,0.8979,known
+KRU_KRU_S1_5_1_181,Snapshot Kruger,warthog,greater_kudu,0.3133,empty
+KRU_KRU_S1_35_1_36,Snapshot Kruger,african_buffalo,spotted_hyena,0.1179,unsure
+KRU_KRU_S1_6_1_17,Snapshot Kruger,african_buffalo,african_buffalo,0.9217,known
+KRU_KRU_S1_6_1_14,Snapshot Kruger,african_buffalo,african_buffalo,0.9754,known
+KRU_KRU_S1_45_1_311,Snapshot Kruger,african_buffalo,spotted_hyena,0.295,unsure
+KRU_KRU_S1_49_1_83,Snapshot Kruger,greater_kudu,greater_kudu,0.8506,known
+KRU_KRU_S1_45_1_299,Snapshot Kruger,greater_kudu,impala,0.1592,unsure
+KRU_KRU_S1_8_1_348,Snapshot Kruger,greater_kudu,greater_kudu,0.4931,unsure
+KRU_KRU_S1_4_1_15,Snapshot Kruger,greater_kudu,warthog,0.2031,empty
+KRU_KRU_S1_49_1_92,Snapshot Kruger,chacma_baboon,chacma_baboon,0.9178,known
+KRU_KRU_S1_49_1_61,Snapshot Kruger,chacma_baboon,chacma_baboon,0.9011,known
+KRU_KRU_S1_8_1_17,Snapshot Kruger,chacma_baboon,chacma_baboon,0.6638,empty
+KRU_KRU_S1_7_1_144,Snapshot Kruger,chacma_baboon,chacma_baboon,0.8062,known
+KRU_KRU_S1_13_1_7,Snapshot Kruger,african_elephant,african_elephant,0.4583,unsure
+KRU_KRU_S1_47_1_11,Snapshot Kruger,african_elephant,blue_wildebeest,0.3042,unsure
+KRU_KRU_S1_13_1_19,Snapshot Kruger,african_elephant,african_elephant,0.884,known
+KRU_KRU_S1_10_1_7,Snapshot Kruger,african_elephant,african_elephant,0.3781,unsure
+KRU_KRU_S1_42_1_73,Snapshot Kruger,waterbuck,waterbuck,0.6465,known
+KRU_KRU_S1_48_1_19,Snapshot Kruger,waterbuck,chacma_baboon,0.298,empty
+KRU_KRU_S1_7_1_200,Snapshot Kruger,waterbuck,waterbuck,0.8886,known
+KRU_KRU_S1_7_1_21,Snapshot Kruger,waterbuck,waterbuck,0.9378,known
+KRU_KRU_S1_27_1_107,Snapshot Kruger,spotted_hyena,spotted_hyena,0.7893,known
+KRU_KRU_S1_17_1_47,Snapshot Kruger,spotted_hyena,spotted_hyena,0.7987,known
+KRU_KRU_S1_42_1_55,Snapshot Kruger,spotted_hyena,spotted_hyena,0.9284,known
+KRU_KRU_S1_23_1_14,Snapshot Kruger,spotted_hyena,warthog,0.3286,unsure
+KRU_KRU_S1_7_1_186,Snapshot Kruger,giraffe,greater_kudu,0.426,empty
+KRU_KRU_S1_7_1_45,Snapshot Kruger,giraffe,giraffe,0.8981,known
+KRU_KRU_S1_7_1_63,Snapshot Kruger,giraffe,giraffe,0.8662,known
+KRU_KRU_S1_34_1_115,Snapshot Kruger,giraffe,giraffe,0.9595,known
+KRU_KRU_S1_49_1_73,Snapshot Kruger,impala,impala,0.8078,known
+KRU_KRU_S1_49_1_89,Snapshot Kruger,impala,chacma_baboon,0.4229,unsure
+KRU_KRU_S1_49_1_28,Snapshot Kruger,impala,impala,0.8103,known
+KRU_KRU_S1_5_1_98,Snapshot Kruger,impala,impala,0.2008,unsure
+KRU_KRU_S1_11_1_11,Snapshot Kruger,hippopotamus,hippopotamus,0.2874,unsure
+KRU_KRU_S1_27_1_93,Snapshot Kruger,hippopotamus,african_elephant,0.1714,unsure
+KRU_KRU_S1_11_1_121,Snapshot Kruger,hippopotamus,hippopotamus,0.9713,known
+KRU_KRU_S1_9_1_31,Snapshot Kruger,hippopotamus,hippopotamus,0.9342,known
+KRU_KRU_S1_22_1_60,Snapshot Kruger,blue_wildebeest,blue_wildebeest,0.5703,known
+KRU_KRU_S1_21_1_41,Snapshot Kruger,blue_wildebeest,blue_wildebeest,0.4145,unsure
+KRU_KRU_S1_11_1_17,Snapshot Kruger,blue_wildebeest,spotted_hyena,0.4171,empty
+KRU_KRU_S1_20_1_38,Snapshot Kruger,african_hare,african_hare,0.8079,known
+KRU_KRU_S1_47_1_44,Snapshot Kruger,african_hare,african_hare,0.8626,known
+KRU_KRU_S1_47_1_64,Snapshot Kruger,african_hare,african_hare,0.8975,known
+KRU_KRU_S1_11_1_129,Snapshot Kruger,african_hare,african_hare,0.9241,known
+KRU_KRU_S1_11_1_140,Snapshot Kruger,dik_dik,dik_dik,0.2705,unsure
+KRU_KRU_S1_22_1_14,Snapshot Kruger,dik_dik,dik_dik,0.5306,known
+KRU_KRU_S1_14_1_251,Snapshot Kruger,dik_dik,warthog,0.5833,empty
+KRU_KRU_S1_43_1_16,Snapshot Kruger,steenbok,dik_dik,0.5264,known
+KRU_KRU_S1_14_1_253,Snapshot Kruger,steenbok,steenbok,0.5349,unsure
+KRU_KRU_S1_17_1_17,Snapshot Kruger,steenbok,steenbok,0.8312,known
+KRU_KRU_S1_5_1_142,Snapshot Kruger,steenbok,steenbok,0.4283,unsure

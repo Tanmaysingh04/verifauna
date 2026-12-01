@@ -1,0 +1,62 @@
+{
+ "classes": 53,
+ "closed": {
+  "All three areas": {
+   "n": 444,
+   "accuracy": 0.8468468468468469,
+   "precision": 0.854706120613926,
+   "recall": 0.8287977247111863,
+   "f1": 0.8338466257100396
+  },
+  "Missouri": {
+   "n": 291,
+   "accuracy": 0.8556701030927835,
+   "precision": 0.8196181036517171,
+   "recall": 0.8112353915925344,
+   "f1": 0.8128235287572094
+  },
+  "ENA24": {
+   "n": 95,
+   "accuracy": 0.8947368421052632,
+   "precision": 0.8723809523809525,
+   "recall": 0.85,
+   "f1": 0.8532070707070707
+  },
+  "Snapshot Kruger": {
+   "n": 58,
+   "accuracy": 0.7241379310344828,
+   "precision": 0.771904761904762,
+   "recall": 0.7222222222222221,
+   "f1": 0.7312313612313611
+  },
+  "Missouri \u00b7 v2 (20 species only)": {
+   "n": 291,
+   "accuracy": 0.845360824742268,
+   "precision": 0.8419063534504712,
+   "recall": 0.8430608974358975,
+   "f1": 0.8411873311616083
+  }
+ },
+ "fuzzy": {
+  "All three areas": {
+   "known_share": 0.7837837837837838,
+   "right_when_known": 0.9310344827586207,
+   "not_sure_share": 0.18468468468468469
+  },
+  "Missouri": {
+   "known_share": 0.8384879725085911,
+   "right_when_known": 0.9057377049180327,
+   "not_sure_share": 0.15120274914089346
+  },
+  "ENA24": {
+   "known_share": 0.7684210526315789,
+   "right_when_known": 1.0,
+   "not_sure_share": 0.21052631578947367
+  },
+  "Snapshot Kruger": {
+   "known_share": 0.5344827586206896,
+   "right_when_known": 0.967741935483871,
+   "not_sure_share": 0.3103448275862069
+  }
+ }
+}

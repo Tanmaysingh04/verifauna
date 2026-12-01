@@ -1,0 +1,18 @@
+# datasets stay local; only split lists and detector boxes are tracked
+data/*
+!data/splits.csv
+!data/splits_v4.csv
+!data/index.csv
+!data/boxes.csv
+!data/boxes_more.csv
+
+# weights: only the small final LSTM is tracked (the CNN is a release asset)
+models/*
+!models/lstm_v4_convnext.pt
+
+logs/
+report/
+__pycache__/
+*.pyc
+.DS_Store
+.venv/

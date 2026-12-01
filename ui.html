@@ -1,0 +1,668 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verifauna · camera-trap species classifier</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --shell: #111111; --card: #1d1d1f; --card2: #2b2b2e; --well: #141415;
+    --line: rgba(255,255,255,.08); --text: #f3f5f2; --muted: #a3a9a5; --dim: #6f7672;
+    --accent: #8cc7a1; --sand: #d8b98a; --clay: #d08770; --sky: #88a9c3; --box: #ff4b3e; --r: 20px;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body { font-family: "Poppins", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; color: var(--text); font-size: 12px;
+         -webkit-font-smoothing: antialiased; min-height: 100vh; background: #111111; }
+  button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+  button:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .eyebrow { font-size: 9px; letter-spacing: .13em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  .num { font-variant-numeric: tabular-nums; }
+
+  .shell { width: 100%; min-height: 100vh; background: var(--shell); display: grid;
+           grid-template-columns: 66px minmax(0, 1fr) 330px; grid-template-rows: auto 1fr; gap: 16px; padding: 16px 16px 16px 0;
+           }
+  .card { background: var(--card); border-radius: var(--r); }
+
+  .rail { grid-row: 1 / 3; background: #0a0a0a; margin: -16px 0; padding: 22px 0 !important; position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 6px 0;
+          border-right: 1px solid var(--line); }
+  .logo { font-weight: 700; font-size: 13px; letter-spacing: -.02em; margin-bottom: 20px; display: flex; align-items: center; gap: 2px; }
+  .logo i { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); display: inline-block; }
+  .rail button { width: 38px; height: 38px; border-radius: 11px; display: grid; place-items: center; color: var(--muted); transition: .15s; }
+  .rail button:hover { color: var(--text); background: var(--card2); }
+  .rail button.on { background: var(--card2); color: var(--accent); box-shadow: inset 0 0 0 1px rgba(140,199,161,.35); }
+  .rail svg { width: 18px; height: 18px; }
+  .rail .sep { width: 30px; height: 1px; background: var(--line); margin: 6px 0; }
+  .rail .grow { flex: 1; }
+
+  .viewer { grid-column: 2; grid-row: 1; padding: 0; overflow: hidden; display: grid; }
+  .stage { position: relative; aspect-ratio: 16 / 9; background: #000; overflow: hidden; border-radius: var(--r) var(--r) 0 0; }
+  .stage img.main { width: 100%; height: 100%; object-fit: contain; display: block; }
+  .side { position: absolute; left: 0; top: 0; bottom: 0; width: 168px; padding: 14px 14px 12px; display: flex; flex-direction: column; gap: 10px; overflow: hidden;
+          background: rgba(18,22,20,.48); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-right: 1px solid rgba(255,255,255,.08); }
+  .pill { border: 1.5px solid rgba(255,255,255,.85); border-radius: 8px; padding: 5px 10px; font-weight: 600; font-size: 11px; width: fit-content; letter-spacing: .04em; }
+  .meta { font-size: 10.5px; font-weight: 500; color: #e7ebe8; letter-spacing: .03em; }
+  .line { height: 1px; background: rgba(255,255,255,.14); }
+  .chips { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .tag { font-size: 9.5px; font-weight: 600; padding: 5px 6px; border-radius: 7px; background: rgba(0,0,0,.45); color: var(--dim); display: flex; gap: 6px; align-items: center; }
+  .tag::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; opacity: .7; }
+  .tag.on { color: var(--text); } #srcDetector.on::before { background: var(--box); opacity: 1; } #srcMotion.on::before { background: #4c8dff; opacity: 1; } #srcNone.on::before { background: #aaa; opacity: 1; }
+  .side .big { font-size: 13px; font-weight: 600; margin-top: 3px; line-height: 1.25; }
+  .side .small { color: var(--muted); font-size: 10px; margin-top: 1px; }
+  .side .p { color: var(--accent); font-weight: 600; font-size: 10px; margin-top: 2px; letter-spacing: .04em; } .side .p.off { color: var(--muted); }
+  .level { height: 2px; background: rgba(255,255,255,.18); border-radius: 2px; margin-top: 5px; } .level i { display: block; height: 100%; background: #fff; transition: width .3s; }
+  .hist { margin-top: auto; border: 1px solid rgba(255,255,255,.3); border-radius: 6px; padding: 5px 6px 4px; position: relative; flex: 0 0 auto; }
+  .hist svg { width: 100%; height: 34px; display: block; margin-top: 3px; }
+  .box { position: absolute; pointer-events: none; border: 2px solid var(--box); border-radius: 3px; transition: all .35s cubic-bezier(.2,.7,.2,1);
+         box-shadow: 0 0 0 1px rgba(0,0,0,.25), 0 0 18px rgba(255,59,48,.35); }
+  .box span { position: absolute; left: -2px; top: -24px; background: var(--box); color: #fff; font-weight: 600; font-size: 10.5px; padding: 3px 8px; border-radius: 4px 4px 4px 0; white-space: nowrap; }
+  .topright { position: absolute; right: 14px; top: 14px; display: flex; gap: 8px; }
+  .chip { background: rgba(10,12,11,.82); border-radius: 9px; height: 32px; padding: 0 12px; display: flex; align-items: center; gap: 8px; font-weight: 500; font-size: 11px; }
+  .chip.btn { width: 40px; justify-content: center; padding: 0; } .chip svg { width: 13px; height: 13px; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--box); } .playing .dot { animation: blink 1.1s infinite; }
+  @keyframes blink { 50% { opacity: .2; } }
+  .film { display: flex; gap: 6px; overflow-x: auto; padding: 10px 12px; scrollbar-width: none; }
+  .film::-webkit-scrollbar { display: none; }
+  .film button { flex: 0 0 auto; width: 58px; border-radius: 7px; overflow: hidden; position: relative; opacity: .5; border: 1.5px solid transparent; background: #000; }
+  .film button img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; }
+  .film button.on { opacity: 1; border-color: var(--accent); }
+  .film .det { position: absolute; left: 4px; right: 4px; bottom: 3px; height: 2px; background: rgba(0,0,0,.6); } .film .det i { display: block; height: 100%; background: var(--box); }
+  .film .agree { position: absolute; right: 4px; top: 4px; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+  .film .agree.no { background: transparent; box-shadow: inset 0 0 0 1.3px #fff; }
+  .loading { position: absolute; inset: 0; display: none; place-items: center; background: rgba(0,0,0,.6); text-align: center; z-index: 3; }
+  .busy .loading { display: grid; }
+  .loading b { display: block; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; }
+  .loading span { color: var(--muted); font-size: 10.5px; } .scan { width: 140px; height: 2px; background: var(--line); margin: 12px auto 0; overflow: hidden; }
+  .scan i { display: block; width: 40%; height: 100%; background: var(--accent); animation: scan 1.1s ease-in-out infinite; }
+  @keyframes scan { from { transform: translateX(-100%); } to { transform: translateX(250%); } }
+
+  .result { grid-column: 3; grid-row: 1; padding: 18px 20px 16px; display: flex; flex-direction: column; gap: 11px; }
+  .result .line { background: var(--line); height: 1px; }
+  .rhead { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+  .result h1 { font-size: 21px; font-weight: 600; letter-spacing: -.01em; line-height: 1.15; }
+  .sci { color: var(--muted); font-size: 11px; margin-top: 3px; font-style: italic; }
+  .state { font-size: 8.5px; letter-spacing: .12em; font-weight: 600; padding: 4px 8px; border-radius: 6px; text-transform: uppercase; white-space: nowrap;
+           background: var(--card2); color: var(--muted); }
+  .state.known { background: var(--accent); color: #10201a; } .state.unsure { color: #ffd2cf; box-shadow: inset 0 0 0 1.3px var(--box); background: transparent; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; font-size: 11.5px; font-weight: 500; }
+  .row small { display: block; color: var(--dim); font-size: 10px; font-weight: 400; }
+  .row b { font-size: 15px; font-weight: 600; }
+  .slider { height: 3px; background: rgba(255,255,255,.12); border-radius: 3px; position: relative; margin-top: 8px; }
+  .slider i { position: absolute; left: 0; top: 0; bottom: 0; background: #f3f5f2; border-radius: 3px; transition: width .5s; }
+  .slider i::after { content: ""; position: absolute; right: -6px; top: -4.5px; width: 12px; height: 12px; border-radius: 50%; background: #1d1d1f; box-shadow: 0 0 0 2px #f3f5f2; }
+
+  .tops { display: grid; gap: 7px; }
+  .tops div { display: grid; grid-template-columns: minmax(0, 1fr) 54px 32px; gap: 8px; align-items: center; font-size: 11px; color: var(--muted); }
+  .tops div:first-child { color: var(--text); font-weight: 500; }
+  .tops .n { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .tops .t { height: 3px; background: var(--line); border-radius: 3px; overflow: hidden; }
+  .tops .t i { display: block; height: 100%; background: #6f7672; } .tops div:first-child .t i { background: var(--accent); } .tops span:last-child { text-align: right; }
+  .truth { margin-top: auto; display: flex; align-items: center; justify-content: space-between; gap: 8px; background: var(--well); border-radius: 12px; padding: 9px 11px; }
+  .truth .v { font-weight: 500; font-size: 11px; margin-top: 2px; }
+  .mark { font-size: 9px; letter-spacing: .1em; font-weight: 600; padding: 4px 8px; border-radius: 6px; background: var(--card2); color: var(--muted); white-space: nowrap; }
+  .mark.ok { background: var(--accent); color: #10201a; } .mark.bad { background: var(--box); color: #fff; } .mark.honest { box-shadow: inset 0 0 0 1.3px var(--dim); background: transparent; color: var(--text); }
+
+  .ctrl { grid-column: 2; grid-row: 2; padding: 14px 18px 16px; display: grid; grid-template-columns: 220px minmax(0, 1fr) 270px; grid-template-rows: auto 1fr; gap: 14px 24px; align-items: stretch; }
+  .ctrl .top { grid-column: 1 / -1; display: flex; gap: 10px; align-items: center; }
+  .tabs { display: inline-flex; background: var(--well); border-radius: 10px; padding: 3px; }
+  .tabs button { padding: 5px 12px; border-radius: 8px; font-size: 11px; color: var(--muted); display: flex; gap: 6px; align-items: center; }
+  .tabs button.on { background: rgba(255,255,255,.1); color: var(--text); } .tabs svg { width: 13px; height: 13px; }
+  .map { width: 220px; height: auto; min-height: 180px; border-radius: 12px; overflow: hidden; position: relative; background: #0b1410; box-shadow: 0 0 0 1px rgba(255,255,255,.12); }
+  .map svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  .tiles { position: absolute; inset: 0; filter: saturate(.85) brightness(.85); } .tiles img { position: absolute; width: 256px; height: 256px; }
+  .map .lbl { position: absolute; left: 7px; bottom: 6px; font-size: 9px; color: var(--accent); font-weight: 600; letter-spacing: .06em; text-shadow: 0 1px 2px #000; }
+  .spec { display: flex; flex-direction: column; justify-content: space-between; min-width: 0; }
+  .spec div { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 7px 0; border-bottom: 1px solid var(--line); font-size: 11px; color: var(--muted); }
+  .spec div:last-child { border-bottom: 0; } .spec b { color: var(--text); font-weight: 600; font-size: 12.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .rightcol { display: flex; flex-direction: column; gap: 12px; min-width: 0; } .rightcol [hidden] { display: none !important; }
+  .rightcol .wheel { align-self: center; margin-top: auto; }
+  .info { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.5fr); gap: 0; align-self: stretch; }
+  .info > div { padding: 0 0 0 14px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+  .info > div:first-child { padding-left: 0; }
+  .info > div > div { background: var(--well); border-radius: 12px; padding: 12px 14px; flex: 1; display: flex; flex-direction: column; justify-content: center; }
+  .info > .picker { flex: 1; }
+  .info > .picker > div { background: none; padding: 0; flex: 0 0 auto; display: block; }
+  .info > .picker > .items { flex: 1; }
+  .info > div:first-child { border-left: 0; padding-left: 0; }
+  .info .v { font-size: 16px; font-weight: 600; margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .picker { display: grid; gap: 8px; }
+  select { width: 100%; background: var(--well); color: var(--text); border: 0; border-radius: 8px; padding: 7px 24px 7px 9px; font: inherit; font-size: 11px; appearance: none;
+           background-image: linear-gradient(45deg, transparent 50%, #a3a9a5 50%), linear-gradient(135deg, #a3a9a5 50%, transparent 50%);
+           background-position: calc(100% - 13px) 12px, calc(100% - 9px) 12px; background-size: 4px 4px; background-repeat: no-repeat; text-overflow: ellipsis; }
+  .items { display: flex; flex-wrap: wrap; gap: 5px; align-content: flex-start; max-height: 92px; overflow-y: auto; scrollbar-width: thin; }
+  .chipbtn { font-size: 10px; padding: 3px 7px; border-radius: 6px; background: var(--well); color: var(--muted); }
+  .chipbtn.on { background: var(--accent); color: #10201a; font-weight: 600; }
+  .drop { border: 1.5px dashed rgba(255,255,255,.2); border-radius: 12px; height: 140px; display: grid; place-items: center; text-align: center; color: var(--muted);
+          font-size: 11px; line-height: 1.6; cursor: pointer; padding: 8px; } .drop:hover, .drop.over { border-color: var(--accent); color: var(--text); } .drop b { color: var(--text); font-weight: 500; }
+  .wheel { width: 128px; height: 128px; border-radius: 50%; position: relative; flex: 0 0 auto; background: radial-gradient(circle at 50% 30%, #3a3f3c, #1d211f 70%);
+           box-shadow: inset 0 0 0 4px #0c0f0d, 0 8px 22px rgba(0,0,0,.45); }
+  .wheel button { position: absolute; width: 32px; height: 32px; display: grid; place-items: center; color: #e9ece9; border-radius: 50%; } .wheel button:hover { color: var(--accent); }
+  .wheel svg { width: 14px; height: 14px; }
+  .wheel .up { left: 48px; top: 5px; } .wheel .down { left: 48px; bottom: 5px; } .wheel .left { left: 5px; top: 48px; } .wheel .right { right: 5px; top: 48px; }
+  .wheel .mid { left: 39px; top: 39px; width: 50px; height: 50px; background: radial-gradient(circle at 50% 30%, #2b2f2d, #121513); box-shadow: 0 0 0 2px #2c302e; }
+  .wheel .cap { position: absolute; left: 0; right: 0; font-size: 7.5px; color: var(--muted); text-align: center; letter-spacing: .08em; }
+
+  .dialcard { grid-column: 3; grid-row: 2; padding: 16px 18px; display: flex; flex-direction: column; gap: 12px; }
+  .shead { display: flex; justify-content: space-between; align-items: baseline; } .shead b { font-size: 13px; font-weight: 600; }
+  .badge { font-size: 9px; letter-spacing: .1em; text-transform: uppercase; padding: 3px 8px; border-radius: 20px; background: rgba(140,199,161,.12); color: var(--accent); font-weight: 600; }
+  .hero { display: grid; grid-template-columns: auto 1fr; gap: 16px; align-items: center; padding: 2px 0 4px; }
+  .hero .main b { display: block; font-size: 34px; font-weight: 600; line-height: 1; letter-spacing: -.02em; color: var(--accent); }
+  .hero .main span { display: block; font-size: 10px; color: var(--muted); margin-top: 5px; }
+  .hero .side2 { display: grid; gap: 8px; border-left: 1px solid var(--line); padding-left: 16px; }
+  .hero .side2 div { display: flex; justify-content: space-between; align-items: baseline; font-size: 10.5px; color: var(--muted); }
+  .hero .side2 b { color: var(--text); font-size: 13px; font-weight: 600; }
+  .cbox { border-top: 1px solid var(--line); padding-top: 10px; flex: 1; display: flex; flex-direction: column; gap: 4px; }
+  .lg { font-size: 9px; color: var(--muted); } .lg i { display: inline-block; width: 10px; height: 2px; border-radius: 2px; margin: 0 4px 2px 9px; vertical-align: middle; }
+  .chart { width: 100%; display: block; } #clipChart { flex: 1; min-height: 110px; }
+  .story { font-size: 10.5px; color: var(--muted); line-height: 1.55; border-top: 1px solid var(--line); padding-top: 9px; }
+  .report { display: none; grid-column: 2 / -1; grid-row: 1 / 6; padding: 22px 24px; gap: 16px; align-content: start; }
+  .shell.rep .report { display: grid; } .shell.rep .viewer, .shell.rep .result, .shell.rep .ctrl, .shell.rep .dialcard { display: none; }
+  .report h2 { font-size: 22px; font-weight: 500; letter-spacing: -.02em; } .report h3 { font-size: 11.5px; font-weight: 500; color: #dfe3e0; }
+  .report .head { display: flex; justify-content: space-between; align-items: center; } .report .close { background: var(--card2); border-radius: 9px; padding: 6px 12px; }
+  .pipe { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; font-size: 10.5px; color: var(--muted); }
+  .pipe span { border: 1px solid var(--line); border-radius: 20px; padding: 5px 11px; } .pipe span.us { border-color: rgba(140,199,161,.45); color: var(--accent); } .pipe i { color: var(--dim); font-style: normal; }
+  .kpis { display: grid; grid-template-columns: repeat(4, 1fr); background: var(--well); border-radius: 18px; overflow: hidden; }
+  .kpi { padding: 18px 22px 26px; position: relative; } .kpi + .kpi { border-left: 1px solid var(--line); }
+  .kpi .lab { font-size: 9.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--dim); font-weight: 500; }
+  .kpi .big { font-size: 36px; font-weight: 300; letter-spacing: -.03em; margin-top: 8px; line-height: 1; }
+  .kpi .big small { font-size: 14px; color: var(--dim); font-weight: 400; margin-left: 3px; }
+  .kpi .sub { font-size: 10.5px; color: var(--dim); margin-top: 8px; }
+  .kpi .track { position: absolute; left: 22px; right: 22px; bottom: 12px; height: 1px; background: rgba(255,255,255,.04); }
+  .kpi .track i { display: block; height: 100%; width: 0; background: rgba(243,245,242,.7); transition: width 1.1s cubic-bezier(.2,.7,.2,1); }
+  .dash { display: grid; grid-template-columns: 1.15fr 1fr 1fr; gap: 14px; }
+  .panel { background: var(--well); border: 1px solid rgba(255,255,255,.04); border-radius: 18px; padding: 16px 18px; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+  .ph { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .note { color: var(--dim); font-size: 10.5px; line-height: 1.5; } .note b { color: var(--text); }
+  .cols { display: flex; align-items: flex-end; gap: 5px; height: 170px; padding-top: 10px; }
+  .cols div { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 5px; height: 100%; justify-content: flex-end; }
+  .cols i { width: 100%; border-radius: 5px 5px 2px 2px; background: linear-gradient(180deg, var(--accent), #3f6b55); height: 0; transition: height .9s cubic-bezier(.2,.7,.2,1); position: relative; }
+  .cols i.first { background: linear-gradient(180deg, #8a918d, #4a4f4c); }
+  .cols i::before { content: attr(data-v); position: absolute; top: -16px; left: 50%; transform: translateX(-50%); font-size: 8.5px; color: var(--muted); font-style: normal; white-space: nowrap; }
+  .cols span { font-size: 9px; color: var(--dim); }
+  .panel.cm img { flex: 1; object-fit: contain; max-height: 250px; cursor: zoom-in; }
+  .arealist { display: grid; gap: 12px; }
+  .arow { display: grid; grid-template-columns: 1fr auto; gap: 5px 10px; font-size: 11px; }
+  .arow b { font-weight: 400; color: #dfe3e0; } .arow .f { color: var(--muted); font-size: 10.5px; }
+  .arow .bar { grid-column: 1 / 3; height: 3px; border-radius: 2px; background: rgba(255,255,255,.05); overflow: hidden; }
+  .arow .bar i { display: block; height: 100%; width: 0; border-radius: 4px; background: var(--accent); transition: width 1s cubic-bezier(.2,.7,.2,1); }
+  .stack { display: grid; gap: 7px; } .stack .r { display: grid; grid-template-columns: 92px 1fr; gap: 10px; align-items: center; font-size: 10.5px; color: #c4cac6; }
+  .stack .bar { display: flex; height: 10px; border-radius: 5px; overflow: hidden; background: rgba(255,255,255,.05); }
+  .stack .bar i { display: block; height: 100%; width: 0; transition: width 1s cubic-bezier(.2,.7,.2,1); } .stack .bar i + i { box-shadow: inset 2px 0 0 #141415; }
+  .legend { display: flex; flex-wrap: wrap; gap: 12px; font-size: 10px; color: var(--muted); } .legend i { display: inline-block; width: 8px; height: 8px; border-radius: 2px; margin-right: 5px; }
+  .tl { gap: 8px; justify-content: flex-start; } .tl div { flex: 0 0 auto; width: 10px; }
+  .tl i { background: rgba(243,245,242,.75); width: 4px; border-radius: 3px; margin: 0 auto; } .tl i.bad { background: var(--clay); } .tl i.na { background: #4a4f4c; } .tl i::before { content: none; }
+  .tally { display: flex; flex-wrap: wrap; gap: 6px; } .tally span { font-size: 10.5px; border: 1px solid var(--line); border-radius: 20px; padding: 4px 10px; color: #c4cac6; } .tally b { color: var(--text); margin-left: 5px; font-weight: 500; }
+  .logwrap { max-height: 210px; overflow-y: auto; scrollbar-width: thin; }
+  table.log td { vertical-align: middle; } table.log img { width: 58px; height: 33px; object-fit: cover; border-radius: 5px; display: block; background: #000; }
+  .bench { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; font-size: 11.5px; color: #c4cac6; padding: 2px 4px; } .bench b { color: var(--text); margin-left: 4px; }
+  .empty { padding: 26px; text-align: center; color: var(--dim); font-size: 12px; }
+  .thumbs { display: grid; grid-template-columns: repeat(7, 1fr); gap: 12px; }
+  .thumbs button { background: var(--well); border-radius: 14px; padding: 8px; display: grid; gap: 7px; text-align: left; transition: transform .2s, box-shadow .2s; }
+  .thumbs button:hover { transform: translateY(-3px); box-shadow: 0 0 0 1px rgba(140,199,161,.4); }
+  .thumbs img { width: 100%; height: 74px; object-fit: cover; object-position: top; border-radius: 8px; background: #fff; }
+  .thumbs span { font-size: 10.5px; color: #c4cac6; padding: 0 2px 2px; }
+  .report img.paper { background: #fff; border-radius: 10px; padding: 6px; width: 100%; }
+  .lb { position: fixed; inset: 0; background: rgba(0,0,0,.78); display: none; place-items: center; z-index: 10; padding: 30px; cursor: zoom-out; }
+  .lb.open { display: grid; } .lb figure { max-width: min(1100px, 100%); display: grid; gap: 10px; }
+  .lb img { width: 100%; max-height: 80vh; object-fit: contain; background: #fff; border-radius: 12px; } .lb figcaption { color: #cfd4d1; font-size: 12px; text-align: center; }
+  .rep .kpi, .rep .panel, .rep .thumbs button { animation: rise .5s cubic-bezier(.2,.7,.2,1) both; }
+  .rep .kpi:nth-child(2) { animation-delay: .05s; } .rep .kpi:nth-child(3) { animation-delay: .1s; } .rep .kpi:nth-child(4) { animation-delay: .15s; }
+  .rep .panel:nth-child(2) { animation-delay: .12s; } .rep .panel:nth-child(3) { animation-delay: .18s; }
+
+  .help { position: fixed; inset: 0; background: rgba(0,0,0,.55); display: none; place-items: center; z-index: 9; padding: 24px; }
+  .help.open { display: grid; } .help .card { max-width: 520px; padding: 24px 26px; display: grid; gap: 10px; line-height: 1.65; color: #d3d8d5; background: rgba(20,24,22,.92); }
+  .help h2 { font-size: 17px; color: var(--text); } .help b { color: var(--text); font-weight: 500; }
+  .help button { justify-self: start; background: var(--accent); color: #10201a; padding: 7px 16px; border-radius: 9px; font-weight: 600; }
+
+  @keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  .fresh .result > *, .fresh .rule, .fresh .tops div { animation: rise .4s cubic-bezier(.2,.7,.2,1) both; }
+
+  @media (max-width: 1050px) {
+    .shell { grid-template-columns: 60px minmax(0, 1fr); } .rail { grid-row: 1 / 5; }
+    .result, .ctrl, .dialcard, .viewer { grid-column: 2; grid-row: auto; } .report { grid-column: 2; grid-row: 1 / 5; }
+  }
+  @media (max-width: 720px) {
+    body { padding: 8px; } .shell { grid-template-columns: minmax(0, 1fr); padding: 10px; border-radius: 22px; } .rail { display: none; }
+    .result, .ctrl, .dialcard, .viewer, .report { grid-column: 1; } .side { display: none; }
+    .ctrl { grid-template-columns: 1fr; } .ctrl .top { grid-column: 1; } .map, .wheel { display: none; } .info { grid-template-columns: 1fr; gap: 8px; } .info > div { border: 0; padding: 0; }
+    .kpis { grid-template-columns: 1fr 1fr; } .dash { grid-template-columns: 1fr; } .thumbs { grid-template-columns: repeat(3, 1fr); }
+  }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+</style>
+</head>
+<body>
+<main class="shell" id="shell">
+  <nav class="rail" aria-label="Pages">
+    <div class="logo">veri<i></i></div>
+    <button id="navHome" class="on" title="Home: classify a camera-trap video" aria-label="Home">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg></button>
+    <button id="navReport" title="Report: how accurate is it?" aria-label="Report">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 20V11M12 20V4M19 20v-6"/></svg></button>
+    <div class="sep"></div>
+    <button id="navUpload" title="Upload a video or burst" aria-label="Upload">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"/></svg></button>
+    <button id="navPlay" title="Play / pause (space)" aria-label="Play or pause">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z"/></svg></button>
+    <div class="grow"></div>
+    <button id="navHelp" title="How to read this page" aria-label="Help">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg></button>
+  </nav>
+
+  <section class="card viewer" id="viewer" aria-label="Camera-trap video">
+    <div class="stage">
+      <img class="main" id="main" alt="Current frame">
+      <div class="box" id="box" hidden><span id="boxTag">animal</span></div>
+      <div class="side">
+        <div class="pill num" id="frameNo">FRAME 0 / 0</div>
+        <div class="meta num" id="clipMeta">— frames · camera trap</div>
+        <div class="line"></div>
+        <div><div class="eyebrow">MegaDetector</div>
+          <div class="chips" style="margin-top:6px"><div class="tag" id="srcDetector">Animal</div><div class="tag" id="srcMotion">Motion</div><div class="tag" id="srcNone" style="grid-column:1/3">Nothing found</div></div></div>
+        <div><div class="eyebrow">LSTM so far</div><div class="big" id="snFrame">&nbsp;</div><div class="small" id="snSci">&nbsp;</div></div>
+        <div><div class="eyebrow">This frame alone</div><div class="big" id="guess">&nbsp;</div><div class="p num" id="guessP">&nbsp;</div><div class="level"><i id="guessBar" style="width:0"></i></div></div>
+        <div class="hist"><div class="eyebrow" id="sparkLabel" style="font-size:8px">LSTM belief</div><svg id="spark" viewBox="0 0 150 60" preserveAspectRatio="none" aria-hidden="true"></svg></div>
+      </div>
+      <div class="topright">
+        <button class="chip btn" id="play" aria-label="Play or pause"><svg id="playIcon" viewBox="0 0 24 24" fill="#ff3b30"><path d="M7 4l13 8-13 8z"/></svg></button>
+        <div class="chip num"><span class="dot"></span><span id="seqId">no clip</span></div>
+      </div>
+      <div class="loading"><div><b id="loadStep">Finding the animal</b><span>MegaDetector · our CNN · our LSTM · fuzzy rules</span><div class="scan"><i></i></div></div></div>
+    </div>
+    <div class="film" id="film"></div>
+  </section>
+
+  <section class="card result" aria-live="polite">
+    <div class="rhead"><div><h1 id="title">Choose a clip</h1><div class="sci" id="sci">&nbsp;</div></div><div class="state" id="state">waiting</div></div>
+    <div class="eyebrow" id="ourCount">our CNN + LSTM</div>
+    <div class="line"></div>
+    <div><div class="row"><span>Fuzzy trust<small>support for this answer</small></span><b class="num"><span id="gnum">0</span></b></div><div class="slider"><i id="trustBar" style="width:0"></i></div></div>
+    <div><div class="row"><span>Frames agree<small>single frames naming the same species</small></span><b class="num" id="agreeV">–</b></div><div class="slider sand"><i id="agreeBar" style="width:0"></i></div></div>
+    <div class="line"></div>
+    <div class="eyebrow">Top 5 species after the last frame</div>
+    <div class="tops" id="opOurs"></div>
+    <div class="truth"><div><div class="eyebrow">True label</div><div class="v" id="truth">&nbsp;</div></div><div class="mark" id="mark">NO LABEL</div></div>
+  </section>
+
+  <section class="card ctrl">
+    <div class="top">
+      <div class="tabs" role="tablist">
+        <button id="tabTest" class="on" role="tab"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 6h13v12H3zM17 10l4-3v10l-4-3z"/></svg>Examples</button>
+        <button id="tabUpload" role="tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"/></svg>Upload</button>
+      </div>
+      <span class="eyebrow" id="areaName" style="margin-left:auto">&nbsp;</span>
+    </div>
+    <div class="map" title="Where the camera trap was (satellite map)"><div class="tiles" id="tiles"></div><svg id="map" viewBox="0 0 220 200" preserveAspectRatio="xMidYMid slice"></svg><div class="lbl" id="mapLbl">—</div></div>
+    <div class="spec">
+      <div><span>Area</span><b id="iArea">–</b></div>
+      <div><span>Camera site</span><b class="num" id="iSite">–</b></div>
+      <div><span>Frames in clip</span><b class="num" id="iFrames">–</b></div>
+      <div><span>Best animal box</span><b class="num" id="iBox">–</b></div>
+      <div><span>CNN (ours, fine-tuned)</span><b>ConvNeXt-Base</b></div>
+      <div><span>LSTM (ours)</span><b class="num" id="iCls">53 species</b></div>
+      <div><span>Lead over #2</span><b class="num" id="iMargin">–</b></div>
+    </div>
+    <div class="rightcol">
+      <div id="paneTest" class="picker"><div class="eyebrow">Choose a clip</div><select id="setSel" aria-label="Area"></select><select id="labelSel" aria-label="Species"></select><div class="items" id="items"></div></div>
+      <div id="paneUpload" hidden>
+        <label class="drop" id="drop"><span><b>Drop a camera-trap video or a burst of photos</b><br>a single photo also works · or click to choose</span>
+          <input id="file" type="file" accept="image/*,video/*" multiple hidden></label>
+      </div>
+    <div class="wheel" aria-label="Frame controls">
+      <div class="cap" style="top:36px">FIRST</div><div class="cap" style="bottom:36px">LAST</div>
+      <button class="up" id="first" aria-label="First frame"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 15l6-6 6 6"/></svg></button>
+      <button class="left" id="prev" aria-label="Previous frame"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+      <button class="mid" id="mid" aria-label="Play or pause"></button>
+      <button class="right" id="next" aria-label="Next frame"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></button>
+      <button class="down" id="last" aria-label="Last frame"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></button>
+    </div>
+    </div>
+  </section>
+
+  <section class="card dialcard">
+    <div class="shead"><b>Clip stats</b><span class="badge" id="statSub">–</span></div>
+    <div class="hero" id="stats"></div>
+    <div class="cbox"><div class="shead"><span class="eyebrow">LSTM belief across the clip</span><span class="lg"><i style="background:var(--accent)"></i>LSTM <i style="background:#5b605d"></i>animal box</span></div>
+      <svg id="clipChart" class="chart"></svg></div>
+    <p class="story" id="story">&nbsp;</p>
+  </section>
+
+  <section class="card report" id="report" aria-label="Report">
+    <div class="head"><div><h2>Session report</h2><div class="note">Every clip tested in this session, newest first. It keeps growing as you test more.</div></div>
+      <div style="display:flex;gap:8px"><button class="close" id="logClear">Clear log</button><button class="close" id="repClose">← Home</button></div></div>
+    <div class="kpis" id="kpis"></div>
+    <div class="dash">
+      <div class="panel"><div class="ph"><h3>Trust of every answer</h3><span class="note">one bar per test, oldest → newest</span></div>
+        <div class="cols tl" id="gTrust"></div>
+        <div class="legend"><span><i style="background:#f3f5f2"></i>correct</span><span><i style="background:var(--clay)"></i>wrong</span><span><i style="background:#5b605d"></i>not sure / no label</span></div></div>
+      <div class="panel"><div class="ph"><h3>Answers given</h3><span class="note" id="ansN"></span></div><div id="verdictBar" class="stack"></div><div class="tally" id="tally"></div></div>
+      <div class="panel"><div class="ph"><h3>Areas tested</h3><span class="note">clips · mean LSTM confidence</span></div><div id="areas" class="arealist"></div></div>
+    </div>
+    <div class="panel"><div class="ph"><h3>Test log</h3><span class="note" id="logN"></span></div><div class="logwrap"><table class="res log" id="logT"></table></div></div>
+    <div class="bench"><span class="eyebrow">Model benchmark · 444 held-out test clips</span><span id="benchNums" class="num"></span></div>
+    <div class="thumbs">
+      <button data-src="/outputs/confusion_matrix_own.png" data-cap="Confusion matrix on the 444 held-out test clips (rows: true species, columns: prediction)."><img src="/outputs/confusion_matrix_own.png" alt=""><span>Confusion matrix</span></button>
+      <button data-src="/outputs/fuzzy_membership.png" data-cap="Fuzzy membership functions (LOW / MEDIUM / HIGH) and the output support."><img src="/outputs/fuzzy_membership.png" alt=""><span>Fuzzy membership</span></button>
+      <button data-src="/outputs/curves_lstm_v4.png" data-cap="LSTM training and validation curves per epoch."><img src="/outputs/curves_lstm_v4.png" alt=""><span>Training curves</span></button>
+      <button data-src="/outputs/diagram_system_final.png" data-cap="System pipeline from the camera-trap video to the answer."><img src="/outputs/diagram_system_final.png" alt=""><span>Pipeline</span></button>
+      <button data-src="/outputs/examples_correct_v4.png" data-cap="Correct answers on test clips."><img src="/outputs/examples_correct_v4.png" alt=""><span>Correct examples</span></button>
+      <button data-src="/outputs/examples_wrong_v4.png" data-cap="Mistakes on test clips."><img src="/outputs/examples_wrong_v4.png" alt=""><span>Mistakes</span></button>
+      <button data-src="/outputs/dataset_areas.png" data-cap="Clips per species in the three camera-trap areas."><img src="/outputs/dataset_areas.png" alt=""><span>Dataset</span></button>
+    </div>
+  </section>
+</main>
+
+<div class="lb" id="lb"><figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure></div>
+<div class="help" id="help" role="dialog" aria-modal="true" aria-label="How to read this page">
+  <div class="card">
+    <h2>How to read this page</h2>
+    <p>Give it a <b>camera-trap video or burst</b> (a single photo also works). <b>MegaDetector</b> finds the animal (red box, labelled with what our model thinks it is).
+      <b>Our CNN</b> (ConvNeXt, fine-tuned by us) turns every frame into features and <b>our LSTM</b> reads the frames in order and names one of 53 species.</p>
+    <p>A <b>fuzzy logic</b> layer decides how far to trust that name from the confidence, the lead over the second species and how many frames agree:
+      <b>Known species</b>, <b>Not sure</b> (unclear, or an animal we never trained on), <b>No animal</b>, <b>Person</b> or <b>Vehicle</b>.</p>
+    <p>Under each thumbnail the red bar is MegaDetector's confidence and the green dot means that frame alone agrees. Keys: space plays, arrows step.</p>
+    <button id="helpClose">Got it</button>
+  </div>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const pct = p => Math.round(p * 100) + "%";
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const STATE = { known: "Known species", unsure: "Not sure", empty: "No animal", person: "Person", vehicle: "Vehicle" };
+const AREAS = { Missouri: { name: "Panama · Netherlands", lat: 9.15, lon: -79.85, label: "Missouri Camera Traps" },
+                ENA24: { name: "Eastern N. America", lat: 38.9, lon: -77.7, label: "ENA24" },
+                Kruger: { name: "Kruger NP, South Africa", lat: -24.0, lon: 31.5, label: "Snapshot Kruger" } };
+let data = null, i = 0, timer = null, all = [];
+
+function areaOf(id) {
+  if (!id) return null;
+  if (/^(SEQ|MCT_)/.test(id)) return AREAS.Missouri;
+  if (/^ENA/.test(id)) return AREAS.ENA24;
+  if (/^KRU/.test(id)) return AREAS.Kruger;
+  return null;
+}
+function drawMap(a) {
+  const W = 220, H = 200, cx = W / 2, cy = H / 2, z = 9;
+  if (a) {
+    const n = 2 ** z, px = (a.lon + 180) / 360 * n * 256,
+          py = (1 - Math.log(Math.tan(a.lat * Math.PI / 180) + 1 / Math.cos(a.lat * Math.PI / 180)) / Math.PI) / 2 * n * 256;
+    const tx = Math.floor(px / 256), ty = Math.floor(py / 256), imgs = [];
+    for (let dx = -1; dx <= 1; dx++) for (let dy = -1; dy <= 1; dy++)
+      imgs.push(`<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${z}/${ty + dy}/${tx + dx}" style="left:${(tx + dx) * 256 - px + cx}px;top:${(ty + dy) * 256 - py + cy}px">`);
+    $("tiles").innerHTML = imgs.join("");
+  } else $("tiles").innerHTML = "";
+  let g = "";
+  for (let k = 1; k < 6; k++) g += `<line x1="${k * W / 6}" y1="0" x2="${k * W / 6}" y2="${H}" stroke="rgba(255,255,255,.10)"/><line x1="0" y1="${k * H / 6}" x2="${W}" y2="${k * H / 6}" stroke="rgba(255,255,255,.10)"/>`;
+  $("map").innerHTML = (a ? "" : `<rect width="${W}" height="${H}" fill="#0b1410"/>`) + g +
+    [20, 38, 58].map(r => `<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="rgba(255,214,90,.55)" stroke-dasharray="${r > 40 ? "3 3" : "0"}"/>`).join("") +
+    `<path d="M${cx} ${cy} L${cx + 58} ${cy - 18} A60 60 0 0 0 ${cx + 44} ${cy - 41} Z" fill="rgba(140,199,161,.22)"><animateTransform attributeName="transform" type="rotate" from="0 ${cx} ${cy}" to="360 ${cx} ${cy}" dur="5s" repeatCount="indefinite"/></path>` +
+    (a ? `<circle cx="${cx}" cy="${cy}" r="4.5" fill="#ff3b30" stroke="#fff" stroke-width="1.2"/><circle cx="${cx}" cy="${cy}" r="9" fill="none" stroke="#ff3b30"><animate attributeName="r" from="5" to="18" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" from=".8" to="0" dur="1.6s" repeatCount="indefinite"/></circle>` +
+         `<rect x="4" y="4" width="92" height="13" rx="3" fill="rgba(0,0,0,.55)"/><text x="8" y="13.5" fill="#fff" font-size="7.5" font-family="Poppins">${Math.abs(a.lat).toFixed(2)}°${a.lat >= 0 ? "N" : "S"}  ${Math.abs(a.lon).toFixed(2)}°${a.lon >= 0 ? "E" : "W"}</text>` : "");
+  $("mapLbl").textContent = a ? a.name.toUpperCase() : "YOUR UPLOAD";
+  $("areaName").textContent = a ? a.label : "Uploaded clip";
+  $("iArea").textContent = a ? a.label : "Your upload";
+  $("iSite").textContent = a ? `${Math.abs(a.lat).toFixed(2)}°${a.lat >= 0 ? "N" : "S"}, ${Math.abs(a.lon).toFixed(2)}°${a.lon >= 0 ? "E" : "W"}` : "–";
+}
+
+function show(k) {
+  if (!data) return;
+  i = (k + data.frames.length) % data.frames.length;
+  const f = data.frames[i], n = data.frames.length, main = $("main");
+  main.src = f.thumb;
+  if (f.img !== f.thumb) { const sharp = new Image(); sharp.onload = () => { if (data.frames[i] === f) main.src = f.img; }; sharp.src = f.img; }
+  $("frameNo").textContent = `FRAME ${i + 1} / ${n}`;
+  $("snFrame").textContent = f.belief; $("snSci").textContent = pct(f.belief_p) + " after " + (i + 1) + " frame" + (i ? "s" : "");
+  $("guess").textContent = f.guess;
+  $("guessP").textContent = pct(f.guess_p) + (data.verdict === "known" ? " SURE" : " · NOT USED");
+  $("guessP").classList.toggle("off", data.verdict !== "known");
+  $("guessBar").style.width = pct(f.guess_p);
+  $("srcDetector").classList.toggle("on", f.source === "detector");
+  $("srcMotion").classList.toggle("on", f.source === "motion");
+  $("srcNone").classList.toggle("on", f.source === "none");
+  $("srcDetector").textContent = f.source === "detector" ? `Animal ${pct(f.det)}` : "Animal";
+  $("box").hidden = !f.box;
+  if (f.box) $("boxTag").textContent = `${f.belief} ${pct(f.belief_p)}`;
+  placeBox();
+  [...$("film").children].forEach((el, j) => el.classList.toggle("on", j === i));
+  clipChart();
+  $("film").children[i]?.scrollIntoView({ block: "nearest", inline: "nearest" });
+  spark();
+}
+
+function clipChart() {
+  const F = data.frames, n = F.length, P = v => Math.round(v * 100);
+  chart($("clipChart"), [
+    { name: "box", c: "#5b605d", pts: F.map((f, j) => [j + 1, P(f.det)]), sw: 1.4, dash: "3 3" },
+    { name: "LSTM", c: "var(--accent)", pts: F.map((f, j) => [j + 1, P(data.verdict === "known" ? f.final_p : f.belief_p)]), fill: true, sw: 2 },
+  ], { w: 300, h: 120, x0: n > 1 ? 1 : 0.5, x1: n > 1 ? n : 1.5, y0: 0, y1: 100, yt: [0, 50, 100], yf: v => v + "%", xt: n > 1 ? [1, Math.ceil(n / 2), n] : [1], xl: "frame", mark: i + 1 });
+}
+function placeBox() {
+  const f = data?.frames[i], m = $("main"), b = $("box");
+  if (!f || !f.box || !m.naturalWidth) return;
+  const W = m.clientWidth, H = m.clientHeight, r = Math.min(W / m.naturalWidth, H / m.naturalHeight),
+        w = m.naturalWidth * r, h = m.naturalHeight * r, ox = (W - w) / 2, oy = (H - h) / 2;
+  b.style.left = ox + f.box[0] * w + "px"; b.style.top = oy + f.box[1] * h + "px";
+  b.style.width = (f.box[2] - f.box[0]) * w + "px"; b.style.height = (f.box[3] - f.box[1]) * h + "px";
+}
+function spark() {
+  const known = data.verdict === "known", b = f => known ? f.final_p : f.belief_p;
+  $("sparkLabel").textContent = known ? `Belief in ${data.title}` : "LSTM belief";
+  const fr = data.frames, n = fr.length, x = j => n === 1 ? 75 : 2 + j * 146 / (n - 1), y = p => 58 - p * 54;
+  const pts = fr.map((f, j) => `${x(j)},${y(b(f))}`);
+  $("spark").innerHTML = `<polygon points="${x(0)},58 ${pts.join(" ")} ${x(n - 1)},58" fill="rgba(255,255,255,.85)"/>` +
+    `<line x1="${x(i)}" y1="0" x2="${x(i)}" y2="58" stroke="#8cc7a1" stroke-width="1.5" vector-effect="non-scaling-stroke"/>`;
+}
+
+function tops(el, list) {
+  el.innerHTML = list.map(t => `<div title="${esc(t.sci)}"><span class="n">${esc(t.name)}</span><span class="t"><i style="width:${t.p * 100}%"></i></span><span class="num">${pct(t.p)}</span></div>`).join("");
+}
+
+const LOG_KEY = "verifauna-session-log";
+function readLog() { try { return JSON.parse(localStorage.getItem(LOG_KEY)) || []; } catch { return []; } }
+function writeLog(l) { try { localStorage.setItem(LOG_KEY, JSON.stringify(l.slice(-200))); } catch {} }
+function logTest(d) {
+  const a = areaOf(d.seq_id), c = d.correct;
+  writeLog([...readLog(), { t: Date.now(), id: d.seq_id || "upload", title: d.verdict === "unsure" ? d.best : d.title, verdict: d.verdict, trust: d.trust, conf: d.inputs?.conf ?? 0,
+    truth: d.true || "", res: !c ? "none" : c.ok ? "ok" : c.honest ? "honest" : "bad", frames: d.frames.length,
+    thumb: d.seq_id ? d.frames[0].thumb : "", area: a ? a.label : "Upload" }]);
+}
+function render(d) {
+  data = d; logTest(d);
+  $("state").className = "state " + d.verdict; $("state").textContent = STATE[d.verdict];
+  $("title").textContent = d.verdict === "unsure" ? d.best : d.title;
+  $("sci").textContent = d.scientific || (d.verdict === "unsure" ? `best guess (${Math.round(100 * (d.inputs?.conf ?? 0))}%), too weak to trust` : " ");
+  $("ourCount").textContent = `our CNN + LSTM · ${d.n_classes} species · ${d.frames.length} frame${d.frames.length > 1 ? "s" : ""}`;
+  $("trustBar").style.width = d.trust + "%";
+  const I = d.inputs || {};
+  $("agreeV").textContent = I.agree === undefined ? "–" : pct(I.agree); $("agreeBar").style.width = (I.agree || 0) * 100 + "%";
+  $("truth").textContent = d.true || "Unknown (your upload)";
+  const m = $("mark"), c = d.correct;
+  m.className = "mark " + (!c ? "" : c.ok ? "ok" : c.honest ? "honest" : "bad");
+  m.textContent = !c ? "NO LABEL" : c.ok ? "CORRECT" : c.honest ? "HONEST" : "WRONG";
+  const F = d.frames, boxed = F.filter(f => f.box).length;
+  $("statSub").textContent = STATE[d.verdict];
+  const agreeN = F.filter(f => f.guess === d.best).length, sureAt = F.findIndex(f => f.final_p >= .6);
+  $("stats").innerHTML = `<div class="main"><b class="num">${pct(I.conf || 0)}</b><span>LSTM confidence</span></div>` +
+    `<div class="side2"><div>Animal box in<b class="num">${boxed} / ${F.length}</b></div><div>Frames agreeing<b class="num">${agreeN} / ${F.length}</b></div><div>Lead over #2<b class="num">${pct(I.margin || 0)}</b></div></div>`;
+  $("story").textContent = d.verdict === "known"
+    ? `Our LSTM ${sureAt >= 0 ? `passed 60% belief in ${d.title} at frame ${sureAt + 1}` : `stayed below 60% belief`} and ended at ${pct(I.conf)}. The runner-up is ${pct(I.margin)} behind, so the fuzzy rules trust the answer ${d.trust}/100.`
+    : d.verdict === "unsure" ? `The best guess (${d.best}, ${pct(I.conf)}) is too weak or the frames disagree, so the fuzzy rules answer Not sure instead of guessing.`
+    : `MegaDetector's best box was ${pct(I.animal || 0)}, so the answer is ${d.title}.`;
+  tops($("opOurs"), d.opinions.ours);
+  $("iFrames").textContent = d.frames.length; $("iBox").textContent = I.animal === undefined ? "–" : pct(I.animal);
+  $("iMargin").textContent = I.margin === undefined ? "–" : pct(I.margin); $("iCls").textContent = d.n_classes + " species";
+  $("clipMeta").textContent = `${d.frames.length} FRAME${d.frames.length > 1 ? "S" : ""} · CAMERA TRAP`;
+  drawMap(areaOf(d.seq_id));
+  $("seqId").textContent = (d.seq_id || "UPLOAD").replace(/^KRU_KRU_S1_/, "KRUGER ").replace(/^ENA_/, "ENA24 ").replace(/^MCT_/, "").replace(/_/g, " ");
+  const named = d.verdict === "known";
+  $("film").innerHTML = d.frames.map((f, j) => `<button aria-label="Frame ${j + 1}"><img src="${f.thumb}" alt="">` +
+    (named ? `<span class="agree ${f.guess === d.title ? "" : "no"}"></span>` : "") +
+    `<span class="det"><i style="width:${Math.round(f.det * 100)}%"></i></span></button>`).join("");
+  const shell = $("shell"); shell.classList.remove("fresh"); void shell.offsetWidth; shell.classList.add("fresh");
+  countUp(d.trust);
+  [...$("film").children].forEach((el, j) => el.onclick = () => { stop(); show(j); });
+  show(0); play();
+}
+
+function play() {
+  stop();
+  if (!data || data.frames.length < 2 || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  $("shell").classList.add("playing");
+  $("playIcon").innerHTML = '<path d="M6 4h4v16H6zM14 4h4v16h-4z"/>';
+  timer = setInterval(() => { if (i === data.frames.length - 1) { stop(); return; } show(i + 1); }, 700);
+}
+function stop() { clearInterval(timer); timer = null; $("shell").classList.remove("playing"); $("playIcon").innerHTML = '<path d="M7 4l13 8-13 8z"/>'; }
+function toggle() { if (timer) stop(); else { if (data && i === data.frames.length - 1) show(0); play(); } }
+
+let stepTimer = null;
+async function load(promise) {
+  stop(); $("viewer").classList.add("busy");
+  const steps = ["Finding the animal", "CNN reads every frame", "LSTM + fuzzy rules"]; let s = 0;
+  $("loadStep").textContent = steps[0];
+  stepTimer = setInterval(() => { s = Math.min(s + 1, steps.length - 1); $("loadStep").textContent = steps[s]; }, 1500);
+  try { const r = await promise; if (!r.ok) throw new Error(r.status); render(await r.json()); }
+  catch (e) { $("title").textContent = "Could not read that"; $("state").className = "state"; $("state").textContent = "error"; }
+  finally { clearInterval(stepTimer); $("viewer").classList.remove("busy"); }
+}
+function countUp(target) {
+  const els = [$("gnum")], start = +els[0].textContent || 0, t0 = performance.now();
+  const step = t => { const k = Math.min(1, (t - t0) / 600), v = Math.round(start + (target - start) * (1 - Math.pow(1 - k, 3))); els.forEach(e => e.textContent = v); if (k < 1) requestAnimationFrame(step); };
+  requestAnimationFrame(step);
+}
+function pick(id) {
+  [...$("items").children].forEach(el => el.classList.toggle("on", el.dataset.id === id));
+  load(fetch("/api/predict/" + encodeURIComponent(id)));
+}
+function fillLabels() {
+  const set = $("setSel").value, labels = [...new Set(all.filter(s => s.set === set).map(s => s.label))];
+  $("labelSel").innerHTML = labels.map(l => `<option>${esc(l)}</option>`).join("");
+  fillItems();
+}
+function fillItems() {
+  const set = $("setSel").value, lab = $("labelSel").value;
+  $("items").innerHTML = all.filter(s => s.set === set && s.label === lab)
+    .map((s, n) => `<button class="chipbtn num" data-id="${esc(s.id)}">#${n + 1}</button>`).join("");
+  [...$("items").children].forEach(el => el.onclick = () => pick(el.dataset.id));
+}
+function tab(upload) {
+  $("tabTest").classList.toggle("on", !upload); $("tabUpload").classList.toggle("on", upload);
+  $("paneTest").hidden = upload; $("paneUpload").hidden = !upload;
+}
+function send(files) {
+  if (!files.length) return;
+  const fd = new FormData(); [...files].forEach(f => fd.append("files", f));
+  [...$("items").children].forEach(el => el.classList.remove("on"));
+  load(fetch("/api/upload", { method: "POST", body: fd }));
+}
+
+function chart(el, series, o) {
+  const W = o.w || 520, H = o.h || 200, L = 34, R = 10, T = 12, B = 26;
+  const sx = x => L + (x - o.x0) / (o.x1 - o.x0) * (W - L - R), sy = y => H - B - (y - o.y0) / (o.y1 - o.y0) * (H - T - B);
+  let g = "";
+  (o.yt || []).forEach(v => g += `<line x1="${L}" x2="${W - R}" y1="${sy(v)}" y2="${sy(v)}" stroke="rgba(255,255,255,.07)"/><text x="${L - 6}" y="${sy(v) + 3}" text-anchor="end" fill="#6f7672" font-size="9">${o.yf ? o.yf(v) : v}</text>`);
+  (o.xt || []).forEach(v => g += `<text x="${sx(v)}" y="${H - 9}" text-anchor="middle" fill="#6f7672" font-size="9">${v}</text>`);
+  if (o.xl) g += `<text x="${W - R}" y="${H - 1}" text-anchor="end" fill="#8a918d" font-size="9">${o.xl}</text>`;
+  series.forEach(s => {
+    if (s.bars) { const bw = s.bw || 8; s.pts.forEach(([x, y]) => g += `<rect x="${sx(x) - bw / 2 + (s.off || 0)}" y="${sy(y)}" width="${bw}" height="${sy(o.y0) - sy(y)}" rx="2" fill="${s.c}" opacity="${s.op || 1}"><title>${s.name}: ${y}</title></rect>`); return; }
+    const d = s.pts.map(([x, y], k) => `${k ? "L" : "M"}${sx(x).toFixed(1)},${sy(y).toFixed(1)}`).join("");
+    if (s.fill) g += `<path d="${d}L${sx(s.pts.at(-1)[0])},${sy(o.y0)}L${sx(s.pts[0][0])},${sy(o.y0)}Z" fill="${s.c}" opacity=".16"/>`;
+    g += `<path d="${d}" fill="none" stroke="${s.c}" stroke-width="${s.sw || 2}" stroke-dasharray="${s.dash || ""}" stroke-linejoin="round" stroke-linecap="round"/>`;
+    if (s.dots) s.pts.forEach(([x, y]) => g += `<circle cx="${sx(x)}" cy="${sy(y)}" r="2.6" fill="${s.c}"><title>${s.name} ${x}: ${o.yf ? o.yf(y) : y}</title></circle>`);
+  });
+  if (o.mark !== undefined) g += `<line x1="${sx(o.mark)}" x2="${sx(o.mark)}" y1="${T}" y2="${H - B}" stroke="#fff" stroke-opacity=".5" stroke-dasharray="2 3"/>`;
+  el.setAttribute("viewBox", `0 0 ${W} ${H}`); el.innerHTML = g;
+}
+
+const fmt = x => x === null || x === undefined || x !== x ? "–" : (Math.round(x * 1000) / 10) + "%";
+function page(report) {
+  $("shell").classList.toggle("rep", report);
+  $("navReport").classList.toggle("on", report); $("navHome").classList.toggle("on", !report);
+  if (report) { stop(); scrollTo(0, 0); fillReport(); }
+}
+let reported = false;
+async function fillReport() {
+  const L = readLog(), lab = L.filter(e => e.res !== "none"), ok = lab.filter(e => e.res === "ok").length;
+  const mean = a => a.length ? a.reduce((x, y) => x + y, 0) / a.length : 0;
+  $("kpis").innerHTML = [
+    ["Clips tested", L.length, "", "this session"], ["Correct", lab.length ? ok / lab.length * 100 : 0, "%", `${ok} of ${lab.length} with a true label`],
+    ["Average trust", mean(L.map(e => e.trust)), "/100", "fuzzy support of the answers"], ["Not sure", L.filter(e => e.verdict === "unsure").length, "", "answers held back instead of guessing"],
+  ].map(([t, v, unit, sub], k) => `<div class="kpi"><div class="lab">${t}</div><div class="big num"><span class="cu" data-to="${v}" data-dec="${k === 1 ? 1 : 0}">0</span><small>${unit}</small></div><div class="sub">${sub}</div><div class="track"><i data-w="${k === 1 ? v : k === 2 ? v : Math.min(100, v * 5)}%"></i></div></div>`).join("");
+  if (!L.length) {
+    ["gTrust", "verdictBar", "tally", "areas"].forEach(id => $(id).innerHTML = "");
+    $("gTrust").innerHTML = `<div class="empty" style="width:100%">No clips tested yet. Pick a clip on Home or upload a video.</div>`;
+    $("logT").innerHTML = ""; $("logN").textContent = "";
+  } else {
+    $("gTrust").innerHTML = L.slice(-40).map(e => `<div title="${esc(e.title)} · trust ${e.trust}"><i class="${e.res === "bad" ? "bad" : e.res === "ok" ? "" : "na"}" data-p="height" data-w="${Math.max(4, e.trust)}%"></i></div>`).join("");
+    const V = { known: ["Known species", "#f3f5f2"], unsure: ["Not sure", "#5b605d"], empty: ["No animal", "var(--sky)"], person: ["Person", "var(--sand)"], vehicle: ["Vehicle", "var(--clay)"] };
+    const cnt = Object.fromEntries(Object.keys(V).map(k => [k, L.filter(e => e.verdict === k).length]));
+    $("verdictBar").innerHTML = `<div class="r" style="grid-template-columns:1fr"><span class="bar" style="height:6px">${Object.entries(cnt).filter(([, n]) => n).map(([k, n]) => `<i title="${V[k][0]}: ${n}" data-w="${n / L.length * 100}%" style="background:${V[k][1]}"></i>`).join("")}</span></div>` +
+      `<div class="legend">${Object.entries(cnt).filter(([, n]) => n).map(([k, n]) => `<span><i style="background:${V[k][1]}"></i>${V[k][0]} ${n}</span>`).join("")}</div>`;
+    $("ansN").textContent = `${L.length} answers`;
+    const sp = {}; L.filter(e => e.verdict === "known").forEach(e => sp[e.title] = (sp[e.title] || 0) + 1);
+    $("tally").innerHTML = Object.entries(sp).sort((a, b) => b[1] - a[1]).slice(0, 12).map(([n, c]) => `<span>${esc(n)}<b>${c}</b></span>`).join("");
+    const ar = {}; L.forEach(e => (ar[e.area] = ar[e.area] || []).push(e.conf));
+    $("areas").innerHTML = Object.entries(ar).map(([n, cs]) => `<div class="arow"><b>${esc(n)}</b><span class="num">${cs.length} <span class="f">· ${fmt(mean(cs))}</span></span><span class="bar"><i data-w="${cs.length / L.length * 100}%" style="background:#f3f5f2"></i></span></div>`).join("");
+    const M = { ok: "CORRECT", bad: "WRONG", honest: "HONEST", none: "NO LABEL" };
+    $("logT").innerHTML = "<tr><th>#</th><th></th><th>Clip</th><th>Answer</th><th>Trust</th><th>Frames</th><th>True label</th><th></th></tr>" +
+      L.map((e, k) => [e, k]).reverse().map(([e, k]) => `<tr><td>${k + 1}</td><td>${e.thumb ? `<img src="${e.thumb}" alt="">` : ""}</td><td>${esc(e.area)}<br><span class="note">${esc(e.id.replace(/_/g, " "))}</span></td>` +
+        `<td><span style="color:var(--text)">${esc(e.title)}</span><br><span class="note">${esc(STATE[e.verdict] || "")}</span></td><td class="num">${e.trust}</td><td class="num">${e.frames}</td><td>${esc(e.truth || "–")}</td><td><span class="mark ${e.res === "ok" ? "ok" : e.res === "bad" ? "bad" : e.res === "honest" ? "honest" : ""}">${M[e.res]}</span></td></tr>`).join("");
+    $("logN").textContent = `${L.length} tests`;
+  }
+  const m = await fetch("/api/results").then(r => r.json()).catch(() => ({}));
+  if (m.closed) { const A = m.closed["All three areas"];
+    $("benchNums").innerHTML = `Accuracy<b>${fmt(A.accuracy)}</b> · Precision<b>${fmt(A.precision)}</b> · Recall<b>${fmt(A.recall)}</b> · F1<b>${A.f1.toFixed(3)}</b> · open the figures below for details`; }
+  requestAnimationFrame(() => requestAnimationFrame(() => document.querySelectorAll(".report [data-w]").forEach(e => e.style[e.dataset.p || "width"] = e.dataset.w)));
+  countAll();
+}
+function countAll() {
+  document.querySelectorAll(".report .cu").forEach(el => { const to = +el.dataset.to, t0 = performance.now(), dec = +(el.dataset.dec || 0);
+    const step = t => { const k = Math.min(1, (t - t0) / 900); el.textContent = (to * (1 - Math.pow(1 - k, 3))).toFixed(dec); if (k < 1) requestAnimationFrame(step); }; requestAnimationFrame(step); });
+}
+document.addEventListener("click", e => {
+  const t = e.target.closest(".thumbs button, img.zoomable");
+  if (t) { $("lbImg").src = t.dataset.src || t.src; $("lbCap").textContent = t.dataset.cap || ""; $("lb").classList.add("open"); }
+  else if (e.target.closest("#lb")) $("lb").classList.remove("open");
+});
+
+$("main").onload = placeBox; addEventListener("resize", placeBox);
+$("play").onclick = $("mid").onclick = $("navPlay").onclick = toggle;
+$("prev").onclick = () => { stop(); show(i - 1); }; $("next").onclick = () => { stop(); show(i + 1); };
+$("first").onclick = () => { stop(); show(0); }; $("last").onclick = () => { stop(); if (data) show(data.frames.length - 1); };
+$("tabTest").onclick = () => tab(false); $("tabUpload").onclick = () => tab(true);
+$("navHome").onclick = () => page(false);
+$("logClear").onclick = () => { writeLog([]); fillReport(); }; $("navReport").onclick = () => page(true); $("repClose").onclick = () => page(false);
+$("navUpload").onclick = () => { page(false); tab(true); };
+$("setSel").onchange = () => { fillLabels(); $("items").firstChild?.click(); };
+$("labelSel").onchange = () => { fillItems(); $("items").firstChild?.click(); };
+$("file").onchange = e => send(e.target.files);
+const drop = $("drop");
+drop.ondragover = e => { e.preventDefault(); drop.classList.add("over"); };
+drop.ondragleave = () => drop.classList.remove("over");
+drop.ondrop = e => { e.preventDefault(); drop.classList.remove("over"); send(e.dataTransfer.files); };
+$("navHelp").onclick = () => $("help").classList.add("open");
+$("helpClose").onclick = () => $("help").classList.remove("open");
+$("help").onclick = e => { if (e.target === $("help")) $("help").classList.remove("open"); };
+document.onkeydown = e => {
+  if (e.target.tagName === "SELECT" || e.target.tagName === "INPUT") return;
+  if (e.key === " ") { e.preventDefault(); toggle(); }
+  if (e.key === "ArrowRight") { stop(); show(i + 1); }
+  if (e.key === "ArrowLeft") { stop(); show(i - 1); }
+  if (e.key === "Escape") { $("help").classList.remove("open"); page(false); }
+};
+drawMap(null);
+if (location.hash === "#report") page(true);
+
+fetch("/api/sequences").then(r => r.json()).then(list => {
+  all = list;
+  if (!list.length) return tab(true);
+  const sets = [...new Set(list.map(s => s.set))];
+  $("setSel").innerHTML = sets.map(s => `<option>${esc(s)}</option>`).join("");
+  $("setSel").value = sets.find(s => s.startsWith("Missouri")) || sets[0]; fillLabels();
+  const oc = [...$("labelSel").options].find(o => /ocelot/i.test(o.value));
+  if (oc) { $("labelSel").value = oc.value; fillItems(); }
+  $("items").firstChild?.click();
+});
+</script>
+</body>
+</html>

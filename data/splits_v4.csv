@@ -1,0 +1,3002 @@
+seq_id,label,split,dataset
+SEQ75006,red_deer,val,Missouri
+SEQ75012,wild_boar,train,Missouri
+SEQ75016,great_tinamou,train,Missouri
+SEQ75023,white_tailed_deer,train,Missouri
+SEQ75057,common_opossum,val,Missouri
+SEQ75103,common_opossum,train,Missouri
+SEQ75104,common_opossum,train,Missouri
+SEQ75107,spiny_rat,train,Missouri
+SEQ75110,spiny_rat,train,Missouri
+SEQ75111,spiny_rat,val,Missouri
+SEQ75112,spiny_rat,train,Missouri
+SEQ75113,spiny_rat,val,Missouri
+SEQ75114,spiny_rat,train,Missouri
+SEQ75115,red_squirrel,train,Missouri
+SEQ75116,red_squirrel,train,Missouri
+SEQ75138,red_deer,train,Missouri
+SEQ75140,european_hare,train,Missouri
+SEQ75162,red_deer,train,Missouri
+SEQ75167,mouflon,test,Missouri
+SEQ75170,mouflon,train,Missouri
+SEQ75179,red_fox,val,Missouri
+SEQ75180,red_fox,train,Missouri
+SEQ75182,red_deer,train,Missouri
+SEQ75183,red_fox,val,Missouri
+SEQ75184,european_hare,test,Missouri
+SEQ75185,red_fox,train,Missouri
+SEQ75186,mouflon,test,Missouri
+SEQ75187,mouflon,train,Missouri
+SEQ75192,red_fox,train,Missouri
+SEQ75195,red_fox,train,Missouri
+SEQ75200,european_hare,train,Missouri
+SEQ75203,european_hare,train,Missouri
+SEQ75204,european_hare,train,Missouri
+SEQ75205,european_hare,train,Missouri
+SEQ75206,european_hare,val,Missouri
+SEQ75207,european_hare,test,Missouri
+SEQ75208,european_hare,train,Missouri
+SEQ75210,european_hare,val,Missouri
+SEQ75211,red_fox,test,Missouri
+SEQ75212,european_hare,train,Missouri
+SEQ75218,european_hare,test,Missouri
+SEQ75219,european_hare,train,Missouri
+SEQ75225,red_fox,test,Missouri
+SEQ75230,european_hare,train,Missouri
+SEQ75231,european_hare,train,Missouri
+SEQ75232,red_fox,train,Missouri
+SEQ75233,red_fox,test,Missouri
+SEQ75234,red_fox,train,Missouri
+SEQ75235,european_hare,train,Missouri
+SEQ75236,european_hare,train,Missouri
+SEQ75245,red_fox,train,Missouri
+SEQ75248,common_opossum,train,Missouri
+SEQ75250,white-nosed_coati,train,Missouri
+SEQ75276,common_opossum,train,Missouri
+SEQ75282,common_opossum,train,Missouri
+SEQ75292,spiny_rat,train,Missouri
+SEQ75293,common_opossum,train,Missouri
+SEQ75294,ocelot,val,Missouri
+SEQ75326,roe_deer,train,Missouri
+SEQ75458,mouflon,test,Missouri
+SEQ75459,red_deer,test,Missouri
+SEQ75460,wild_boar,val,Missouri
+SEQ75472,common_opossum,train,Missouri
+SEQ75473,common_opossum,val,Missouri
+SEQ75480,red_squirrel,train,Missouri
+SEQ75481,red_squirrel,test,Missouri
+SEQ75490,common_opossum,train,Missouri
+SEQ75495,common_opossum,train,Missouri
+SEQ75520,agouti,train,Missouri
+SEQ75528,red_squirrel,train,Missouri
+SEQ75530,common_opossum,test,Missouri
+SEQ75535,great_tinamou,train,Missouri
+SEQ75542,red_squirrel,train,Missouri
+SEQ75547,red_squirrel,train,Missouri
+SEQ75570,common_opossum,val,Missouri
+SEQ75573,spiny_rat,train,Missouri
+SEQ75574,spiny_rat,train,Missouri
+SEQ75582,common_opossum,train,Missouri
+SEQ75583,agouti,val,Missouri
+SEQ75585,agouti,val,Missouri
+SEQ75588,red_squirrel,train,Missouri
+SEQ75593,red_squirrel,test,Missouri
+SEQ75595,white-nosed_coati,train,Missouri
+SEQ75599,white_tailed_deer,train,Missouri
+SEQ75622,common_opossum,train,Missouri
+SEQ75631,roe_deer,train,Missouri
+SEQ75633,mouflon,val,Missouri
+SEQ75637,bird_spec,test,Missouri
+SEQ75655,mouflon,train,Missouri
+SEQ75656,mouflon,train,Missouri
+SEQ75658,mouflon,train,Missouri
+SEQ75659,mouflon,val,Missouri
+SEQ75660,red_fox,train,Missouri
+SEQ75665,mouflon,test,Missouri
+SEQ75680,red_deer,train,Missouri
+SEQ75691,mouflon,train,Missouri
+SEQ75704,red_fox,train,Missouri
+SEQ75705,red_deer,train,Missouri
+SEQ75709,wild_boar,train,Missouri
+SEQ75710,wild_boar,train,Missouri
+SEQ75713,wild_boar,train,Missouri
+SEQ75738,common_opossum,test,Missouri
+SEQ75740,common_opossum,test,Missouri
+SEQ75751,white_tailed_deer,train,Missouri
+SEQ75757,great_tinamou,train,Missouri
+SEQ75764,common_opossum,train,Missouri
+SEQ75771,spiny_rat,val,Missouri
+SEQ75793,red_squirrel,train,Missouri
+SEQ75794,red_squirrel,train,Missouri
+SEQ75804,white_tailed_deer,test,Missouri
+SEQ75838,red_squirrel,train,Missouri
+SEQ75848,common_opossum,test,Missouri
+SEQ75859,great_tinamou,test,Missouri
+SEQ75871,common_opossum,train,Missouri
+SEQ75881,spiny_rat,train,Missouri
+SEQ75886,agouti,train,Missouri
+SEQ75914,common_opossum,train,Missouri
+SEQ75917,great_tinamou,val,Missouri
+SEQ75922,agouti,train,Missouri
+SEQ75930,common_opossum,test,Missouri
+SEQ75931,common_opossum,val,Missouri
+SEQ75935,agouti,train,Missouri
+SEQ75942,common_opossum,train,Missouri
+SEQ75945,common_opossum,train,Missouri
+SEQ75946,great_tinamou,train,Missouri
+SEQ75959,great_tinamou,val,Missouri
+SEQ75972,red_squirrel,train,Missouri
+SEQ75977,great_tinamou,test,Missouri
+SEQ75988,red_fox,train,Missouri
+SEQ75992,european_hare,train,Missouri
+SEQ75993,european_hare,train,Missouri
+SEQ75994,mouflon,train,Missouri
+SEQ75995,red_deer,train,Missouri
+SEQ76011,roe_deer,test,Missouri
+SEQ76021,mouflon,train,Missouri
+SEQ76025,red_fox,train,Missouri
+SEQ76026,mouflon,train,Missouri
+SEQ76029,red_deer,val,Missouri
+SEQ76031,mouflon,train,Missouri
+SEQ76032,mouflon,train,Missouri
+SEQ76039,red_fox,train,Missouri
+SEQ76040,mouflon,val,Missouri
+SEQ76042,mouflon,train,Missouri
+SEQ76043,european_hare,train,Missouri
+SEQ76061,red_deer,train,Missouri
+SEQ76076,white-nosed_coati,train,Missouri
+SEQ76082,red_squirrel,val,Missouri
+SEQ76087,great_tinamou,val,Missouri
+SEQ76097,agouti,train,Missouri
+SEQ76127,agouti,train,Missouri
+SEQ76129,agouti,train,Missouri
+SEQ76152,common_opossum,test,Missouri
+SEQ76161,agouti,train,Missouri
+SEQ76166,spiny_rat,test,Missouri
+SEQ76180,red_squirrel,train,Missouri
+SEQ76187,common_opossum,train,Missouri
+SEQ76189,ocelot,train,Missouri
+SEQ76194,common_opossum,train,Missouri
+SEQ76195,common_opossum,train,Missouri
+SEQ76202,red_squirrel,train,Missouri
+SEQ76203,white_tailed_deer,train,Missouri
+SEQ76215,paca,train,Missouri
+SEQ76217,agouti,train,Missouri
+SEQ76222,agouti,train,Missouri
+SEQ76245,agouti,train,Missouri
+SEQ76250,ocelot,train,Missouri
+SEQ76251,white-nosed_coati,train,Missouri
+SEQ76268,wild_boar,train,Missouri
+SEQ76271,wild_boar,train,Missouri
+SEQ76275,red_deer,test,Missouri
+SEQ76278,red_deer,train,Missouri
+SEQ76279,red_deer,train,Missouri
+SEQ76285,wild_boar,val,Missouri
+SEQ76286,wild_boar,train,Missouri
+SEQ76292,red_fox,train,Missouri
+SEQ76306,red_deer,train,Missouri
+SEQ76311,wild_boar,train,Missouri
+SEQ76314,wild_boar,val,Missouri
+SEQ76322,wild_boar,train,Missouri
+SEQ76323,wild_boar,train,Missouri
+SEQ76325,wild_boar,train,Missouri
+SEQ76326,wild_boar,train,Missouri
+SEQ76328,wild_boar,train,Missouri
+SEQ76336,red_fox,test,Missouri
+SEQ76340,roe_deer,train,Missouri
+SEQ76349,roe_deer,train,Missouri
+SEQ76355,wild_boar,val,Missouri
+SEQ76356,wild_boar,val,Missouri
+SEQ76358,wild_boar,train,Missouri
+SEQ76359,wild_boar,test,Missouri
+SEQ76362,wild_boar,test,Missouri
+SEQ76365,wild_boar,train,Missouri
+SEQ76366,wild_boar,train,Missouri
+SEQ76374,wild_boar,train,Missouri
+SEQ76378,wild_boar,train,Missouri
+SEQ76380,red_deer,val,Missouri
+SEQ76382,wild_boar,train,Missouri
+SEQ76384,wild_boar,train,Missouri
+SEQ76388,european_hare,test,Missouri
+SEQ76392,roe_deer,train,Missouri
+SEQ76394,wild_boar,train,Missouri
+SEQ76398,red_deer,train,Missouri
+SEQ76400,wild_boar,train,Missouri
+SEQ76409,wild_boar,train,Missouri
+SEQ76415,wild_boar,train,Missouri
+SEQ76417,wild_boar,test,Missouri
+SEQ76419,red_deer,train,Missouri
+SEQ76420,wild_boar,val,Missouri
+SEQ76423,wild_boar,train,Missouri
+SEQ76431,red_deer,train,Missouri
+SEQ76434,red_deer,train,Missouri
+SEQ76435,wild_boar,train,Missouri
+SEQ76436,wild_boar,train,Missouri
+SEQ76443,roe_deer,train,Missouri
+SEQ76448,wild_boar,train,Missouri
+SEQ76449,wild_boar,val,Missouri
+SEQ76452,wild_boar,train,Missouri
+SEQ76466,red_fox,train,Missouri
+SEQ76468,red_fox,train,Missouri
+SEQ76476,wild_boar,val,Missouri
+SEQ76490,roe_deer,val,Missouri
+SEQ76493,red_deer,train,Missouri
+SEQ76494,red_deer,val,Missouri
+SEQ76498,roe_deer,train,Missouri
+SEQ76499,wild_boar,test,Missouri
+SEQ76509,wild_boar,train,Missouri
+SEQ76512,red_deer,train,Missouri
+SEQ76514,red_deer,val,Missouri
+SEQ76517,wild_boar,train,Missouri
+SEQ76529,wild_boar,train,Missouri
+SEQ76535,wild_boar,val,Missouri
+SEQ76584,red_fox,train,Missouri
+SEQ76591,red_fox,test,Missouri
+SEQ76593,wild_boar,test,Missouri
+SEQ76595,european_hare,train,Missouri
+SEQ76604,red_deer,train,Missouri
+SEQ76606,red_deer,train,Missouri
+SEQ76615,roe_deer,train,Missouri
+SEQ76617,red_deer,train,Missouri
+SEQ76624,roe_deer,train,Missouri
+SEQ76634,roe_deer,val,Missouri
+SEQ76645,wild_boar,train,Missouri
+SEQ76646,red_deer,train,Missouri
+SEQ76649,roe_deer,train,Missouri
+SEQ76652,wild_boar,train,Missouri
+SEQ76680,red_deer,train,Missouri
+SEQ76685,roe_deer,train,Missouri
+SEQ76689,wild_boar,train,Missouri
+SEQ76694,wild_boar,train,Missouri
+SEQ76695,wild_boar,val,Missouri
+SEQ76696,wild_boar,train,Missouri
+SEQ76704,red_deer,test,Missouri
+SEQ76705,red_deer,train,Missouri
+SEQ76723,roe_deer,test,Missouri
+SEQ76745,roe_deer,train,Missouri
+SEQ76755,roe_deer,test,Missouri
+SEQ76756,red_deer,val,Missouri
+SEQ76758,red_deer,train,Missouri
+SEQ76759,red_deer,train,Missouri
+SEQ76766,red_fox,test,Missouri
+SEQ76781,roe_deer,train,Missouri
+SEQ76796,red_deer,train,Missouri
+SEQ76811,roe_deer,val,Missouri
+SEQ76812,mouflon,train,Missouri
+SEQ76818,red_deer,train,Missouri
+SEQ76828,roe_deer,train,Missouri
+SEQ76841,roe_deer,test,Missouri
+SEQ76853,red_deer,val,Missouri
+SEQ76854,roe_deer,train,Missouri
+SEQ76856,wild_boar,train,Missouri
+SEQ76857,wild_boar,val,Missouri
+SEQ76865,red_deer,test,Missouri
+SEQ76872,european_hare,val,Missouri
+SEQ76885,red_deer,train,Missouri
+SEQ76887,european_hare,test,Missouri
+SEQ76899,roe_deer,train,Missouri
+SEQ76908,red_deer,train,Missouri
+SEQ76919,mouflon,test,Missouri
+SEQ76926,wild_boar,train,Missouri
+SEQ76935,roe_deer,train,Missouri
+SEQ76938,roe_deer,val,Missouri
+SEQ76941,roe_deer,test,Missouri
+SEQ76942,roe_deer,train,Missouri
+SEQ76952,red_deer,test,Missouri
+SEQ76953,red_deer,val,Missouri
+SEQ76958,wild_boar,train,Missouri
+SEQ76959,red_fox,train,Missouri
+SEQ76964,wild_boar,train,Missouri
+SEQ76965,roe_deer,train,Missouri
+SEQ76966,red_fox,train,Missouri
+SEQ76967,red_fox,train,Missouri
+SEQ76971,red_deer,train,Missouri
+SEQ76976,wild_boar,train,Missouri
+SEQ76982,red_fox,val,Missouri
+SEQ76987,wild_boar,train,Missouri
+SEQ76990,red_deer,train,Missouri
+SEQ77000,wild_boar,train,Missouri
+SEQ77005,wild_boar,train,Missouri
+SEQ77006,wild_boar,train,Missouri
+SEQ77010,red_deer,train,Missouri
+SEQ77011,roe_deer,train,Missouri
+SEQ77013,red_deer,train,Missouri
+SEQ77014,roe_deer,train,Missouri
+SEQ77015,roe_deer,train,Missouri
+SEQ77021,red_deer,val,Missouri
+SEQ77022,red_deer,test,Missouri
+SEQ77028,roe_deer,train,Missouri
+SEQ77046,roe_deer,train,Missouri
+SEQ77059,wild_boar,train,Missouri
+SEQ77062,wild_boar,test,Missouri
+SEQ77063,wild_boar,train,Missouri
+SEQ77068,european_hare,train,Missouri
+SEQ77071,red_deer,train,Missouri
+SEQ77075,red_deer,train,Missouri
+SEQ77077,red_deer,train,Missouri
+SEQ77082,red_deer,test,Missouri
+SEQ77087,red_deer,train,Missouri
+SEQ77089,red_deer,train,Missouri
+SEQ77098,wild_boar,train,Missouri
+SEQ77101,red_deer,test,Missouri
+SEQ77111,european_hare,test,Missouri
+SEQ77115,european_hare,train,Missouri
+SEQ77116,european_hare,train,Missouri
+SEQ77126,mouflon,train,Missouri
+SEQ77130,mouflon,train,Missouri
+SEQ77139,roe_deer,train,Missouri
+SEQ77140,red_fox,val,Missouri
+SEQ77144,red_fox,train,Missouri
+SEQ77147,roe_deer,val,Missouri
+SEQ77152,red_fox,train,Missouri
+SEQ77153,roe_deer,train,Missouri
+SEQ77155,european_hare,val,Missouri
+SEQ77160,mouflon,train,Missouri
+SEQ77227,roe_deer,train,Missouri
+SEQ77231,red_deer,test,Missouri
+SEQ77232,mouflon,test,Missouri
+SEQ77241,european_hare,train,Missouri
+SEQ77256,european_hare,train,Missouri
+SEQ77260,european_hare,val,Missouri
+SEQ77270,red_fox,val,Missouri
+SEQ77271,red_deer,train,Missouri
+SEQ77275,red_fox,test,Missouri
+SEQ77276,european_hare,train,Missouri
+SEQ77278,red_fox,val,Missouri
+SEQ77282,mouflon,test,Missouri
+SEQ77283,mouflon,val,Missouri
+SEQ77293,mouflon,train,Missouri
+SEQ77299,european_hare,test,Missouri
+SEQ77304,mouflon,train,Missouri
+SEQ77305,mouflon,val,Missouri
+SEQ77306,mouflon,train,Missouri
+SEQ77307,mouflon,train,Missouri
+SEQ77308,mouflon,test,Missouri
+SEQ77314,mouflon,train,Missouri
+SEQ77316,mouflon,train,Missouri
+SEQ77320,red_fox,train,Missouri
+SEQ77321,red_deer,val,Missouri
+SEQ77326,mouflon,train,Missouri
+SEQ77327,mouflon,train,Missouri
+SEQ77328,mouflon,train,Missouri
+SEQ77334,european_hare,test,Missouri
+SEQ77339,european_hare,test,Missouri
+SEQ77350,roe_deer,train,Missouri
+SEQ77353,mouflon,train,Missouri
+SEQ77354,mouflon,train,Missouri
+SEQ77355,mouflon,train,Missouri
+SEQ77364,red_fox,train,Missouri
+SEQ77366,mouflon,train,Missouri
+SEQ77370,european_hare,train,Missouri
+SEQ77381,red_deer,train,Missouri
+SEQ77397,mouflon,train,Missouri
+SEQ77398,mouflon,train,Missouri
+SEQ77399,mouflon,train,Missouri
+SEQ77419,roe_deer,test,Missouri
+SEQ77427,mouflon,train,Missouri
+SEQ77436,mouflon,val,Missouri
+SEQ77438,mouflon,train,Missouri
+SEQ77464,mouflon,test,Missouri
+SEQ77465,mouflon,train,Missouri
+SEQ77482,european_hare,train,Missouri
+SEQ77484,mouflon,train,Missouri
+SEQ77489,red_fox,train,Missouri
+SEQ77494,wood_mouse,train,Missouri
+SEQ77497,wood_mouse,train,Missouri
+SEQ77501,wood_mouse,test,Missouri
+SEQ77503,wood_mouse,test,Missouri
+SEQ77507,wood_mouse,train,Missouri
+SEQ77509,wood_mouse,train,Missouri
+SEQ77511,wood_mouse,val,Missouri
+SEQ77514,wood_mouse,train,Missouri
+SEQ77516,wood_mouse,train,Missouri
+SEQ77519,wood_mouse,train,Missouri
+SEQ77520,wood_mouse,train,Missouri
+SEQ77522,wood_mouse,train,Missouri
+SEQ77523,wood_mouse,train,Missouri
+SEQ77524,wood_mouse,train,Missouri
+SEQ77527,wood_mouse,train,Missouri
+SEQ77528,wood_mouse,train,Missouri
+SEQ77540,wood_mouse,train,Missouri
+SEQ77544,wood_mouse,train,Missouri
+SEQ77585,wood_mouse,train,Missouri
+SEQ77593,wood_mouse,test,Missouri
+SEQ77594,wood_mouse,train,Missouri
+SEQ77597,wood_mouse,train,Missouri
+SEQ77600,wood_mouse,train,Missouri
+SEQ77602,wood_mouse,val,Missouri
+SEQ77609,wood_mouse,train,Missouri
+SEQ77614,wood_mouse,train,Missouri
+SEQ77618,wood_mouse,train,Missouri
+SEQ77619,wood_mouse,val,Missouri
+SEQ77621,wood_mouse,train,Missouri
+SEQ77622,wood_mouse,train,Missouri
+SEQ77623,wood_mouse,test,Missouri
+SEQ77625,wood_mouse,train,Missouri
+SEQ77630,wood_mouse,train,Missouri
+SEQ77632,wood_mouse,train,Missouri
+SEQ77636,wood_mouse,test,Missouri
+SEQ77638,wood_mouse,val,Missouri
+SEQ77640,wood_mouse,test,Missouri
+SEQ77641,wood_mouse,train,Missouri
+SEQ77642,wood_mouse,train,Missouri
+SEQ77643,wood_mouse,train,Missouri
+SEQ77646,wood_mouse,train,Missouri
+SEQ77650,wood_mouse,train,Missouri
+SEQ77651,wood_mouse,train,Missouri
+SEQ77653,wood_mouse,train,Missouri
+SEQ77658,wood_mouse,train,Missouri
+SEQ77659,wood_mouse,train,Missouri
+SEQ77661,wood_mouse,train,Missouri
+SEQ77662,wood_mouse,train,Missouri
+SEQ77663,wood_mouse,val,Missouri
+SEQ77666,wood_mouse,val,Missouri
+SEQ77673,wood_mouse,val,Missouri
+SEQ77678,wood_mouse,train,Missouri
+SEQ77685,wood_mouse,train,Missouri
+SEQ77689,wood_mouse,val,Missouri
+SEQ77691,wood_mouse,train,Missouri
+SEQ77695,wood_mouse,test,Missouri
+SEQ77697,wood_mouse,train,Missouri
+SEQ77700,wood_mouse,val,Missouri
+SEQ77705,wood_mouse,test,Missouri
+SEQ77707,wood_mouse,test,Missouri
+SEQ77709,wood_mouse,val,Missouri
+SEQ77714,wood_mouse,train,Missouri
+SEQ77717,wood_mouse,test,Missouri
+SEQ77718,wood_mouse,train,Missouri
+SEQ77719,wood_mouse,train,Missouri
+SEQ77722,wood_mouse,val,Missouri
+SEQ77727,wood_mouse,train,Missouri
+SEQ77728,wood_mouse,train,Missouri
+SEQ77731,wood_mouse,train,Missouri
+SEQ77736,wood_mouse,train,Missouri
+SEQ77737,wood_mouse,train,Missouri
+SEQ77739,wood_mouse,train,Missouri
+SEQ78206,wood_mouse,train,Missouri
+SEQ78220,wood_mouse,val,Missouri
+SEQ78222,wood_mouse,train,Missouri
+SEQ78223,wood_mouse,test,Missouri
+SEQ78224,wood_mouse,train,Missouri
+SEQ78225,wood_mouse,train,Missouri
+SEQ78226,wood_mouse,test,Missouri
+SEQ78237,wood_mouse,train,Missouri
+SEQ78241,wood_mouse,val,Missouri
+SEQ78243,wood_mouse,test,Missouri
+SEQ78244,wood_mouse,train,Missouri
+SEQ78245,wood_mouse,train,Missouri
+SEQ78247,wood_mouse,test,Missouri
+SEQ78248,wood_mouse,train,Missouri
+SEQ78249,wood_mouse,test,Missouri
+SEQ78254,wood_mouse,train,Missouri
+SEQ78261,wood_mouse,train,Missouri
+SEQ78262,wood_mouse,train,Missouri
+SEQ78265,wood_mouse,train,Missouri
+SEQ78266,wood_mouse,train,Missouri
+SEQ78268,wood_mouse,val,Missouri
+SEQ78273,wood_mouse,train,Missouri
+SEQ78275,wood_mouse,train,Missouri
+SEQ78278,wood_mouse,val,Missouri
+SEQ78279,wood_mouse,train,Missouri
+SEQ78282,wood_mouse,train,Missouri
+SEQ78287,wood_mouse,train,Missouri
+SEQ78288,wood_mouse,train,Missouri
+SEQ79407,red_fox,train,Missouri
+SEQ79408,european_hare,train,Missouri
+SEQ79446,european_hare,train,Missouri
+SEQ79460,roe_deer,train,Missouri
+SEQ79474,red_fox,train,Missouri
+SEQ79476,wild_boar,train,Missouri
+SEQ79478,european_hare,train,Missouri
+SEQ79489,mouflon,train,Missouri
+SEQ79495,red_fox,train,Missouri
+SEQ79499,red_fox,train,Missouri
+SEQ79508,european_hare,train,Missouri
+SEQ79510,european_hare,train,Missouri
+SEQ79511,european_hare,train,Missouri
+SEQ79513,mouflon,train,Missouri
+SEQ79517,european_hare,train,Missouri
+SEQ79519,red_fox,train,Missouri
+SEQ79533,coiban_agouti,train,Missouri
+SEQ79595,coiban_agouti,test,Missouri
+SEQ79598,coiban_agouti,test,Missouri
+SEQ79608,coiban_agouti,train,Missouri
+SEQ79635,wild_boar,train,Missouri
+SEQ79643,wild_boar,train,Missouri
+SEQ79644,wild_boar,train,Missouri
+SEQ79667,coiban_agouti,train,Missouri
+SEQ79668,coiban_agouti,train,Missouri
+SEQ79681,red_fox,train,Missouri
+SEQ79682,european_hare,test,Missouri
+SEQ79686,red_deer,train,Missouri
+SEQ79687,mouflon,train,Missouri
+SEQ79688,mouflon,val,Missouri
+SEQ79690,mouflon,test,Missouri
+SEQ79722,european_hare,train,Missouri
+SEQ79723,roe_deer,train,Missouri
+SEQ79732,roe_deer,train,Missouri
+SEQ79750,wild_boar,train,Missouri
+SEQ79761,roe_deer,train,Missouri
+SEQ79764,roe_deer,test,Missouri
+SEQ79773,wild_boar,test,Missouri
+SEQ79776,red_fox,train,Missouri
+SEQ79783,wild_boar,train,Missouri
+SEQ79784,red_fox,train,Missouri
+SEQ79796,european_hare,train,Missouri
+SEQ79799,roe_deer,train,Missouri
+SEQ79814,red_fox,val,Missouri
+SEQ79819,european_hare,val,Missouri
+SEQ79822,roe_deer,train,Missouri
+SEQ79832,roe_deer,test,Missouri
+SEQ79848,red_fox,train,Missouri
+SEQ79849,wild_boar,train,Missouri
+SEQ79850,wild_boar,train,Missouri
+SEQ79852,red_fox,train,Missouri
+SEQ79853,red_fox,train,Missouri
+SEQ79854,red_fox,test,Missouri
+SEQ79855,red_fox,train,Missouri
+SEQ79856,red_fox,train,Missouri
+SEQ79857,red_fox,train,Missouri
+SEQ79861,red_fox,train,Missouri
+SEQ79862,red_fox,test,Missouri
+SEQ79863,red_fox,train,Missouri
+SEQ79864,wild_boar,test,Missouri
+SEQ79866,red_fox,train,Missouri
+SEQ79868,red_fox,train,Missouri
+SEQ79869,red_fox,train,Missouri
+SEQ79871,red_fox,val,Missouri
+SEQ79875,european_hare,train,Missouri
+SEQ79876,roe_deer,train,Missouri
+SEQ79881,roe_deer,val,Missouri
+SEQ79885,european_hare,train,Missouri
+SEQ79888,red_deer,train,Missouri
+SEQ79902,roe_deer,train,Missouri
+SEQ79905,roe_deer,test,Missouri
+SEQ79909,wild_boar,val,Missouri
+SEQ79911,red_deer,train,Missouri
+SEQ79924,roe_deer,train,Missouri
+SEQ79933,roe_deer,train,Missouri
+SEQ79934,roe_deer,train,Missouri
+SEQ79936,roe_deer,val,Missouri
+SEQ79939,roe_deer,train,Missouri
+SEQ79947,mouflon,train,Missouri
+SEQ79953,red_deer,train,Missouri
+SEQ79954,roe_deer,test,Missouri
+SEQ79955,roe_deer,train,Missouri
+SEQ79974,bird_spec,train,Missouri
+SEQ79995,coiban_agouti,train,Missouri
+SEQ80009,coiban_agouti,train,Missouri
+SEQ80015,coiban_agouti,train,Missouri
+SEQ80017,coiban_agouti,train,Missouri
+SEQ80019,coiban_agouti,val,Missouri
+SEQ80030,coiban_agouti,train,Missouri
+SEQ80045,bird_spec,test,Missouri
+SEQ80053,coiban_agouti,train,Missouri
+SEQ80068,coiban_agouti,train,Missouri
+SEQ80077,bird_spec,train,Missouri
+SEQ80079,bird_spec,test,Missouri
+SEQ80082,bird_spec,train,Missouri
+SEQ80085,bird_spec,test,Missouri
+SEQ80097,coiban_agouti,train,Missouri
+SEQ80106,coiban_agouti,val,Missouri
+SEQ80110,bird_spec,train,Missouri
+SEQ80113,coiban_agouti,test,Missouri
+SEQ80116,bird_spec,test,Missouri
+SEQ80118,bird_spec,train,Missouri
+SEQ80119,coiban_agouti,train,Missouri
+SEQ80125,bird_spec,train,Missouri
+SEQ80126,bird_spec,val,Missouri
+SEQ80135,red_deer,test,Missouri
+SEQ80136,roe_deer,test,Missouri
+SEQ80140,roe_deer,train,Missouri
+SEQ80146,red_deer,train,Missouri
+SEQ80152,red_deer,train,Missouri
+SEQ80154,red_deer,train,Missouri
+SEQ80161,red_deer,train,Missouri
+SEQ80162,red_deer,val,Missouri
+SEQ80172,red_deer,train,Missouri
+SEQ80177,wild_boar,train,Missouri
+SEQ80185,red_deer,train,Missouri
+SEQ80189,red_fox,train,Missouri
+SEQ80191,red_fox,train,Missouri
+SEQ80207,roe_deer,val,Missouri
+SEQ80213,wild_boar,train,Missouri
+SEQ80216,wild_boar,train,Missouri
+SEQ80226,wild_boar,test,Missouri
+SEQ80227,wild_boar,val,Missouri
+SEQ80228,wild_boar,train,Missouri
+SEQ80234,wild_boar,train,Missouri
+SEQ80239,roe_deer,test,Missouri
+SEQ80252,roe_deer,train,Missouri
+SEQ80257,roe_deer,train,Missouri
+SEQ80260,roe_deer,train,Missouri
+SEQ80261,roe_deer,train,Missouri
+SEQ80271,roe_deer,train,Missouri
+SEQ80283,wild_boar,val,Missouri
+SEQ80295,red_deer,train,Missouri
+SEQ80309,red_deer,test,Missouri
+SEQ80320,wild_boar,test,Missouri
+SEQ80323,wild_boar,train,Missouri
+SEQ80324,red_deer,train,Missouri
+SEQ80325,wild_boar,val,Missouri
+SEQ80331,wild_boar,test,Missouri
+SEQ80332,wild_boar,train,Missouri
+SEQ80337,roe_deer,train,Missouri
+SEQ80339,wild_boar,train,Missouri
+SEQ80347,roe_deer,train,Missouri
+SEQ80359,red_deer,train,Missouri
+SEQ80360,red_deer,train,Missouri
+SEQ80373,roe_deer,test,Missouri
+SEQ80376,roe_deer,test,Missouri
+SEQ80378,red_deer,train,Missouri
+SEQ80385,red_deer,train,Missouri
+SEQ80396,red_fox,train,Missouri
+SEQ80398,red_deer,val,Missouri
+SEQ80399,red_deer,train,Missouri
+SEQ80402,red_deer,val,Missouri
+SEQ80408,red_fox,train,Missouri
+SEQ80411,roe_deer,val,Missouri
+SEQ80416,wild_boar,train,Missouri
+SEQ80422,red_deer,train,Missouri
+SEQ80424,red_deer,test,Missouri
+SEQ80430,roe_deer,train,Missouri
+SEQ80434,red_deer,train,Missouri
+SEQ80435,red_deer,test,Missouri
+SEQ80439,wild_boar,train,Missouri
+SEQ80440,roe_deer,val,Missouri
+SEQ80452,red_deer,train,Missouri
+SEQ80463,red_deer,test,Missouri
+SEQ80480,roe_deer,train,Missouri
+SEQ80483,roe_deer,train,Missouri
+SEQ80501,wild_boar,train,Missouri
+SEQ80502,wild_boar,train,Missouri
+SEQ80505,red_deer,train,Missouri
+SEQ80506,roe_deer,train,Missouri
+SEQ80508,roe_deer,train,Missouri
+SEQ80527,roe_deer,train,Missouri
+SEQ80528,roe_deer,val,Missouri
+SEQ80530,roe_deer,train,Missouri
+SEQ80532,roe_deer,val,Missouri
+SEQ80535,red_deer,train,Missouri
+SEQ80536,red_deer,val,Missouri
+SEQ80541,coiban_agouti,val,Missouri
+SEQ80544,coiban_agouti,test,Missouri
+SEQ80556,red_deer,train,Missouri
+SEQ80559,roe_deer,train,Missouri
+SEQ80588,roe_deer,train,Missouri
+SEQ80592,roe_deer,train,Missouri
+SEQ80604,roe_deer,train,Missouri
+SEQ80606,red_deer,train,Missouri
+SEQ80611,wild_boar,train,Missouri
+SEQ80612,european_hare,train,Missouri
+SEQ80619,red_deer,test,Missouri
+SEQ80624,red_deer,train,Missouri
+SEQ80662,european_hare,train,Missouri
+SEQ80673,european_hare,train,Missouri
+SEQ80674,european_hare,train,Missouri
+SEQ80680,coiban_agouti,train,Missouri
+SEQ80721,mouflon,train,Missouri
+SEQ80723,european_hare,train,Missouri
+SEQ80745,european_hare,train,Missouri
+SEQ80750,mouflon,val,Missouri
+SEQ80752,mouflon,train,Missouri
+SEQ80770,mouflon,train,Missouri
+SEQ80772,mouflon,train,Missouri
+SEQ80774,mouflon,val,Missouri
+SEQ80775,mouflon,train,Missouri
+SEQ80777,mouflon,val,Missouri
+SEQ80787,european_hare,val,Missouri
+SEQ80788,mouflon,test,Missouri
+SEQ80791,mouflon,train,Missouri
+SEQ80792,mouflon,train,Missouri
+SEQ80794,roe_deer,train,Missouri
+SEQ80795,mouflon,val,Missouri
+SEQ80803,european_hare,train,Missouri
+SEQ80804,european_hare,train,Missouri
+SEQ80805,european_hare,train,Missouri
+SEQ80806,european_hare,val,Missouri
+SEQ80809,european_hare,train,Missouri
+SEQ80810,european_hare,test,Missouri
+SEQ80811,european_hare,train,Missouri
+SEQ80812,european_hare,train,Missouri
+SEQ80816,red_deer,train,Missouri
+SEQ80817,european_hare,train,Missouri
+SEQ80819,mouflon,train,Missouri
+SEQ80829,european_hare,val,Missouri
+SEQ80830,european_hare,val,Missouri
+SEQ80892,red_squirrel,train,Missouri
+SEQ80899,red_brocket_deer,train,Missouri
+SEQ80904,white-nosed_coati,test,Missouri
+SEQ80911,red_brocket_deer,train,Missouri
+SEQ80916,white_tailed_deer,val,Missouri
+SEQ80929,spiny_rat,train,Missouri
+SEQ80930,common_opossum,test,Missouri
+SEQ80931,common_opossum,train,Missouri
+SEQ80932,white-nosed_coati,test,Missouri
+SEQ80935,spiny_rat,val,Missouri
+SEQ80957,spiny_rat,val,Missouri
+SEQ80977,spiny_rat,test,Missouri
+SEQ80989,spiny_rat,train,Missouri
+SEQ80998,common_opossum,train,Missouri
+SEQ81004,bird_spec,train,Missouri
+SEQ81005,bird_spec,val,Missouri
+SEQ81006,agouti,train,Missouri
+SEQ81008,spiny_rat,test,Missouri
+SEQ81022,common_opossum,train,Missouri
+SEQ81024,red_squirrel,val,Missouri
+SEQ81026,bird_spec,test,Missouri
+SEQ81027,great_tinamou,train,Missouri
+SEQ81044,mouflon,train,Missouri
+SEQ81047,mouflon,train,Missouri
+SEQ81048,mouflon,train,Missouri
+SEQ81054,european_hare,train,Missouri
+SEQ81055,european_hare,test,Missouri
+SEQ81057,european_hare,train,Missouri
+SEQ81058,european_hare,val,Missouri
+SEQ81062,european_hare,val,Missouri
+SEQ81066,european_hare,test,Missouri
+SEQ81068,european_hare,train,Missouri
+SEQ81076,european_hare,train,Missouri
+SEQ81077,european_hare,train,Missouri
+SEQ81092,european_hare,train,Missouri
+SEQ81093,european_hare,train,Missouri
+SEQ81095,mouflon,train,Missouri
+SEQ81099,roe_deer,train,Missouri
+SEQ81108,coiban_agouti,train,Missouri
+SEQ81110,coiban_agouti,train,Missouri
+SEQ81114,coiban_agouti,val,Missouri
+SEQ81120,coiban_agouti,train,Missouri
+SEQ81129,coiban_agouti,train,Missouri
+SEQ81149,coiban_agouti,train,Missouri
+SEQ81153,coiban_agouti,train,Missouri
+SEQ81168,bird_spec,train,Missouri
+SEQ81177,coiban_agouti,train,Missouri
+SEQ81212,coiban_agouti,train,Missouri
+SEQ81223,coiban_agouti,train,Missouri
+SEQ81231,coiban_agouti,val,Missouri
+SEQ81234,coiban_agouti,train,Missouri
+SEQ81235,coiban_agouti,train,Missouri
+SEQ81254,coiban_agouti,train,Missouri
+SEQ81270,coiban_agouti,val,Missouri
+SEQ81276,coiban_agouti,train,Missouri
+SEQ81282,red_fox,val,Missouri
+SEQ81287,roe_deer,train,Missouri
+SEQ81288,roe_deer,val,Missouri
+SEQ81296,red_fox,test,Missouri
+SEQ81297,mouflon,train,Missouri
+SEQ81301,mouflon,train,Missouri
+SEQ81302,red_fox,val,Missouri
+SEQ81303,mouflon,test,Missouri
+SEQ81306,mouflon,train,Missouri
+SEQ81311,european_hare,val,Missouri
+SEQ81318,roe_deer,train,Missouri
+SEQ81320,european_hare,train,Missouri
+SEQ81335,mouflon,train,Missouri
+SEQ81343,mouflon,train,Missouri
+SEQ81344,mouflon,train,Missouri
+SEQ81346,mouflon,val,Missouri
+SEQ81350,mouflon,train,Missouri
+SEQ81353,mouflon,train,Missouri
+SEQ81357,european_hare,train,Missouri
+SEQ81358,european_hare,train,Missouri
+SEQ81360,european_hare,train,Missouri
+SEQ81362,roe_deer,train,Missouri
+SEQ81372,roe_deer,val,Missouri
+SEQ81374,mouflon,test,Missouri
+SEQ81380,red_deer,train,Missouri
+SEQ81383,common_opossum,test,Missouri
+SEQ81419,great_tinamou,train,Missouri
+SEQ81425,great_tinamou,train,Missouri
+SEQ81427,white-nosed_coati,train,Missouri
+SEQ81435,mouflon,train,Missouri
+SEQ81437,mouflon,test,Missouri
+SEQ81442,mouflon,train,Missouri
+SEQ81443,mouflon,train,Missouri
+SEQ81445,mouflon,val,Missouri
+SEQ81446,mouflon,val,Missouri
+SEQ81448,mouflon,train,Missouri
+SEQ81464,red_squirrel,train,Missouri
+SEQ81466,red_squirrel,train,Missouri
+SEQ81467,white_tailed_deer,test,Missouri
+SEQ81475,red_squirrel,train,Missouri
+SEQ81476,red_squirrel,val,Missouri
+SEQ81480,red_squirrel,train,Missouri
+SEQ81481,red_squirrel,test,Missouri
+SEQ81484,red_squirrel,test,Missouri
+SEQ81489,mouflon,train,Missouri
+SEQ81492,wild_boar,test,Missouri
+SEQ81495,red_deer,train,Missouri
+SEQ81507,agouti,test,Missouri
+SEQ81509,spiny_rat,train,Missouri
+SEQ81517,red_squirrel,val,Missouri
+SEQ81530,agouti,train,Missouri
+SEQ81565,ocelot,test,Missouri
+SEQ81588,agouti,train,Missouri
+SEQ81591,spiny_rat,train,Missouri
+SEQ81612,agouti,train,Missouri
+SEQ81618,ocelot,val,Missouri
+SEQ81633,agouti,train,Missouri
+SEQ81642,bird_spec,train,Missouri
+SEQ81643,great_tinamou,test,Missouri
+SEQ81644,bird_spec,train,Missouri
+SEQ81651,agouti,train,Missouri
+SEQ81663,great_tinamou,train,Missouri
+SEQ81668,mouflon,train,Missouri
+SEQ81670,mouflon,train,Missouri
+SEQ81671,mouflon,train,Missouri
+SEQ81672,mouflon,train,Missouri
+SEQ81675,mouflon,val,Missouri
+SEQ81677,mouflon,train,Missouri
+SEQ81682,mouflon,test,Missouri
+SEQ81692,roe_deer,test,Missouri
+SEQ81700,bird_spec,train,Missouri
+SEQ81709,agouti,val,Missouri
+SEQ81715,common_opossum,train,Missouri
+SEQ81720,bird_spec,train,Missouri
+SEQ81721,red_squirrel,train,Missouri
+SEQ81726,bird_spec,train,Missouri
+SEQ81744,bird_spec,train,Missouri
+SEQ81750,common_opossum,train,Missouri
+SEQ81776,common_opossum,train,Missouri
+SEQ81782,agouti,test,Missouri
+SEQ81788,agouti,train,Missouri
+SEQ81798,common_opossum,train,Missouri
+SEQ81807,common_opossum,train,Missouri
+SEQ81810,bird_spec,val,Missouri
+SEQ81820,common_opossum,val,Missouri
+SEQ81837,common_opossum,train,Missouri
+SEQ81847,agouti,test,Missouri
+SEQ81850,common_opossum,train,Missouri
+SEQ81851,common_opossum,train,Missouri
+SEQ81852,common_opossum,train,Missouri
+SEQ81897,agouti,train,Missouri
+SEQ81918,agouti,train,Missouri
+SEQ81936,common_opossum,train,Missouri
+SEQ81940,common_opossum,train,Missouri
+SEQ81941,common_opossum,train,Missouri
+SEQ81952,red_brocket_deer,train,Missouri
+SEQ81955,agouti,train,Missouri
+SEQ81957,white_tailed_deer,train,Missouri
+SEQ81973,great_tinamou,train,Missouri
+SEQ81978,common_opossum,test,Missouri
+SEQ81993,agouti,train,Missouri
+SEQ82006,agouti,train,Missouri
+SEQ82022,great_tinamou,train,Missouri
+SEQ82023,great_tinamou,test,Missouri
+SEQ82039,great_tinamou,train,Missouri
+SEQ82044,great_tinamou,val,Missouri
+SEQ82054,great_tinamou,train,Missouri
+SEQ82069,great_tinamou,train,Missouri
+SEQ82107,great_tinamou,train,Missouri
+SEQ82108,great_tinamou,train,Missouri
+SEQ82132,coiban_agouti,val,Missouri
+SEQ82143,coiban_agouti,train,Missouri
+SEQ82157,coiban_agouti,train,Missouri
+SEQ82193,coiban_agouti,train,Missouri
+SEQ82194,coiban_agouti,train,Missouri
+SEQ82197,coiban_agouti,train,Missouri
+SEQ82201,coiban_agouti,val,Missouri
+SEQ82205,coiban_agouti,train,Missouri
+SEQ82207,coiban_agouti,train,Missouri
+SEQ82208,coiban_agouti,train,Missouri
+SEQ82210,coiban_agouti,train,Missouri
+SEQ82211,coiban_agouti,train,Missouri
+SEQ82220,coiban_agouti,train,Missouri
+SEQ82228,coiban_agouti,train,Missouri
+SEQ82235,coiban_agouti,train,Missouri
+SEQ82236,coiban_agouti,test,Missouri
+SEQ82241,coiban_agouti,train,Missouri
+SEQ82282,coiban_agouti,test,Missouri
+SEQ82288,coiban_agouti,test,Missouri
+SEQ82289,coiban_agouti,train,Missouri
+SEQ82290,coiban_agouti,train,Missouri
+SEQ82299,bird_spec,train,Missouri
+SEQ82303,coiban_agouti,test,Missouri
+SEQ82308,bird_spec,train,Missouri
+SEQ82359,agouti,test,Missouri
+SEQ82374,great_tinamou,train,Missouri
+SEQ82378,great_tinamou,train,Missouri
+SEQ82384,great_tinamou,train,Missouri
+SEQ82392,great_tinamou,val,Missouri
+SEQ82407,common_opossum,train,Missouri
+SEQ82417,common_opossum,train,Missouri
+SEQ82423,agouti,train,Missouri
+SEQ82442,white-nosed_coati,train,Missouri
+SEQ82446,agouti,train,Missouri
+SEQ82450,common_opossum,train,Missouri
+SEQ82451,red_squirrel,train,Missouri
+SEQ82453,red_squirrel,test,Missouri
+SEQ82475,great_tinamou,train,Missouri
+SEQ82478,great_tinamou,val,Missouri
+SEQ82480,paca,train,Missouri
+SEQ82483,great_tinamou,train,Missouri
+SEQ82489,bird_spec,train,Missouri
+SEQ82496,common_opossum,test,Missouri
+SEQ82521,great_tinamou,test,Missouri
+SEQ82547,white-nosed_coati,train,Missouri
+SEQ82548,white-nosed_coati,train,Missouri
+SEQ82560,agouti,test,Missouri
+SEQ82563,agouti,train,Missouri
+SEQ82591,common_opossum,train,Missouri
+SEQ82605,great_tinamou,train,Missouri
+SEQ82610,red_squirrel,val,Missouri
+SEQ82628,red_squirrel,train,Missouri
+SEQ82634,great_tinamou,train,Missouri
+SEQ82637,great_tinamou,train,Missouri
+SEQ82639,agouti,train,Missouri
+SEQ82640,white-nosed_coati,train,Missouri
+SEQ82641,white-nosed_coati,train,Missouri
+SEQ82646,great_tinamou,train,Missouri
+SEQ82647,red_squirrel,train,Missouri
+SEQ82648,agouti,train,Missouri
+SEQ82649,great_tinamou,test,Missouri
+SEQ82650,great_tinamou,test,Missouri
+SEQ82653,red_squirrel,train,Missouri
+SEQ82660,common_opossum,train,Missouri
+SEQ82671,great_tinamou,val,Missouri
+SEQ82694,coiban_agouti,train,Missouri
+SEQ82698,coiban_agouti,train,Missouri
+SEQ82699,coiban_agouti,train,Missouri
+SEQ82707,coiban_agouti,train,Missouri
+SEQ82722,coiban_agouti,train,Missouri
+SEQ82774,coiban_agouti,train,Missouri
+SEQ82783,coiban_agouti,train,Missouri
+SEQ82790,coiban_agouti,val,Missouri
+SEQ82799,coiban_agouti,test,Missouri
+SEQ82804,coiban_agouti,val,Missouri
+SEQ82806,coiban_agouti,test,Missouri
+SEQ82809,bird_spec,val,Missouri
+SEQ82810,coiban_agouti,train,Missouri
+SEQ82825,coiban_agouti,train,Missouri
+SEQ82837,coiban_agouti,test,Missouri
+SEQ82853,coiban_agouti,train,Missouri
+SEQ82868,coiban_agouti,val,Missouri
+SEQ82875,coiban_agouti,test,Missouri
+SEQ82891,coiban_agouti,train,Missouri
+SEQ82895,coiban_agouti,train,Missouri
+SEQ82916,coiban_agouti,test,Missouri
+SEQ82924,coiban_agouti,val,Missouri
+SEQ82930,coiban_agouti,train,Missouri
+SEQ82940,coiban_agouti,train,Missouri
+SEQ82950,coiban_agouti,test,Missouri
+SEQ82982,coiban_agouti,train,Missouri
+SEQ82991,coiban_agouti,train,Missouri
+SEQ82997,coiban_agouti,train,Missouri
+SEQ83003,coiban_agouti,train,Missouri
+SEQ83008,bird_spec,val,Missouri
+SEQ83009,coiban_agouti,train,Missouri
+SEQ83015,coiban_agouti,train,Missouri
+SEQ83034,coiban_agouti,val,Missouri
+SEQ83049,coiban_agouti,train,Missouri
+SEQ83085,coiban_agouti,train,Missouri
+SEQ83118,coiban_agouti,test,Missouri
+SEQ83122,coiban_agouti,val,Missouri
+SEQ83124,coiban_agouti,train,Missouri
+SEQ83126,coiban_agouti,train,Missouri
+SEQ83139,coiban_agouti,train,Missouri
+SEQ83153,coiban_agouti,train,Missouri
+SEQ83155,coiban_agouti,val,Missouri
+SEQ83171,roe_deer,train,Missouri
+SEQ83180,roe_deer,val,Missouri
+SEQ83183,roe_deer,train,Missouri
+SEQ83194,red_deer,train,Missouri
+SEQ83202,red_deer,train,Missouri
+SEQ83213,european_hare,train,Missouri
+SEQ83218,roe_deer,train,Missouri
+SEQ83225,european_hare,train,Missouri
+SEQ83231,red_deer,train,Missouri
+SEQ83235,roe_deer,train,Missouri
+SEQ83236,red_deer,val,Missouri
+SEQ83238,wild_boar,test,Missouri
+SEQ83244,wild_boar,test,Missouri
+SEQ83246,wild_boar,test,Missouri
+SEQ83391,spiny_rat,train,Missouri
+SEQ83392,bird_spec,train,Missouri
+SEQ83400,spiny_rat,train,Missouri
+SEQ83401,collared_peccary,train,Missouri
+SEQ83403,spiny_rat,train,Missouri
+SEQ83408,common_opossum,test,Missouri
+SEQ83412,spiny_rat,train,Missouri
+SEQ83427,ocelot,train,Missouri
+SEQ83433,spiny_rat,val,Missouri
+SEQ83434,spiny_rat,train,Missouri
+SEQ83436,ocelot,train,Missouri
+SEQ83439,bird_spec,train,Missouri
+SEQ83440,spiny_rat,train,Missouri
+SEQ83441,spiny_rat,train,Missouri
+SEQ83444,bird_spec,train,Missouri
+SEQ83448,bird_spec,train,Missouri
+SEQ83457,bird_spec,val,Missouri
+SEQ83459,bird_spec,val,Missouri
+SEQ83460,white-nosed_coati,train,Missouri
+SEQ83461,spiny_rat,train,Missouri
+SEQ83469,spiny_rat,test,Missouri
+SEQ83470,bird_spec,test,Missouri
+SEQ83471,bird_spec,train,Missouri
+SEQ83474,agouti,train,Missouri
+SEQ83475,bird_spec,val,Missouri
+SEQ83481,spiny_rat,train,Missouri
+SEQ83487,spiny_rat,train,Missouri
+SEQ83495,spiny_rat,train,Missouri
+SEQ83502,ocelot,val,Missouri
+SEQ83504,red_squirrel,train,Missouri
+SEQ83510,common_opossum,train,Missouri
+SEQ83511,common_opossum,train,Missouri
+SEQ83516,red_brocket_deer,test,Missouri
+SEQ83517,red_squirrel,train,Missouri
+SEQ83527,ocelot,train,Missouri
+SEQ83536,common_opossum,test,Missouri
+SEQ83540,paca,val,Missouri
+SEQ83557,ocelot,train,Missouri
+SEQ83559,common_opossum,train,Missouri
+SEQ83560,spiny_rat,train,Missouri
+SEQ83561,red_squirrel,train,Missouri
+SEQ83577,paca,val,Missouri
+SEQ83586,red_squirrel,test,Missouri
+SEQ83592,ocelot,train,Missouri
+SEQ83612,ocelot,val,Missouri
+SEQ83628,paca,train,Missouri
+SEQ83641,spiny_rat,train,Missouri
+SEQ83643,agouti,val,Missouri
+SEQ83651,spiny_rat,train,Missouri
+SEQ83659,white-nosed_coati,train,Missouri
+SEQ83661,spiny_rat,test,Missouri
+SEQ83674,red_squirrel,train,Missouri
+SEQ83699,red_brocket_deer,val,Missouri
+SEQ83701,paca,val,Missouri
+SEQ83727,agouti,train,Missouri
+SEQ83730,agouti,train,Missouri
+SEQ83751,red_squirrel,train,Missouri
+SEQ83765,white-nosed_coati,train,Missouri
+SEQ83782,ocelot,train,Missouri
+SEQ83816,bird_spec,train,Missouri
+SEQ83818,spiny_rat,train,Missouri
+SEQ83827,white-nosed_coati,train,Missouri
+SEQ83835,ocelot,train,Missouri
+SEQ83836,white-nosed_coati,train,Missouri
+SEQ83841,white-nosed_coati,val,Missouri
+SEQ83854,bird_spec,train,Missouri
+SEQ83867,ocelot,train,Missouri
+SEQ83906,paca,train,Missouri
+SEQ83956,bird_spec,train,Missouri
+SEQ83987,common_opossum,train,Missouri
+SEQ83995,spiny_rat,train,Missouri
+SEQ84014,ocelot,test,Missouri
+SEQ84017,bird_spec,val,Missouri
+SEQ84021,red_squirrel,test,Missouri
+SEQ84023,spiny_rat,train,Missouri
+SEQ84033,spiny_rat,train,Missouri
+SEQ84044,ocelot,train,Missouri
+SEQ84055,red_squirrel,val,Missouri
+SEQ84064,red_squirrel,test,Missouri
+SEQ84096,ocelot,train,Missouri
+SEQ84097,ocelot,test,Missouri
+SEQ84106,common_opossum,val,Missouri
+SEQ84127,agouti,train,Missouri
+SEQ84176,ocelot,train,Missouri
+SEQ84187,ocelot,test,Missouri
+SEQ84189,bird_spec,test,Missouri
+SEQ84209,red_brocket_deer,train,Missouri
+SEQ84213,ocelot,val,Missouri
+SEQ84235,bird_spec,train,Missouri
+SEQ84245,ocelot,val,Missouri
+SEQ84259,white-nosed_coati,test,Missouri
+SEQ84287,ocelot,train,Missouri
+SEQ84334,white-nosed_coati,train,Missouri
+SEQ84351,paca,train,Missouri
+SEQ84355,paca,test,Missouri
+SEQ84364,red_squirrel,train,Missouri
+SEQ84366,paca,train,Missouri
+SEQ84409,paca,train,Missouri
+SEQ84411,white-nosed_coati,train,Missouri
+SEQ84459,red_brocket_deer,train,Missouri
+SEQ84502,white-nosed_coati,train,Missouri
+SEQ84505,white-nosed_coati,train,Missouri
+SEQ84506,white-nosed_coati,train,Missouri
+SEQ84513,ocelot,test,Missouri
+SEQ84515,paca,train,Missouri
+SEQ84534,red_brocket_deer,train,Missouri
+SEQ84536,white-nosed_coati,train,Missouri
+SEQ84548,spiny_rat,train,Missouri
+SEQ84551,bird_spec,val,Missouri
+SEQ84554,bird_spec,train,Missouri
+SEQ84561,spiny_rat,train,Missouri
+SEQ84564,bird_spec,train,Missouri
+SEQ84571,bird_spec,test,Missouri
+SEQ84581,collared_peccary,train,Missouri
+SEQ84592,red_squirrel,test,Missouri
+SEQ84595,spiny_rat,train,Missouri
+SEQ84602,agouti,val,Missouri
+SEQ84615,red_squirrel,train,Missouri
+SEQ84618,red_squirrel,train,Missouri
+SEQ84620,agouti,train,Missouri
+SEQ84624,bird_spec,test,Missouri
+SEQ84625,bird_spec,train,Missouri
+SEQ84627,bird_spec,train,Missouri
+SEQ84631,common_opossum,val,Missouri
+SEQ84632,red_squirrel,train,Missouri
+SEQ84641,red_squirrel,train,Missouri
+SEQ84645,spiny_rat,val,Missouri
+SEQ84647,red_squirrel,train,Missouri
+SEQ84673,spiny_rat,train,Missouri
+SEQ84700,spiny_rat,train,Missouri
+SEQ84720,ocelot,train,Missouri
+SEQ84775,spiny_rat,val,Missouri
+SEQ84776,ocelot,val,Missouri
+SEQ84779,bird_spec,val,Missouri
+SEQ84802,agouti,train,Missouri
+SEQ84814,red_squirrel,train,Missouri
+SEQ84825,white-nosed_coati,train,Missouri
+SEQ84826,white-nosed_coati,train,Missouri
+SEQ84840,red_squirrel,train,Missouri
+SEQ84845,red_brocket_deer,train,Missouri
+SEQ84855,agouti,train,Missouri
+SEQ84875,collared_peccary,train,Missouri
+SEQ84882,ocelot,train,Missouri
+SEQ84892,red_squirrel,train,Missouri
+SEQ84902,agouti,train,Missouri
+SEQ84913,red_squirrel,val,Missouri
+SEQ84915,ocelot,train,Missouri
+SEQ84922,red_squirrel,train,Missouri
+SEQ84931,spiny_rat,test,Missouri
+SEQ84962,paca,train,Missouri
+SEQ85000,agouti,val,Missouri
+SEQ85006,paca,train,Missouri
+SEQ85007,paca,train,Missouri
+SEQ85017,red_squirrel,train,Missouri
+SEQ85018,red_brocket_deer,train,Missouri
+SEQ85019,paca,train,Missouri
+SEQ85023,bird_spec,test,Missouri
+SEQ85046,agouti,train,Missouri
+SEQ85095,bird_spec,train,Missouri
+SEQ85096,bird_spec,train,Missouri
+SEQ85098,spiny_rat,train,Missouri
+SEQ85107,white-nosed_coati,val,Missouri
+SEQ85117,bird_spec,train,Missouri
+SEQ85118,bird_spec,train,Missouri
+SEQ85119,bird_spec,train,Missouri
+SEQ85125,red_squirrel,train,Missouri
+SEQ85139,ocelot,train,Missouri
+SEQ85142,ocelot,train,Missouri
+SEQ85150,red_squirrel,train,Missouri
+SEQ85151,red_squirrel,val,Missouri
+SEQ85155,bird_spec,train,Missouri
+SEQ85156,red_squirrel,test,Missouri
+SEQ85158,bird_spec,train,Missouri
+SEQ85159,great_tinamou,test,Missouri
+SEQ85160,bird_spec,train,Missouri
+SEQ85162,bird_spec,train,Missouri
+SEQ85164,ocelot,val,Missouri
+SEQ85173,ocelot,train,Missouri
+SEQ85175,great_tinamou,test,Missouri
+SEQ85232,paca,train,Missouri
+SEQ85233,paca,train,Missouri
+SEQ85243,paca,train,Missouri
+SEQ85256,great_tinamou,train,Missouri
+SEQ85277,red_squirrel,train,Missouri
+SEQ85287,ocelot,train,Missouri
+SEQ85291,agouti,val,Missouri
+SEQ85318,bird_spec,test,Missouri
+SEQ85320,spiny_rat,train,Missouri
+SEQ85330,white-nosed_coati,train,Missouri
+SEQ85334,bird_spec,test,Missouri
+SEQ85340,spiny_rat,train,Missouri
+SEQ85341,spiny_rat,val,Missouri
+SEQ85356,ocelot,train,Missouri
+SEQ85360,great_tinamou,test,Missouri
+SEQ85439,ocelot,train,Missouri
+SEQ85455,bird_spec,train,Missouri
+SEQ85467,spiny_rat,train,Missouri
+SEQ85474,agouti,train,Missouri
+SEQ85489,agouti,train,Missouri
+SEQ85492,bird_spec,val,Missouri
+SEQ85502,red_squirrel,train,Missouri
+SEQ85520,red_squirrel,train,Missouri
+SEQ85525,bird_spec,train,Missouri
+SEQ85529,paca,train,Missouri
+SEQ85542,red_squirrel,train,Missouri
+SEQ85583,bird_spec,train,Missouri
+SEQ85603,agouti,train,Missouri
+SEQ85606,agouti,test,Missouri
+SEQ85638,bird_spec,train,Missouri
+SEQ85641,bird_spec,train,Missouri
+SEQ85653,white-nosed_coati,train,Missouri
+SEQ85657,agouti,train,Missouri
+SEQ85713,white-nosed_coati,train,Missouri
+SEQ85745,red_squirrel,train,Missouri
+SEQ85763,collared_peccary,test,Missouri
+SEQ85768,bird_spec,train,Missouri
+SEQ85786,bird_spec,train,Missouri
+SEQ85787,red_brocket_deer,train,Missouri
+SEQ85804,paca,val,Missouri
+SEQ85811,collared_peccary,train,Missouri
+SEQ85843,white-nosed_coati,train,Missouri
+SEQ85868,paca,test,Missouri
+SEQ85878,ocelot,train,Missouri
+SEQ85958,ocelot,train,Missouri
+SEQ85964,ocelot,train,Missouri
+SEQ85992,collared_peccary,val,Missouri
+SEQ85995,ocelot,train,Missouri
+SEQ86000,collared_peccary,train,Missouri
+SEQ86006,common_opossum,val,Missouri
+SEQ86020,red_brocket_deer,train,Missouri
+SEQ86026,red_brocket_deer,train,Missouri
+SEQ86027,agouti,train,Missouri
+SEQ86035,ocelot,train,Missouri
+SEQ86041,red_brocket_deer,test,Missouri
+SEQ86049,red_brocket_deer,val,Missouri
+SEQ86050,ocelot,val,Missouri
+SEQ86053,red_brocket_deer,train,Missouri
+SEQ86083,red_brocket_deer,val,Missouri
+SEQ86087,red_brocket_deer,test,Missouri
+SEQ86089,bird_spec,val,Missouri
+SEQ86094,red_brocket_deer,train,Missouri
+SEQ86103,collared_peccary,test,Missouri
+SEQ86104,red_brocket_deer,train,Missouri
+SEQ86112,collared_peccary,train,Missouri
+SEQ86133,red_brocket_deer,train,Missouri
+SEQ86145,red_squirrel,train,Missouri
+SEQ86150,collared_peccary,train,Missouri
+SEQ86171,ocelot,test,Missouri
+SEQ86183,agouti,train,Missouri
+SEQ86188,red_brocket_deer,train,Missouri
+SEQ86206,ocelot,train,Missouri
+SEQ86237,agouti,train,Missouri
+SEQ86243,agouti,test,Missouri
+SEQ86250,common_opossum,val,Missouri
+SEQ86252,common_opossum,train,Missouri
+SEQ86253,red_brocket_deer,test,Missouri
+SEQ86269,agouti,val,Missouri
+SEQ86273,great_tinamou,train,Missouri
+SEQ86281,red_brocket_deer,train,Missouri
+SEQ86321,common_opossum,train,Missouri
+SEQ86325,red_brocket_deer,test,Missouri
+SEQ86341,red_brocket_deer,val,Missouri
+SEQ86345,agouti,test,Missouri
+SEQ86352,red_brocket_deer,train,Missouri
+SEQ86358,ocelot,train,Missouri
+SEQ86369,white-nosed_coati,val,Missouri
+SEQ86378,ocelot,train,Missouri
+SEQ86385,ocelot,train,Missouri
+SEQ86396,agouti,train,Missouri
+SEQ86397,red_brocket_deer,train,Missouri
+SEQ86399,collared_peccary,train,Missouri
+SEQ86407,red_brocket_deer,train,Missouri
+SEQ86414,red_brocket_deer,test,Missouri
+SEQ86415,agouti,val,Missouri
+SEQ86436,white-nosed_coati,train,Missouri
+SEQ86452,red_brocket_deer,train,Missouri
+SEQ86494,ocelot,train,Missouri
+SEQ86506,ocelot,train,Missouri
+SEQ86530,red_brocket_deer,test,Missouri
+SEQ86570,ocelot,test,Missouri
+SEQ86583,red_squirrel,val,Missouri
+SEQ86584,red_brocket_deer,train,Missouri
+SEQ86592,red_brocket_deer,train,Missouri
+SEQ86597,white-nosed_coati,train,Missouri
+SEQ86604,red_squirrel,train,Missouri
+SEQ86610,collared_peccary,train,Missouri
+SEQ86612,spiny_rat,train,Missouri
+SEQ86625,common_opossum,train,Missouri
+SEQ86631,common_opossum,train,Missouri
+SEQ86642,red_squirrel,train,Missouri
+SEQ86648,collared_peccary,train,Missouri
+SEQ86683,red_squirrel,train,Missouri
+SEQ86685,spiny_rat,val,Missouri
+SEQ86705,ocelot,test,Missouri
+SEQ86711,great_tinamou,train,Missouri
+SEQ86768,collared_peccary,train,Missouri
+SEQ86812,great_tinamou,val,Missouri
+SEQ86813,red_brocket_deer,test,Missouri
+SEQ86819,spiny_rat,test,Missouri
+SEQ86822,white_tailed_deer,train,Missouri
+SEQ86828,red_brocket_deer,train,Missouri
+SEQ86831,collared_peccary,train,Missouri
+SEQ86838,spiny_rat,train,Missouri
+SEQ86855,red_brocket_deer,val,Missouri
+SEQ86868,white_tailed_deer,train,Missouri
+SEQ86870,white_tailed_deer,val,Missouri
+SEQ86880,great_tinamou,test,Missouri
+SEQ86925,white_tailed_deer,train,Missouri
+SEQ86926,agouti,train,Missouri
+SEQ86931,white_tailed_deer,val,Missouri
+SEQ86933,collared_peccary,train,Missouri
+SEQ86955,white_tailed_deer,train,Missouri
+SEQ86961,red_squirrel,val,Missouri
+SEQ86969,spiny_rat,val,Missouri
+SEQ87006,red_squirrel,train,Missouri
+SEQ87077,great_tinamou,train,Missouri
+SEQ87089,red_squirrel,train,Missouri
+SEQ87093,spiny_rat,train,Missouri
+SEQ87097,red_squirrel,val,Missouri
+SEQ87128,spiny_rat,train,Missouri
+SEQ87139,great_tinamou,train,Missouri
+SEQ87141,red_squirrel,test,Missouri
+SEQ87142,red_squirrel,train,Missouri
+SEQ87147,white_tailed_deer,val,Missouri
+SEQ87157,red_squirrel,train,Missouri
+SEQ87183,ocelot,train,Missouri
+SEQ87193,spiny_rat,test,Missouri
+SEQ87197,red_squirrel,train,Missouri
+SEQ87208,spiny_rat,train,Missouri
+SEQ87209,red_squirrel,train,Missouri
+SEQ87237,red_brocket_deer,test,Missouri
+SEQ87249,red_squirrel,train,Missouri
+SEQ87255,red_squirrel,train,Missouri
+SEQ87276,red_squirrel,test,Missouri
+SEQ87287,ocelot,train,Missouri
+SEQ87291,spiny_rat,train,Missouri
+SEQ87296,red_squirrel,train,Missouri
+SEQ87309,white_tailed_deer,train,Missouri
+SEQ87319,white_tailed_deer,train,Missouri
+SEQ87320,spiny_rat,test,Missouri
+SEQ87322,red_squirrel,train,Missouri
+SEQ87336,paca,train,Missouri
+SEQ87342,agouti,val,Missouri
+SEQ87348,agouti,train,Missouri
+SEQ87355,agouti,train,Missouri
+SEQ87365,collared_peccary,test,Missouri
+SEQ87366,collared_peccary,train,Missouri
+SEQ87387,collared_peccary,test,Missouri
+SEQ87394,white-nosed_coati,train,Missouri
+SEQ87412,ocelot,train,Missouri
+SEQ87423,red_brocket_deer,test,Missouri
+SEQ87441,collared_peccary,train,Missouri
+SEQ87445,white-nosed_coati,test,Missouri
+SEQ87455,bird_spec,test,Missouri
+SEQ87464,red_brocket_deer,val,Missouri
+SEQ87466,bird_spec,train,Missouri
+SEQ87467,bird_spec,train,Missouri
+SEQ87468,bird_spec,train,Missouri
+SEQ87471,collared_peccary,val,Missouri
+SEQ87475,bird_spec,train,Missouri
+SEQ87480,red_brocket_deer,train,Missouri
+SEQ87484,red_brocket_deer,val,Missouri
+SEQ87488,ocelot,val,Missouri
+SEQ87489,bird_spec,test,Missouri
+SEQ87491,common_opossum,train,Missouri
+SEQ87495,common_opossum,train,Missouri
+SEQ87509,collared_peccary,val,Missouri
+SEQ87520,agouti,train,Missouri
+SEQ87521,paca,test,Missouri
+SEQ87522,red_brocket_deer,train,Missouri
+SEQ87523,red_brocket_deer,train,Missouri
+SEQ87524,great_tinamou,train,Missouri
+SEQ87558,white_tailed_deer,train,Missouri
+SEQ87569,red_brocket_deer,train,Missouri
+SEQ87586,white_tailed_deer,train,Missouri
+SEQ87606,collared_peccary,train,Missouri
+SEQ87611,white_tailed_deer,train,Missouri
+SEQ87657,white_tailed_deer,train,Missouri
+SEQ87658,red_brocket_deer,train,Missouri
+SEQ87676,red_brocket_deer,train,Missouri
+SEQ87679,white-nosed_coati,train,Missouri
+SEQ87680,red_brocket_deer,train,Missouri
+SEQ87686,white_tailed_deer,train,Missouri
+SEQ87687,collared_peccary,test,Missouri
+SEQ87697,white_tailed_deer,train,Missouri
+SEQ87698,white_tailed_deer,train,Missouri
+SEQ87713,red_brocket_deer,train,Missouri
+SEQ87717,collared_peccary,train,Missouri
+SEQ87720,white_tailed_deer,train,Missouri
+SEQ87723,white_tailed_deer,test,Missouri
+SEQ87724,red_brocket_deer,train,Missouri
+SEQ87726,white_tailed_deer,train,Missouri
+SEQ87729,white_tailed_deer,train,Missouri
+SEQ87745,white_tailed_deer,test,Missouri
+SEQ87750,white_tailed_deer,train,Missouri
+SEQ87752,white_tailed_deer,train,Missouri
+SEQ87754,white_tailed_deer,val,Missouri
+SEQ87763,white_tailed_deer,test,Missouri
+SEQ87768,red_brocket_deer,val,Missouri
+SEQ87769,agouti,train,Missouri
+SEQ87776,white_tailed_deer,train,Missouri
+SEQ87777,white_tailed_deer,train,Missouri
+SEQ87779,white_tailed_deer,test,Missouri
+SEQ87780,white_tailed_deer,train,Missouri
+SEQ87781,white_tailed_deer,train,Missouri
+SEQ87783,white_tailed_deer,val,Missouri
+SEQ87784,white_tailed_deer,train,Missouri
+SEQ87820,white-nosed_coati,train,Missouri
+SEQ87825,paca,train,Missouri
+SEQ87826,collared_peccary,train,Missouri
+SEQ87829,white_tailed_deer,train,Missouri
+SEQ87830,white_tailed_deer,train,Missouri
+SEQ87831,white_tailed_deer,train,Missouri
+SEQ87839,white_tailed_deer,train,Missouri
+SEQ87856,white_tailed_deer,train,Missouri
+SEQ87865,red_brocket_deer,train,Missouri
+SEQ87867,white_tailed_deer,val,Missouri
+SEQ87868,red_brocket_deer,val,Missouri
+SEQ87876,white_tailed_deer,test,Missouri
+SEQ87877,collared_peccary,val,Missouri
+SEQ87880,white_tailed_deer,train,Missouri
+SEQ87887,red_brocket_deer,train,Missouri
+SEQ87892,red_brocket_deer,train,Missouri
+SEQ87895,red_brocket_deer,train,Missouri
+SEQ87907,red_brocket_deer,train,Missouri
+SEQ87912,red_brocket_deer,train,Missouri
+SEQ87917,red_brocket_deer,train,Missouri
+SEQ87920,red_brocket_deer,val,Missouri
+SEQ87921,red_brocket_deer,train,Missouri
+SEQ87922,red_brocket_deer,val,Missouri
+SEQ87924,red_brocket_deer,test,Missouri
+SEQ87927,red_brocket_deer,train,Missouri
+SEQ87928,red_brocket_deer,train,Missouri
+SEQ87933,red_brocket_deer,test,Missouri
+SEQ87934,red_brocket_deer,train,Missouri
+SEQ87961,red_brocket_deer,train,Missouri
+SEQ87965,red_brocket_deer,train,Missouri
+SEQ87973,red_brocket_deer,train,Missouri
+SEQ87978,red_brocket_deer,train,Missouri
+SEQ87979,red_brocket_deer,test,Missouri
+SEQ87980,collared_peccary,test,Missouri
+SEQ87983,collared_peccary,train,Missouri
+SEQ87997,common_opossum,train,Missouri
+SEQ88001,red_brocket_deer,train,Missouri
+SEQ88007,collared_peccary,val,Missouri
+SEQ88038,spiny_rat,train,Missouri
+SEQ88049,spiny_rat,train,Missouri
+SEQ88050,collared_peccary,train,Missouri
+SEQ88053,red_brocket_deer,train,Missouri
+SEQ88068,collared_peccary,train,Missouri
+SEQ88086,white-nosed_coati,test,Missouri
+SEQ88098,collared_peccary,train,Missouri
+SEQ88151,agouti,train,Missouri
+SEQ88162,spiny_rat,test,Missouri
+SEQ88168,paca,test,Missouri
+SEQ88170,ocelot,test,Missouri
+SEQ88175,agouti,train,Missouri
+SEQ88176,spiny_rat,train,Missouri
+SEQ88178,paca,train,Missouri
+SEQ88180,paca,train,Missouri
+SEQ88181,spiny_rat,train,Missouri
+SEQ88186,spiny_rat,train,Missouri
+SEQ88194,paca,train,Missouri
+SEQ88196,paca,train,Missouri
+SEQ88198,collared_peccary,train,Missouri
+SEQ88200,collared_peccary,test,Missouri
+SEQ88201,collared_peccary,train,Missouri
+SEQ88225,red_squirrel,train,Missouri
+SEQ88250,common_opossum,train,Missouri
+SEQ88262,paca,test,Missouri
+SEQ88263,paca,train,Missouri
+SEQ88295,red_brocket_deer,train,Missouri
+SEQ88302,paca,val,Missouri
+SEQ88311,common_opossum,train,Missouri
+SEQ88341,ocelot,train,Missouri
+SEQ88343,red_squirrel,train,Missouri
+SEQ88381,agouti,train,Missouri
+SEQ88382,bird_spec,train,Missouri
+SEQ88401,paca,train,Missouri
+SEQ88402,white-nosed_coati,train,Missouri
+SEQ88413,paca,train,Missouri
+SEQ88415,paca,val,Missouri
+SEQ88429,agouti,train,Missouri
+SEQ88448,red_brocket_deer,train,Missouri
+SEQ88455,paca,train,Missouri
+SEQ88458,red_brocket_deer,train,Missouri
+SEQ88464,collared_peccary,test,Missouri
+SEQ88490,white-nosed_coati,train,Missouri
+SEQ88491,white-nosed_coati,train,Missouri
+SEQ88494,red_squirrel,test,Missouri
+SEQ88502,bird_spec,train,Missouri
+SEQ88506,spiny_rat,train,Missouri
+SEQ88507,spiny_rat,test,Missouri
+SEQ88516,bird_spec,train,Missouri
+SEQ88518,bird_spec,train,Missouri
+SEQ88519,bird_spec,train,Missouri
+SEQ88533,paca,train,Missouri
+SEQ88537,white-nosed_coati,train,Missouri
+SEQ88543,great_tinamou,val,Missouri
+SEQ88544,red_squirrel,val,Missouri
+SEQ88547,collared_peccary,test,Missouri
+SEQ88553,great_tinamou,train,Missouri
+SEQ88556,paca,train,Missouri
+SEQ88566,common_opossum,train,Missouri
+SEQ88601,red_brocket_deer,val,Missouri
+SEQ88604,red_brocket_deer,train,Missouri
+SEQ88605,agouti,val,Missouri
+SEQ88615,agouti,test,Missouri
+SEQ88621,paca,val,Missouri
+SEQ88670,paca,train,Missouri
+SEQ88671,red_brocket_deer,train,Missouri
+SEQ88676,red_brocket_deer,test,Missouri
+SEQ88679,agouti,test,Missouri
+SEQ88680,paca,train,Missouri
+SEQ88690,red_brocket_deer,train,Missouri
+SEQ88692,collared_peccary,train,Missouri
+SEQ88703,red_brocket_deer,test,Missouri
+SEQ88722,great_tinamou,train,Missouri
+SEQ88734,spiny_rat,train,Missouri
+SEQ88736,spiny_rat,train,Missouri
+SEQ88740,paca,train,Missouri
+SEQ88743,paca,train,Missouri
+SEQ88756,paca,train,Missouri
+SEQ88762,collared_peccary,train,Missouri
+SEQ88765,white-nosed_coati,test,Missouri
+SEQ88771,paca,train,Missouri
+SEQ88778,collared_peccary,train,Missouri
+SEQ88779,collared_peccary,train,Missouri
+SEQ88785,paca,train,Missouri
+SEQ88792,paca,train,Missouri
+SEQ88801,collared_peccary,train,Missouri
+SEQ88805,paca,train,Missouri
+SEQ88814,paca,train,Missouri
+SEQ88815,paca,train,Missouri
+SEQ88817,paca,val,Missouri
+SEQ88823,paca,test,Missouri
+SEQ88847,paca,train,Missouri
+SEQ88848,paca,val,Missouri
+SEQ88866,paca,test,Missouri
+SEQ88868,paca,train,Missouri
+SEQ88869,paca,train,Missouri
+SEQ88872,great_tinamou,train,Missouri
+SEQ88873,great_tinamou,val,Missouri
+SEQ88895,paca,test,Missouri
+SEQ88914,spiny_rat,train,Missouri
+SEQ88929,white-nosed_coati,train,Missouri
+SEQ88933,collared_peccary,test,Missouri
+SEQ88951,white-nosed_coati,train,Missouri
+SEQ89002,collared_peccary,train,Missouri
+SEQ89013,collared_peccary,test,Missouri
+SEQ89019,collared_peccary,train,Missouri
+SEQ89022,bird_spec,train,Missouri
+SEQ89023,white-nosed_coati,val,Missouri
+SEQ89049,collared_peccary,val,Missouri
+SEQ89059,collared_peccary,val,Missouri
+SEQ89061,collared_peccary,train,Missouri
+SEQ89062,collared_peccary,val,Missouri
+SEQ89076,collared_peccary,train,Missouri
+SEQ89079,ocelot,train,Missouri
+SEQ89087,collared_peccary,test,Missouri
+SEQ89092,collared_peccary,val,Missouri
+SEQ89094,collared_peccary,train,Missouri
+SEQ89097,collared_peccary,train,Missouri
+SEQ89109,collared_peccary,train,Missouri
+SEQ89112,collared_peccary,train,Missouri
+SEQ89116,collared_peccary,train,Missouri
+SEQ89130,spiny_rat,train,Missouri
+SEQ89141,collared_peccary,test,Missouri
+SEQ89142,collared_peccary,val,Missouri
+SEQ89143,collared_peccary,train,Missouri
+SEQ89148,ocelot,train,Missouri
+SEQ89151,collared_peccary,train,Missouri
+SEQ89158,collared_peccary,val,Missouri
+SEQ89163,bird_spec,train,Missouri
+SEQ89165,collared_peccary,train,Missouri
+SEQ89166,collared_peccary,train,Missouri
+SEQ89177,collared_peccary,train,Missouri
+SEQ89183,bird_spec,train,Missouri
+SEQ89190,white-nosed_coati,train,Missouri
+SEQ89200,ocelot,train,Missouri
+SEQ89204,collared_peccary,train,Missouri
+SEQ89209,collared_peccary,val,Missouri
+SEQ89215,red_brocket_deer,val,Missouri
+SEQ89216,paca,train,Missouri
+SEQ89230,collared_peccary,train,Missouri
+SEQ89241,red_brocket_deer,val,Missouri
+SEQ89244,collared_peccary,train,Missouri
+SEQ89251,ocelot,val,Missouri
+SEQ89252,red_brocket_deer,train,Missouri
+SEQ89253,ocelot,train,Missouri
+SEQ89260,collared_peccary,train,Missouri
+SEQ89263,bird_spec,train,Missouri
+SEQ89270,white-nosed_coati,train,Missouri
+SEQ89272,white-nosed_coati,train,Missouri
+SEQ89292,collared_peccary,train,Missouri
+SEQ89295,red_brocket_deer,train,Missouri
+SEQ89296,ocelot,train,Missouri
+SEQ89305,collared_peccary,train,Missouri
+SEQ89316,ocelot,train,Missouri
+SEQ89319,collared_peccary,train,Missouri
+SEQ89320,collared_peccary,train,Missouri
+SEQ89326,great_tinamou,train,Missouri
+SEQ89334,collared_peccary,train,Missouri
+SEQ89337,collared_peccary,val,Missouri
+SEQ89357,paca,train,Missouri
+SEQ89371,collared_peccary,train,Missouri
+SEQ89389,red_squirrel,val,Missouri
+SEQ89396,red_brocket_deer,train,Missouri
+SEQ89413,collared_peccary,train,Missouri
+SEQ89428,red_brocket_deer,train,Missouri
+SEQ89433,paca,val,Missouri
+SEQ89446,collared_peccary,train,Missouri
+SEQ89455,collared_peccary,train,Missouri
+SEQ89461,red_brocket_deer,train,Missouri
+SEQ89462,collared_peccary,train,Missouri
+SEQ89463,ocelot,train,Missouri
+SEQ89496,collared_peccary,train,Missouri
+SEQ89502,collared_peccary,train,Missouri
+SEQ89509,collared_peccary,val,Missouri
+SEQ89539,collared_peccary,train,Missouri
+SEQ89543,red_squirrel,train,Missouri
+SEQ89572,agouti,val,Missouri
+SEQ89602,red_brocket_deer,train,Missouri
+SEQ89632,great_tinamou,train,Missouri
+SEQ89653,paca,train,Missouri
+SEQ89670,agouti,train,Missouri
+SEQ89677,collared_peccary,train,Missouri
+SEQ89679,paca,test,Missouri
+SEQ89708,paca,train,Missouri
+SEQ89710,red_squirrel,train,Missouri
+SEQ89722,red_squirrel,train,Missouri
+SEQ89741,paca,test,Missouri
+SEQ89823,agouti,train,Missouri
+SEQ89828,red_brocket_deer,train,Missouri
+SEQ89842,white-nosed_coati,train,Missouri
+SEQ89909,white-nosed_coati,train,Missouri
+SEQ89911,white-nosed_coati,train,Missouri
+SEQ89918,great_tinamou,train,Missouri
+SEQ89958,great_tinamou,train,Missouri
+SEQ89977,agouti,train,Missouri
+SEQ89990,ocelot,train,Missouri
+SEQ89999,bird_spec,train,Missouri
+SEQ90000,great_tinamou,train,Missouri
+SEQ90028,agouti,train,Missouri
+SEQ90034,great_tinamou,train,Missouri
+SEQ90041,great_tinamou,test,Missouri
+SEQ90059,bird_spec,train,Missouri
+SEQ90060,bird_spec,train,Missouri
+SEQ90072,bird_spec,train,Missouri
+SEQ90087,agouti,train,Missouri
+SEQ90103,great_tinamou,train,Missouri
+SEQ90117,bird_spec,train,Missouri
+SEQ90118,great_tinamou,train,Missouri
+SEQ90122,great_tinamou,train,Missouri
+SEQ90128,ocelot,val,Missouri
+SEQ90138,bird_spec,train,Missouri
+SEQ90156,great_tinamou,test,Missouri
+SEQ90165,common_opossum,val,Missouri
+SEQ90167,white-nosed_coati,train,Missouri
+SEQ90172,great_tinamou,test,Missouri
+SEQ90177,white-nosed_coati,test,Missouri
+SEQ90180,great_tinamou,val,Missouri
+SEQ90182,white_tailed_deer,train,Missouri
+SEQ90184,white_tailed_deer,train,Missouri
+SEQ90195,white-nosed_coati,train,Missouri
+SEQ90198,agouti,train,Missouri
+SEQ90208,spiny_rat,train,Missouri
+SEQ90212,common_opossum,train,Missouri
+SEQ90223,paca,train,Missouri
+SEQ90250,common_opossum,val,Missouri
+SEQ90253,agouti,test,Missouri
+SEQ90254,common_opossum,train,Missouri
+SEQ90256,white_tailed_deer,val,Missouri
+SEQ90259,ocelot,train,Missouri
+SEQ90262,red_squirrel,test,Missouri
+SEQ90266,spiny_rat,train,Missouri
+SEQ90273,paca,train,Missouri
+SEQ90274,paca,train,Missouri
+SEQ90280,white_tailed_deer,test,Missouri
+SEQ90282,paca,val,Missouri
+SEQ90291,paca,train,Missouri
+SEQ90297,paca,train,Missouri
+SEQ90298,paca,train,Missouri
+SEQ90301,paca,val,Missouri
+SEQ90308,paca,val,Missouri
+SEQ90311,white-nosed_coati,val,Missouri
+SEQ90314,paca,train,Missouri
+SEQ90317,white_tailed_deer,train,Missouri
+SEQ90322,white_tailed_deer,train,Missouri
+SEQ90327,white-nosed_coati,val,Missouri
+SEQ90328,white-nosed_coati,test,Missouri
+SEQ90329,great_tinamou,train,Missouri
+SEQ90330,great_tinamou,train,Missouri
+SEQ90344,spiny_rat,train,Missouri
+SEQ90345,white_tailed_deer,train,Missouri
+SEQ90346,spiny_rat,train,Missouri
+SEQ90348,white-nosed_coati,train,Missouri
+SEQ90349,spiny_rat,train,Missouri
+SEQ90357,spiny_rat,train,Missouri
+SEQ90358,spiny_rat,test,Missouri
+SEQ90359,spiny_rat,train,Missouri
+SEQ90363,great_tinamou,val,Missouri
+SEQ90366,bird_spec,train,Missouri
+SEQ90367,ocelot,train,Missouri
+SEQ90376,white_tailed_deer,train,Missouri
+SEQ90379,white_tailed_deer,train,Missouri
+SEQ90380,white-nosed_coati,val,Missouri
+SEQ90381,white-nosed_coati,train,Missouri
+SEQ90384,white_tailed_deer,val,Missouri
+SEQ90385,white_tailed_deer,train,Missouri
+SEQ90386,white_tailed_deer,train,Missouri
+SEQ90388,great_tinamou,val,Missouri
+SEQ90389,white_tailed_deer,train,Missouri
+SEQ90397,great_tinamou,train,Missouri
+SEQ90402,common_opossum,train,Missouri
+SEQ90404,great_tinamou,train,Missouri
+SEQ90406,great_tinamou,test,Missouri
+SEQ90412,spiny_rat,train,Missouri
+SEQ90423,white_tailed_deer,train,Missouri
+SEQ90436,common_opossum,train,Missouri
+SEQ90448,white_tailed_deer,train,Missouri
+SEQ90450,white_tailed_deer,val,Missouri
+SEQ90453,white_tailed_deer,train,Missouri
+SEQ90457,agouti,train,Missouri
+SEQ90460,white_tailed_deer,train,Missouri
+SEQ90461,white_tailed_deer,test,Missouri
+SEQ90476,great_tinamou,train,Missouri
+SEQ90482,white_tailed_deer,train,Missouri
+SEQ90485,white_tailed_deer,train,Missouri
+SEQ90486,great_tinamou,train,Missouri
+SEQ90490,white_tailed_deer,train,Missouri
+SEQ90494,great_tinamou,val,Missouri
+SEQ90498,white_tailed_deer,train,Missouri
+SEQ90502,common_opossum,train,Missouri
+SEQ90503,paca,train,Missouri
+SEQ90507,white_tailed_deer,test,Missouri
+SEQ90517,paca,train,Missouri
+SEQ90520,white-nosed_coati,train,Missouri
+SEQ90522,white-nosed_coati,train,Missouri
+SEQ90524,paca,train,Missouri
+SEQ90525,white-nosed_coati,train,Missouri
+SEQ90527,white_tailed_deer,train,Missouri
+SEQ90537,paca,train,Missouri
+SEQ90539,white-nosed_coati,test,Missouri
+SEQ90549,spiny_rat,train,Missouri
+SEQ90550,white_tailed_deer,train,Missouri
+SEQ90551,white_tailed_deer,test,Missouri
+SEQ90552,white_tailed_deer,val,Missouri
+SEQ90553,white_tailed_deer,train,Missouri
+SEQ90554,white_tailed_deer,val,Missouri
+SEQ90555,white_tailed_deer,val,Missouri
+SEQ90556,white_tailed_deer,train,Missouri
+SEQ90557,white_tailed_deer,train,Missouri
+SEQ90558,white_tailed_deer,train,Missouri
+SEQ90559,white_tailed_deer,test,Missouri
+SEQ90560,white_tailed_deer,train,Missouri
+SEQ90561,white_tailed_deer,train,Missouri
+SEQ90562,white_tailed_deer,train,Missouri
+SEQ90565,spiny_rat,train,Missouri
+SEQ90566,collared_peccary,train,Missouri
+SEQ90568,spiny_rat,val,Missouri
+SEQ90576,common_opossum,train,Missouri
+SEQ90578,common_opossum,test,Missouri
+SEQ90583,common_opossum,train,Missouri
+SEQ90585,white_tailed_deer,train,Missouri
+SEQ90586,white_tailed_deer,test,Missouri
+SEQ90592,white_tailed_deer,val,Missouri
+SEQ90594,common_opossum,val,Missouri
+SEQ90597,white_tailed_deer,train,Missouri
+SEQ90602,common_opossum,train,Missouri
+SEQ90606,white_tailed_deer,train,Missouri
+SEQ90609,white-nosed_coati,train,Missouri
+SEQ90612,bird_spec,train,Missouri
+SEQ90617,red_squirrel,train,Missouri
+SEQ90620,common_opossum,val,Missouri
+SEQ90625,white-nosed_coati,test,Missouri
+SEQ90628,spiny_rat,test,Missouri
+SEQ90639,spiny_rat,train,Missouri
+SEQ90649,white-nosed_coati,val,Missouri
+SEQ90655,paca,train,Missouri
+SEQ90656,agouti,test,Missouri
+SEQ90671,agouti,train,Missouri
+SEQ90672,white-nosed_coati,train,Missouri
+SEQ90675,ocelot,val,Missouri
+SEQ90696,spiny_rat,test,Missouri
+SEQ90700,agouti,test,Missouri
+SEQ90702,ocelot,train,Missouri
+SEQ90703,white-nosed_coati,test,Missouri
+SEQ90713,paca,val,Missouri
+SEQ90714,spiny_rat,test,Missouri
+SEQ90715,spiny_rat,val,Missouri
+SEQ90717,paca,train,Missouri
+SEQ90728,paca,test,Missouri
+SEQ90762,agouti,test,Missouri
+SEQ90767,paca,train,Missouri
+SEQ90768,spiny_rat,train,Missouri
+SEQ90781,white-nosed_coati,train,Missouri
+SEQ90789,ocelot,train,Missouri
+SEQ90795,great_tinamou,train,Missouri
+SEQ90808,spiny_rat,train,Missouri
+SEQ90809,paca,test,Missouri
+SEQ90817,ocelot,train,Missouri
+SEQ90819,collared_peccary,test,Missouri
+SEQ90823,great_tinamou,train,Missouri
+SEQ90824,great_tinamou,train,Missouri
+SEQ90827,great_tinamou,train,Missouri
+SEQ90828,great_tinamou,train,Missouri
+SEQ90863,great_tinamou,val,Missouri
+SEQ90885,agouti,train,Missouri
+SEQ90888,great_tinamou,train,Missouri
+SEQ90902,collared_peccary,train,Missouri
+SEQ90918,great_tinamou,train,Missouri
+SEQ90936,ocelot,train,Missouri
+SEQ90945,agouti,train,Missouri
+SEQ90948,great_tinamou,train,Missouri
+SEQ90956,great_tinamou,train,Missouri
+SEQ90964,ocelot,val,Missouri
+SEQ90977,agouti,val,Missouri
+SEQ90986,great_tinamou,train,Missouri
+SEQ90987,ocelot,train,Missouri
+SEQ90996,great_tinamou,train,Missouri
+SEQ91024,ocelot,train,Missouri
+SEQ91045,ocelot,test,Missouri
+SEQ91047,agouti,train,Missouri
+SEQ91102,ocelot,test,Missouri
+SEQ91107,collared_peccary,test,Missouri
+SEQ91133,great_tinamou,train,Missouri
+SEQ91134,ocelot,val,Missouri
+SEQ91151,agouti,val,Missouri
+SEQ91160,great_tinamou,train,Missouri
+SEQ91200,great_tinamou,train,Missouri
+SEQ91205,great_tinamou,train,Missouri
+SEQ91206,great_tinamou,train,Missouri
+SEQ91235,great_tinamou,train,Missouri
+SEQ91236,great_tinamou,train,Missouri
+SEQ91271,great_tinamou,train,Missouri
+SEQ91281,ocelot,train,Missouri
+SEQ91283,great_tinamou,train,Missouri
+SEQ91306,ocelot,test,Missouri
+SEQ91336,great_tinamou,train,Missouri
+SEQ91340,ocelot,train,Missouri
+SEQ91348,paca,train,Missouri
+SEQ91358,agouti,train,Missouri
+SEQ91359,bird_spec,train,Missouri
+SEQ91365,great_tinamou,train,Missouri
+SEQ91386,paca,val,Missouri
+SEQ91400,paca,train,Missouri
+SEQ91401,paca,train,Missouri
+SEQ91403,paca,train,Missouri
+SEQ91450,paca,train,Missouri
+SEQ91462,paca,test,Missouri
+SEQ91472,paca,train,Missouri
+SEQ91475,collared_peccary,train,Missouri
+SEQ91481,paca,train,Missouri
+SEQ91482,paca,test,Missouri
+SEQ91491,paca,train,Missouri
+SEQ91522,agouti,train,Missouri
+SEQ91550,collared_peccary,train,Missouri
+SEQ91552,spiny_rat,train,Missouri
+SEQ91569,bird_spec,train,Missouri
+SEQ91574,red_squirrel,test,Missouri
+SEQ91577,collared_peccary,test,Missouri
+SEQ91609,ocelot,train,Missouri
+SEQ91613,spiny_rat,train,Missouri
+SEQ91618,collared_peccary,train,Missouri
+SEQ91646,white-nosed_coati,train,Missouri
+SEQ91649,ocelot,train,Missouri
+SEQ91657,red_squirrel,train,Missouri
+SEQ91659,red_squirrel,train,Missouri
+SEQ91661,bird_spec,train,Missouri
+SEQ91678,ocelot,train,Missouri
+SEQ91679,ocelot,test,Missouri
+SEQ91684,ocelot,train,Missouri
+SEQ91687,spiny_rat,val,Missouri
+SEQ91703,ocelot,train,Missouri
+SEQ91710,agouti,val,Missouri
+SEQ91711,agouti,train,Missouri
+SEQ91741,red_brocket_deer,train,Missouri
+SEQ91744,ocelot,train,Missouri
+SEQ91746,collared_peccary,train,Missouri
+SEQ91752,ocelot,test,Missouri
+SEQ91761,red_brocket_deer,train,Missouri
+SEQ91771,white-nosed_coati,train,Missouri
+SEQ91776,ocelot,train,Missouri
+SEQ91781,white-nosed_coati,train,Missouri
+SEQ91785,collared_peccary,train,Missouri
+SEQ91827,ocelot,train,Missouri
+SEQ91835,red_brocket_deer,train,Missouri
+SEQ91836,white-nosed_coati,test,Missouri
+SEQ91837,ocelot,train,Missouri
+SEQ91840,ocelot,train,Missouri
+SEQ91843,paca,train,Missouri
+SEQ91852,white-nosed_coati,val,Missouri
+SEQ91861,white-nosed_coati,test,Missouri
+SEQ91866,white-nosed_coati,train,Missouri
+SEQ91868,white-nosed_coati,test,Missouri
+SEQ91869,white-nosed_coati,train,Missouri
+SEQ91880,white-nosed_coati,train,Missouri
+SEQ91882,white-nosed_coati,train,Missouri
+SEQ91883,white-nosed_coati,val,Missouri
+SEQ91884,red_squirrel,val,Missouri
+SEQ91890,ocelot,train,Missouri
+SEQ91892,white-nosed_coati,train,Missouri
+SEQ91893,red_brocket_deer,train,Missouri
+SEQ91894,white-nosed_coati,val,Missouri
+SEQ91895,white-nosed_coati,train,Missouri
+SEQ91897,bird_spec,val,Missouri
+SEQ91899,white-nosed_coati,train,Missouri
+SEQ91901,white-nosed_coati,val,Missouri
+SEQ91917,white-nosed_coati,test,Missouri
+SEQ91923,white-nosed_coati,train,Missouri
+SEQ91928,paca,train,Missouri
+SEQ91941,white-nosed_coati,train,Missouri
+SEQ91942,red_brocket_deer,train,Missouri
+SEQ91950,white-nosed_coati,train,Missouri
+SEQ91952,red_brocket_deer,train,Missouri
+SEQ91954,red_brocket_deer,train,Missouri
+SEQ92236,ocelot,train,Missouri
+SEQ92237,ocelot,test,Missouri
+SEQ92309,agouti,test,Missouri
+SEQ92313,white-nosed_coati,train,Missouri
+SEQ92332,collared_peccary,train,Missouri
+SEQ92369,white-nosed_coati,val,Missouri
+SEQ92523,collared_peccary,val,Missouri
+SEQ92528,red_brocket_deer,val,Missouri
+SEQ92555,agouti,train,Missouri
+SEQ92584,spiny_rat,val,Missouri
+SEQ92596,bird_spec,val,Missouri
+SEQ93209,common_opossum,train,Missouri
+SEQ93212,white-nosed_coati,val,Missouri
+SEQ93230,collared_peccary,train,Missouri
+SEQ93236,ocelot,train,Missouri
+SEQ93241,common_opossum,train,Missouri
+SEQ93248,common_opossum,test,Missouri
+SEQ93255,red_squirrel,train,Missouri
+SEQ93260,common_opossum,train,Missouri
+SEQ93265,common_opossum,train,Missouri
+SEQ93268,common_opossum,val,Missouri
+SEQ93272,collared_peccary,train,Missouri
+SEQ93291,white-nosed_coati,train,Missouri
+SEQ93299,white-nosed_coati,val,Missouri
+SEQ93314,paca,test,Missouri
+SEQ93321,agouti,train,Missouri
+ENA_158,eastern_gray_squirrel,train,ENA24
+ENA_111,eastern_gray_squirrel,train,ENA24
+ENA_243,eastern_gray_squirrel,train,ENA24
+ENA_228,eastern_gray_squirrel,val,ENA24
+ENA_217,eastern_gray_squirrel,train,ENA24
+ENA_173,eastern_gray_squirrel,train,ENA24
+ENA_153,eastern_gray_squirrel,train,ENA24
+ENA_83,eastern_gray_squirrel,train,ENA24
+ENA_144,eastern_gray_squirrel,test,ENA24
+ENA_319,eastern_gray_squirrel,train,ENA24
+ENA_115,eastern_gray_squirrel,train,ENA24
+ENA_114,eastern_gray_squirrel,train,ENA24
+ENA_147,eastern_gray_squirrel,val,ENA24
+ENA_214,eastern_gray_squirrel,train,ENA24
+ENA_222,eastern_gray_squirrel,train,ENA24
+ENA_6115,eastern_gray_squirrel,test,ENA24
+ENA_112,eastern_gray_squirrel,train,ENA24
+ENA_87,eastern_gray_squirrel,test,ENA24
+ENA_203,eastern_gray_squirrel,val,ENA24
+ENA_317,eastern_gray_squirrel,val,ENA24
+ENA_215,eastern_gray_squirrel,train,ENA24
+ENA_332,eastern_gray_squirrel,val,ENA24
+ENA_245,eastern_gray_squirrel,train,ENA24
+ENA_103,eastern_gray_squirrel,train,ENA24
+ENA_183,eastern_gray_squirrel,train,ENA24
+ENA_277,eastern_gray_squirrel,test,ENA24
+ENA_181,eastern_gray_squirrel,train,ENA24
+ENA_212,eastern_gray_squirrel,test,ENA24
+ENA_275,eastern_gray_squirrel,train,ENA24
+ENA_297,eastern_gray_squirrel,train,ENA24
+ENA_149,eastern_gray_squirrel,train,ENA24
+ENA_286,eastern_gray_squirrel,train,ENA24
+ENA_279,eastern_gray_squirrel,train,ENA24
+ENA_238,eastern_gray_squirrel,train,ENA24
+ENA_121,eastern_gray_squirrel,train,ENA24
+ENA_930,eastern_chipmunk,train,ENA24
+ENA_969,eastern_chipmunk,train,ENA24
+ENA_1066,eastern_chipmunk,train,ENA24
+ENA_887,eastern_chipmunk,train,ENA24
+ENA_1042,eastern_chipmunk,val,ENA24
+ENA_977,eastern_chipmunk,train,ENA24
+ENA_1156,eastern_chipmunk,train,ENA24
+ENA_879,eastern_chipmunk,train,ENA24
+ENA_990,eastern_chipmunk,train,ENA24
+ENA_1102,eastern_chipmunk,train,ENA24
+ENA_1037,eastern_chipmunk,test,ENA24
+ENA_1025,eastern_chipmunk,train,ENA24
+ENA_1122,eastern_chipmunk,test,ENA24
+ENA_1154,eastern_chipmunk,train,ENA24
+ENA_1125,eastern_chipmunk,train,ENA24
+ENA_1054,eastern_chipmunk,train,ENA24
+ENA_888,eastern_chipmunk,train,ENA24
+ENA_1148,eastern_chipmunk,train,ENA24
+ENA_927,eastern_chipmunk,train,ENA24
+ENA_880,eastern_chipmunk,train,ENA24
+ENA_1086,eastern_chipmunk,train,ENA24
+ENA_883,eastern_chipmunk,train,ENA24
+ENA_1187,eastern_chipmunk,val,ENA24
+ENA_1111,eastern_chipmunk,test,ENA24
+ENA_1142,eastern_chipmunk,train,ENA24
+ENA_1038,eastern_chipmunk,val,ENA24
+ENA_1090,eastern_chipmunk,val,ENA24
+ENA_968,eastern_chipmunk,val,ENA24
+ENA_1131,eastern_chipmunk,train,ENA24
+ENA_931,eastern_chipmunk,train,ENA24
+ENA_1144,eastern_chipmunk,train,ENA24
+ENA_980,eastern_chipmunk,train,ENA24
+ENA_1117,eastern_chipmunk,test,ENA24
+ENA_1172,eastern_chipmunk,test,ENA24
+ENA_1030,eastern_chipmunk,train,ENA24
+ENA_1248,woodchuck,test,ENA24
+ENA_1197,woodchuck,train,ENA24
+ENA_1270,woodchuck,train,ENA24
+ENA_1292,woodchuck,train,ENA24
+ENA_1258,woodchuck,train,ENA24
+ENA_1205,woodchuck,train,ENA24
+ENA_1244,woodchuck,train,ENA24
+ENA_1337,woodchuck,train,ENA24
+ENA_1377,woodchuck,train,ENA24
+ENA_1391,woodchuck,train,ENA24
+ENA_1387,woodchuck,val,ENA24
+ENA_1360,woodchuck,train,ENA24
+ENA_1318,woodchuck,test,ENA24
+ENA_1291,woodchuck,val,ENA24
+ENA_1357,woodchuck,train,ENA24
+ENA_1307,woodchuck,train,ENA24
+ENA_1225,woodchuck,test,ENA24
+ENA_1257,woodchuck,train,ENA24
+ENA_1224,woodchuck,train,ENA24
+ENA_1253,woodchuck,train,ENA24
+ENA_1335,woodchuck,train,ENA24
+ENA_1328,woodchuck,train,ENA24
+ENA_1376,woodchuck,train,ENA24
+ENA_1341,woodchuck,test,ENA24
+ENA_1299,woodchuck,test,ENA24
+ENA_1369,woodchuck,train,ENA24
+ENA_1390,woodchuck,val,ENA24
+ENA_1282,woodchuck,val,ENA24
+ENA_1246,woodchuck,train,ENA24
+ENA_1375,woodchuck,val,ENA24
+ENA_1321,woodchuck,train,ENA24
+ENA_1316,woodchuck,train,ENA24
+ENA_1212,woodchuck,train,ENA24
+ENA_1201,woodchuck,train,ENA24
+ENA_1217,woodchuck,train,ENA24
+ENA_1473,wild_turkey,train,ENA24
+ENA_1476,wild_turkey,train,ENA24
+ENA_5969,wild_turkey,train,ENA24
+ENA_1427,wild_turkey,train,ENA24
+ENA_5939,wild_turkey,train,ENA24
+ENA_5937,wild_turkey,train,ENA24
+ENA_5993,wild_turkey,val,ENA24
+ENA_6206,wild_turkey,train,ENA24
+ENA_1524,wild_turkey,train,ENA24
+ENA_1400,wild_turkey,test,ENA24
+ENA_1453,wild_turkey,train,ENA24
+ENA_6211,wild_turkey,train,ENA24
+ENA_1532,wild_turkey,train,ENA24
+ENA_5916,wild_turkey,test,ENA24
+ENA_1452,wild_turkey,train,ENA24
+ENA_1547,wild_turkey,val,ENA24
+ENA_5975,wild_turkey,train,ENA24
+ENA_1475,wild_turkey,train,ENA24
+ENA_5986,wild_turkey,train,ENA24
+ENA_1395,wild_turkey,test,ENA24
+ENA_1530,wild_turkey,train,ENA24
+ENA_6010,wild_turkey,train,ENA24
+ENA_1486,wild_turkey,train,ENA24
+ENA_6013,wild_turkey,train,ENA24
+ENA_1449,wild_turkey,train,ENA24
+ENA_1549,wild_turkey,train,ENA24
+ENA_1496,wild_turkey,test,ENA24
+ENA_5933,wild_turkey,train,ENA24
+ENA_1477,wild_turkey,val,ENA24
+ENA_6213,wild_turkey,val,ENA24
+ENA_6207,wild_turkey,train,ENA24
+ENA_1394,wild_turkey,val,ENA24
+ENA_5907,wild_turkey,train,ENA24
+ENA_6004,wild_turkey,test,ENA24
+ENA_1404,wild_turkey,train,ENA24
+ENA_1730,white_tailed_deer,val,ENA24
+ENA_1863,white_tailed_deer,train,ENA24
+ENA_1834,white_tailed_deer,val,ENA24
+ENA_1798,white_tailed_deer,train,ENA24
+ENA_1702,white_tailed_deer,train,ENA24
+ENA_1799,white_tailed_deer,val,ENA24
+ENA_6058,white_tailed_deer,train,ENA24
+ENA_1713,white_tailed_deer,train,ENA24
+ENA_1716,white_tailed_deer,train,ENA24
+ENA_1927,white_tailed_deer,train,ENA24
+ENA_1708,white_tailed_deer,train,ENA24
+ENA_6040,white_tailed_deer,train,ENA24
+ENA_1737,white_tailed_deer,train,ENA24
+ENA_1738,white_tailed_deer,train,ENA24
+ENA_6105,white_tailed_deer,train,ENA24
+ENA_1922,white_tailed_deer,train,ENA24
+ENA_6049,white_tailed_deer,val,ENA24
+ENA_1759,white_tailed_deer,train,ENA24
+ENA_1811,white_tailed_deer,test,ENA24
+ENA_6038,white_tailed_deer,train,ENA24
+ENA_6078,white_tailed_deer,train,ENA24
+ENA_1895,white_tailed_deer,test,ENA24
+ENA_1784,white_tailed_deer,train,ENA24
+ENA_6044,white_tailed_deer,train,ENA24
+ENA_1777,white_tailed_deer,val,ENA24
+ENA_1836,white_tailed_deer,test,ENA24
+ENA_1882,white_tailed_deer,train,ENA24
+ENA_7946,white_tailed_deer,train,ENA24
+ENA_6100,white_tailed_deer,train,ENA24
+ENA_1869,white_tailed_deer,train,ENA24
+ENA_1903,white_tailed_deer,test,ENA24
+ENA_3663,white_tailed_deer,test,ENA24
+ENA_1910,white_tailed_deer,train,ENA24
+ENA_1734,white_tailed_deer,train,ENA24
+ENA_1802,white_tailed_deer,train,ENA24
+ENA_2180,virginia_opossum,val,ENA24
+ENA_2002,virginia_opossum,train,ENA24
+ENA_2297,virginia_opossum,val,ENA24
+ENA_1958,virginia_opossum,train,ENA24
+ENA_2555,virginia_opossum,test,ENA24
+ENA_2520,virginia_opossum,test,ENA24
+ENA_2185,virginia_opossum,train,ENA24
+ENA_2175,virginia_opossum,train,ENA24
+ENA_1944,virginia_opossum,train,ENA24
+ENA_2009,virginia_opossum,val,ENA24
+ENA_2599,virginia_opossum,train,ENA24
+ENA_1997,virginia_opossum,train,ENA24
+ENA_2184,virginia_opossum,train,ENA24
+ENA_2006,virginia_opossum,train,ENA24
+ENA_1969,virginia_opossum,train,ENA24
+ENA_2288,virginia_opossum,test,ENA24
+ENA_2479,virginia_opossum,train,ENA24
+ENA_2193,virginia_opossum,train,ENA24
+ENA_2235,virginia_opossum,val,ENA24
+ENA_2638,virginia_opossum,test,ENA24
+ENA_2450,virginia_opossum,train,ENA24
+ENA_2169,virginia_opossum,train,ENA24
+ENA_2505,virginia_opossum,train,ENA24
+ENA_2085,virginia_opossum,train,ENA24
+ENA_2537,virginia_opossum,train,ENA24
+ENA_2543,virginia_opossum,train,ENA24
+ENA_2437,virginia_opossum,train,ENA24
+ENA_2198,virginia_opossum,train,ENA24
+ENA_2369,virginia_opossum,train,ENA24
+ENA_2144,virginia_opossum,test,ENA24
+ENA_2034,virginia_opossum,train,ENA24
+ENA_2038,virginia_opossum,train,ENA24
+ENA_2627,virginia_opossum,train,ENA24
+ENA_2394,virginia_opossum,train,ENA24
+ENA_2313,virginia_opossum,val,ENA24
+ENA_8420,eastern_cottontail,train,ENA24
+ENA_8415,eastern_cottontail,test,ENA24
+ENA_8443,eastern_cottontail,val,ENA24
+ENA_705,eastern_cottontail,train,ENA24
+ENA_728,eastern_cottontail,train,ENA24
+ENA_709,eastern_cottontail,train,ENA24
+ENA_8411,eastern_cottontail,test,ENA24
+ENA_837,eastern_cottontail,val,ENA24
+ENA_733,eastern_cottontail,train,ENA24
+ENA_805,eastern_cottontail,train,ENA24
+ENA_776,eastern_cottontail,train,ENA24
+ENA_775,eastern_cottontail,test,ENA24
+ENA_8477,eastern_cottontail,train,ENA24
+ENA_8432,eastern_cottontail,train,ENA24
+ENA_749,eastern_cottontail,train,ENA24
+ENA_771,eastern_cottontail,val,ENA24
+ENA_821,eastern_cottontail,test,ENA24
+ENA_8440,eastern_cottontail,train,ENA24
+ENA_716,eastern_cottontail,train,ENA24
+ENA_843,eastern_cottontail,train,ENA24
+ENA_8483,eastern_cottontail,val,ENA24
+ENA_703,eastern_cottontail,train,ENA24
+ENA_8479,eastern_cottontail,train,ENA24
+ENA_2078,eastern_cottontail,train,ENA24
+ENA_725,eastern_cottontail,train,ENA24
+ENA_799,eastern_cottontail,train,ENA24
+ENA_763,eastern_cottontail,train,ENA24
+ENA_8413,eastern_cottontail,train,ENA24
+ENA_8452,eastern_cottontail,train,ENA24
+ENA_8450,eastern_cottontail,train,ENA24
+ENA_787,eastern_cottontail,test,ENA24
+ENA_8410,eastern_cottontail,val,ENA24
+ENA_708,eastern_cottontail,train,ENA24
+ENA_762,eastern_cottontail,train,ENA24
+ENA_8400,eastern_cottontail,train,ENA24
+ENA_2958,striped_skunk,train,ENA24
+ENA_3161,striped_skunk,train,ENA24
+ENA_3095,striped_skunk,test,ENA24
+ENA_3195,striped_skunk,train,ENA24
+ENA_3107,striped_skunk,train,ENA24
+ENA_3178,striped_skunk,val,ENA24
+ENA_3247,striped_skunk,train,ENA24
+ENA_3212,striped_skunk,train,ENA24
+ENA_3038,striped_skunk,val,ENA24
+ENA_3056,striped_skunk,train,ENA24
+ENA_3112,striped_skunk,train,ENA24
+ENA_3070,striped_skunk,train,ENA24
+ENA_2986,striped_skunk,train,ENA24
+ENA_3240,striped_skunk,test,ENA24
+ENA_2988,striped_skunk,train,ENA24
+ENA_3121,striped_skunk,train,ENA24
+ENA_2982,striped_skunk,train,ENA24
+ENA_3207,striped_skunk,train,ENA24
+ENA_3220,striped_skunk,train,ENA24
+ENA_3234,striped_skunk,train,ENA24
+ENA_3039,striped_skunk,val,ENA24
+ENA_3223,striped_skunk,train,ENA24
+ENA_2999,striped_skunk,val,ENA24
+ENA_3054,striped_skunk,train,ENA24
+ENA_2992,striped_skunk,test,ENA24
+ENA_2991,striped_skunk,train,ENA24
+ENA_3080,striped_skunk,train,ENA24
+ENA_3168,striped_skunk,train,ENA24
+ENA_3020,striped_skunk,train,ENA24
+ENA_3086,striped_skunk,test,ENA24
+ENA_2977,striped_skunk,train,ENA24
+ENA_3176,striped_skunk,train,ENA24
+ENA_3252,striped_skunk,test,ENA24
+ENA_3230,striped_skunk,train,ENA24
+ENA_3122,striped_skunk,val,ENA24
+ENA_3389,red_fox,test,ENA24
+ENA_3359,red_fox,train,ENA24
+ENA_3602,red_fox,val,ENA24
+ENA_3626,red_fox,train,ENA24
+ENA_3416,red_fox,test,ENA24
+ENA_3378,red_fox,val,ENA24
+ENA_3391,red_fox,train,ENA24
+ENA_3461,red_fox,train,ENA24
+ENA_3321,red_fox,test,ENA24
+ENA_3603,red_fox,val,ENA24
+ENA_3590,red_fox,train,ENA24
+ENA_3409,red_fox,val,ENA24
+ENA_3493,red_fox,train,ENA24
+ENA_3417,red_fox,train,ENA24
+ENA_3644,red_fox,train,ENA24
+ENA_3291,red_fox,test,ENA24
+ENA_3258,red_fox,train,ENA24
+ENA_3577,red_fox,train,ENA24
+ENA_3547,red_fox,train,ENA24
+ENA_3305,red_fox,train,ENA24
+ENA_3534,red_fox,train,ENA24
+ENA_3365,red_fox,train,ENA24
+ENA_3518,red_fox,train,ENA24
+ENA_3434,red_fox,train,ENA24
+ENA_3289,red_fox,train,ENA24
+ENA_3381,red_fox,train,ENA24
+ENA_3448,red_fox,train,ENA24
+ENA_3401,red_fox,train,ENA24
+ENA_3334,red_fox,train,ENA24
+ENA_3483,red_fox,train,ENA24
+ENA_3537,red_fox,train,ENA24
+ENA_3620,red_fox,train,ENA24
+ENA_3410,red_fox,val,ENA24
+ENA_3572,red_fox,train,ENA24
+ENA_3594,red_fox,test,ENA24
+ENA_625,eastern_fox_squirrel,train,ENA24
+ENA_356,eastern_fox_squirrel,train,ENA24
+ENA_638,eastern_fox_squirrel,test,ENA24
+ENA_508,eastern_fox_squirrel,train,ENA24
+ENA_406,eastern_fox_squirrel,train,ENA24
+ENA_421,eastern_fox_squirrel,train,ENA24
+ENA_490,eastern_fox_squirrel,train,ENA24
+ENA_412,eastern_fox_squirrel,test,ENA24
+ENA_407,eastern_fox_squirrel,val,ENA24
+ENA_432,eastern_fox_squirrel,val,ENA24
+ENA_494,eastern_fox_squirrel,train,ENA24
+ENA_499,eastern_fox_squirrel,train,ENA24
+ENA_665,eastern_fox_squirrel,train,ENA24
+ENA_461,eastern_fox_squirrel,train,ENA24
+ENA_530,eastern_fox_squirrel,val,ENA24
+ENA_458,eastern_fox_squirrel,test,ENA24
+ENA_680,eastern_fox_squirrel,train,ENA24
+ENA_613,eastern_fox_squirrel,train,ENA24
+ENA_605,eastern_fox_squirrel,train,ENA24
+ENA_482,eastern_fox_squirrel,test,ENA24
+ENA_378,eastern_fox_squirrel,train,ENA24
+ENA_400,eastern_fox_squirrel,train,ENA24
+ENA_571,eastern_fox_squirrel,test,ENA24
+ENA_496,eastern_fox_squirrel,train,ENA24
+ENA_374,eastern_fox_squirrel,val,ENA24
+ENA_353,eastern_fox_squirrel,train,ENA24
+ENA_525,eastern_fox_squirrel,train,ENA24
+ENA_419,eastern_fox_squirrel,train,ENA24
+ENA_682,eastern_fox_squirrel,train,ENA24
+ENA_489,eastern_fox_squirrel,train,ENA24
+ENA_435,eastern_fox_squirrel,train,ENA24
+ENA_581,eastern_fox_squirrel,val,ENA24
+ENA_637,eastern_fox_squirrel,train,ENA24
+ENA_573,eastern_fox_squirrel,train,ENA24
+ENA_642,eastern_fox_squirrel,train,ENA24
+ENA_3691,northern_raccoon,train,ENA24
+ENA_3744,northern_raccoon,val,ENA24
+ENA_3725,northern_raccoon,val,ENA24
+ENA_3763,northern_raccoon,train,ENA24
+ENA_3972,northern_raccoon,train,ENA24
+ENA_3705,northern_raccoon,train,ENA24
+ENA_3879,northern_raccoon,train,ENA24
+ENA_3975,northern_raccoon,train,ENA24
+ENA_3762,northern_raccoon,train,ENA24
+ENA_3911,northern_raccoon,test,ENA24
+ENA_3752,northern_raccoon,val,ENA24
+ENA_3708,northern_raccoon,train,ENA24
+ENA_3847,northern_raccoon,train,ENA24
+ENA_3876,northern_raccoon,train,ENA24
+ENA_3707,northern_raccoon,train,ENA24
+ENA_3873,northern_raccoon,train,ENA24
+ENA_3795,northern_raccoon,val,ENA24
+ENA_3816,northern_raccoon,train,ENA24
+ENA_3739,northern_raccoon,train,ENA24
+ENA_3871,northern_raccoon,train,ENA24
+ENA_3899,northern_raccoon,train,ENA24
+ENA_3766,northern_raccoon,test,ENA24
+ENA_3809,northern_raccoon,train,ENA24
+ENA_3771,northern_raccoon,train,ENA24
+ENA_3778,northern_raccoon,train,ENA24
+ENA_3902,northern_raccoon,train,ENA24
+ENA_3699,northern_raccoon,test,ENA24
+ENA_3779,northern_raccoon,train,ENA24
+ENA_3860,northern_raccoon,train,ENA24
+ENA_3901,northern_raccoon,test,ENA24
+ENA_3826,northern_raccoon,test,ENA24
+ENA_3768,northern_raccoon,train,ENA24
+ENA_3742,northern_raccoon,train,ENA24
+ENA_3886,northern_raccoon,val,ENA24
+ENA_3706,northern_raccoon,train,ENA24
+ENA_4572,grey_fox,test,ENA24
+ENA_4444,grey_fox,train,ENA24
+ENA_4432,grey_fox,train,ENA24
+ENA_4567,grey_fox,test,ENA24
+ENA_4511,grey_fox,train,ENA24
+ENA_4487,grey_fox,train,ENA24
+ENA_4743,grey_fox,train,ENA24
+ENA_4447,grey_fox,train,ENA24
+ENA_4445,grey_fox,test,ENA24
+ENA_4342,grey_fox,train,ENA24
+ENA_4671,grey_fox,train,ENA24
+ENA_4428,grey_fox,train,ENA24
+ENA_4536,grey_fox,val,ENA24
+ENA_4500,grey_fox,train,ENA24
+ENA_4473,grey_fox,train,ENA24
+ENA_4365,grey_fox,val,ENA24
+ENA_4731,grey_fox,val,ENA24
+ENA_4662,grey_fox,test,ENA24
+ENA_4592,grey_fox,train,ENA24
+ENA_4683,grey_fox,train,ENA24
+ENA_4606,grey_fox,train,ENA24
+ENA_4501,grey_fox,train,ENA24
+ENA_4344,grey_fox,train,ENA24
+ENA_4389,grey_fox,train,ENA24
+ENA_4464,grey_fox,train,ENA24
+ENA_4421,grey_fox,val,ENA24
+ENA_4630,grey_fox,val,ENA24
+ENA_4466,grey_fox,train,ENA24
+ENA_4349,grey_fox,train,ENA24
+ENA_4385,grey_fox,test,ENA24
+ENA_4638,grey_fox,train,ENA24
+ENA_4554,grey_fox,train,ENA24
+ENA_4508,grey_fox,train,ENA24
+ENA_4709,grey_fox,train,ENA24
+ENA_4738,grey_fox,train,ENA24
+ENA_4980,horse,train,ENA24
+ENA_5052,horse,train,ENA24
+ENA_4977,horse,train,ENA24
+ENA_4926,horse,val,ENA24
+ENA_4924,horse,train,ENA24
+ENA_4972,horse,train,ENA24
+ENA_5392,domestic_dog,train,ENA24
+ENA_5508,domestic_dog,train,ENA24
+ENA_5656,domestic_dog,train,ENA24
+ENA_5395,domestic_dog,train,ENA24
+ENA_5377,domestic_dog,train,ENA24
+ENA_5299,domestic_dog,train,ENA24
+ENA_5533,domestic_dog,train,ENA24
+ENA_5692,domestic_dog,train,ENA24
+ENA_5720,domestic_dog,train,ENA24
+ENA_5769,domestic_dog,train,ENA24
+ENA_5415,domestic_dog,train,ENA24
+ENA_5569,domestic_dog,train,ENA24
+ENA_5545,domestic_dog,train,ENA24
+ENA_5790,domestic_dog,train,ENA24
+ENA_5302,domestic_dog,test,ENA24
+ENA_5618,domestic_dog,test,ENA24
+ENA_5579,domestic_dog,test,ENA24
+ENA_5255,domestic_dog,val,ENA24
+ENA_5773,domestic_dog,train,ENA24
+ENA_5165,domestic_dog,train,ENA24
+ENA_5374,domestic_dog,test,ENA24
+ENA_5622,domestic_dog,train,ENA24
+ENA_5778,domestic_dog,val,ENA24
+ENA_5747,domestic_dog,test,ENA24
+ENA_5733,domestic_dog,train,ENA24
+ENA_5431,domestic_dog,train,ENA24
+ENA_5174,domestic_dog,train,ENA24
+ENA_5324,domestic_dog,train,ENA24
+ENA_5787,domestic_dog,train,ENA24
+ENA_5401,domestic_dog,val,ENA24
+ENA_5314,domestic_dog,val,ENA24
+ENA_5285,domestic_dog,train,ENA24
+ENA_5232,domestic_dog,train,ENA24
+ENA_5095,domestic_dog,val,ENA24
+ENA_7813,american_crow,test,ENA24
+ENA_8022,american_crow,val,ENA24
+ENA_8259,american_crow,train,ENA24
+ENA_8428,american_crow,train,ENA24
+ENA_8712,american_crow,train,ENA24
+ENA_8628,american_crow,train,ENA24
+ENA_7840,american_crow,train,ENA24
+ENA_8239,american_crow,train,ENA24
+ENA_8197,american_crow,train,ENA24
+ENA_8750,american_crow,train,ENA24
+ENA_8484,american_crow,test,ENA24
+ENA_8387,american_crow,train,ENA24
+ENA_7971,american_crow,train,ENA24
+ENA_8577,american_crow,train,ENA24
+ENA_8555,american_crow,train,ENA24
+ENA_8165,american_crow,train,ENA24
+ENA_8279,american_crow,val,ENA24
+ENA_8182,american_crow,test,ENA24
+ENA_8021,american_crow,test,ENA24
+ENA_7917,american_crow,train,ENA24
+ENA_8513,american_crow,train,ENA24
+ENA_8546,american_crow,val,ENA24
+ENA_7771,american_crow,train,ENA24
+ENA_8757,american_crow,train,ENA24
+ENA_8610,american_crow,train,ENA24
+ENA_8723,american_crow,train,ENA24
+ENA_8630,american_crow,train,ENA24
+ENA_8749,american_crow,test,ENA24
+ENA_7875,american_crow,train,ENA24
+ENA_8639,american_crow,val,ENA24
+ENA_8208,american_crow,val,ENA24
+ENA_7996,american_crow,train,ENA24
+ENA_7952,american_crow,train,ENA24
+ENA_8665,american_crow,train,ENA24
+ENA_8554,american_crow,train,ENA24
+ENA_6608,domestic_chicken,val,ENA24
+ENA_6553,domestic_chicken,train,ENA24
+ENA_5892,domestic_chicken,train,ENA24
+ENA_6301,domestic_chicken,train,ENA24
+ENA_6144,domestic_chicken,train,ENA24
+ENA_6540,domestic_chicken,val,ENA24
+ENA_6156,domestic_chicken,test,ENA24
+ENA_6387,domestic_chicken,train,ENA24
+ENA_6522,domestic_chicken,test,ENA24
+ENA_6594,domestic_chicken,train,ENA24
+ENA_6505,domestic_chicken,train,ENA24
+ENA_6184,domestic_chicken,train,ENA24
+ENA_6564,domestic_chicken,test,ENA24
+ENA_6321,domestic_chicken,test,ENA24
+ENA_6299,domestic_chicken,train,ENA24
+ENA_6341,domestic_chicken,train,ENA24
+ENA_6611,domestic_chicken,val,ENA24
+ENA_6574,domestic_chicken,train,ENA24
+ENA_6289,domestic_chicken,train,ENA24
+ENA_6339,domestic_chicken,val,ENA24
+ENA_6519,domestic_chicken,train,ENA24
+ENA_6023,domestic_chicken,train,ENA24
+ENA_6350,domestic_chicken,train,ENA24
+ENA_6285,domestic_chicken,val,ENA24
+ENA_6336,domestic_chicken,train,ENA24
+ENA_6406,domestic_chicken,train,ENA24
+ENA_6390,domestic_chicken,train,ENA24
+ENA_6032,domestic_chicken,train,ENA24
+ENA_6161,domestic_chicken,train,ENA24
+ENA_6176,domestic_chicken,test,ENA24
+ENA_6281,domestic_chicken,train,ENA24
+ENA_6461,domestic_chicken,train,ENA24
+ENA_6178,domestic_chicken,train,ENA24
+ENA_6724,domestic_cat,train,ENA24
+ENA_6647,domestic_cat,train,ENA24
+ENA_6828,domestic_cat,test,ENA24
+ENA_6824,domestic_cat,val,ENA24
+ENA_6784,domestic_cat,train,ENA24
+ENA_6894,domestic_cat,train,ENA24
+ENA_6855,domestic_cat,val,ENA24
+ENA_6646,domestic_cat,train,ENA24
+ENA_6720,domestic_cat,train,ENA24
+ENA_7049,domestic_cat,train,ENA24
+ENA_6831,domestic_cat,train,ENA24
+ENA_6814,domestic_cat,train,ENA24
+ENA_7087,domestic_cat,train,ENA24
+ENA_7017,domestic_cat,train,ENA24
+ENA_6918,domestic_cat,train,ENA24
+ENA_7108,domestic_cat,train,ENA24
+ENA_6975,domestic_cat,train,ENA24
+ENA_6625,domestic_cat,train,ENA24
+ENA_7061,domestic_cat,train,ENA24
+ENA_7073,domestic_cat,test,ENA24
+ENA_7014,domestic_cat,val,ENA24
+ENA_6911,domestic_cat,train,ENA24
+ENA_6809,domestic_cat,train,ENA24
+ENA_6861,domestic_cat,train,ENA24
+ENA_6618,domestic_cat,test,ENA24
+ENA_7106,domestic_cat,train,ENA24
+ENA_6795,domestic_cat,train,ENA24
+ENA_6767,domestic_cat,test,ENA24
+ENA_7008,domestic_cat,train,ENA24
+ENA_7059,domestic_cat,test,ENA24
+ENA_7080,domestic_cat,val,ENA24
+ENA_7050,domestic_cat,train,ENA24
+ENA_6830,domestic_cat,train,ENA24
+ENA_6892,domestic_cat,train,ENA24
+ENA_7395,coyote,train,ENA24
+ENA_7424,coyote,val,ENA24
+ENA_7224,coyote,train,ENA24
+ENA_7364,coyote,train,ENA24
+ENA_7252,coyote,train,ENA24
+ENA_7337,coyote,train,ENA24
+ENA_7363,coyote,test,ENA24
+ENA_7123,coyote,train,ENA24
+ENA_7313,coyote,train,ENA24
+ENA_7285,coyote,val,ENA24
+ENA_7321,coyote,train,ENA24
+ENA_7195,coyote,train,ENA24
+ENA_7353,coyote,train,ENA24
+ENA_7175,coyote,train,ENA24
+ENA_7434,coyote,test,ENA24
+ENA_7389,coyote,test,ENA24
+ENA_7122,coyote,train,ENA24
+ENA_7315,coyote,train,ENA24
+ENA_7419,coyote,val,ENA24
+ENA_7404,coyote,train,ENA24
+ENA_7151,coyote,train,ENA24
+ENA_7333,coyote,train,ENA24
+ENA_7180,coyote,train,ENA24
+ENA_7350,coyote,train,ENA24
+ENA_7204,coyote,train,ENA24
+ENA_7134,coyote,train,ENA24
+ENA_7246,coyote,test,ENA24
+ENA_7308,coyote,train,ENA24
+ENA_7280,coyote,train,ENA24
+ENA_7219,coyote,val,ENA24
+ENA_7346,coyote,train,ENA24
+ENA_7255,coyote,val,ENA24
+ENA_7329,coyote,train,ENA24
+ENA_7242,coyote,test,ENA24
+ENA_7150,coyote,train,ENA24
+ENA_7687,bobcat,test,ENA24
+ENA_7450,bobcat,train,ENA24
+ENA_7723,bobcat,val,ENA24
+ENA_7468,bobcat,train,ENA24
+ENA_7625,bobcat,train,ENA24
+ENA_7560,bobcat,train,ENA24
+ENA_7478,bobcat,test,ENA24
+ENA_7461,bobcat,train,ENA24
+ENA_7456,bobcat,train,ENA24
+ENA_7572,bobcat,train,ENA24
+ENA_7548,bobcat,val,ENA24
+ENA_7451,bobcat,train,ENA24
+ENA_7766,bobcat,val,ENA24
+ENA_7524,bobcat,train,ENA24
+ENA_7568,bobcat,train,ENA24
+ENA_7508,bobcat,train,ENA24
+ENA_7689,bobcat,val,ENA24
+ENA_7502,bobcat,train,ENA24
+ENA_7735,bobcat,train,ENA24
+ENA_7557,bobcat,train,ENA24
+ENA_7685,bobcat,test,ENA24
+ENA_7577,bobcat,train,ENA24
+ENA_7634,bobcat,train,ENA24
+ENA_7531,bobcat,train,ENA24
+ENA_7757,bobcat,train,ENA24
+ENA_7529,bobcat,test,ENA24
+ENA_7605,bobcat,train,ENA24
+ENA_7499,bobcat,train,ENA24
+ENA_7743,bobcat,val,ENA24
+ENA_7454,bobcat,train,ENA24
+ENA_7741,bobcat,train,ENA24
+ENA_7638,bobcat,train,ENA24
+ENA_7649,bobcat,train,ENA24
+ENA_7547,bobcat,train,ENA24
+ENA_7481,bobcat,test,ENA24
+ENA_9396,american_black_bear,train,ENA24
+ENA_9497,american_black_bear,test,ENA24
+ENA_9640,american_black_bear,train,ENA24
+ENA_9432,american_black_bear,train,ENA24
+ENA_9033,american_black_bear,train,ENA24
+ENA_8889,american_black_bear,train,ENA24
+ENA_9503,american_black_bear,val,ENA24
+ENA_9581,american_black_bear,train,ENA24
+ENA_9093,american_black_bear,train,ENA24
+ENA_9660,american_black_bear,train,ENA24
+ENA_9490,american_black_bear,val,ENA24
+ENA_9404,american_black_bear,train,ENA24
+ENA_9614,american_black_bear,test,ENA24
+ENA_8908,american_black_bear,train,ENA24
+ENA_9605,american_black_bear,train,ENA24
+ENA_9368,american_black_bear,val,ENA24
+ENA_9591,american_black_bear,train,ENA24
+ENA_8826,american_black_bear,train,ENA24
+ENA_9140,american_black_bear,test,ENA24
+ENA_9334,american_black_bear,train,ENA24
+ENA_9225,american_black_bear,test,ENA24
+ENA_9467,american_black_bear,train,ENA24
+ENA_9164,american_black_bear,train,ENA24
+ENA_8855,american_black_bear,val,ENA24
+ENA_9306,american_black_bear,train,ENA24
+ENA_9453,american_black_bear,train,ENA24
+ENA_9134,american_black_bear,train,ENA24
+ENA_8796,american_black_bear,train,ENA24
+ENA_9659,american_black_bear,val,ENA24
+ENA_9217,american_black_bear,test,ENA24
+ENA_9632,american_black_bear,train,ENA24
+ENA_9289,american_black_bear,train,ENA24
+ENA_8893,american_black_bear,train,ENA24
+ENA_9230,american_black_bear,train,ENA24
+ENA_9155,american_black_bear,train,ENA24
+KRU_KRU_S1_47_1_35,plains_zebra,train,Snapshot Kruger
+KRU_KRU_S1_22_1_61,plains_zebra,train,Snapshot Kruger
+KRU_KRU_S1_5_1_171,plains_zebra,val,Snapshot Kruger
+KRU_KRU_S1_1_1_52,plains_zebra,train,Snapshot Kruger
+KRU_KRU_S1_21_1_44,plains_zebra,train,Snapshot Kruger
+KRU_KRU_S1_1_1_59,plains_zebra,val,Snapshot Kruger
+KRU_KRU_S1_5_1_177,plains_zebra,test,Snapshot Kruger
+KRU_KRU_S1_34_1_75,plains_zebra,train,Snapshot Kruger
+KRU_KRU_S1_5_1_129,plains_zebra,val,Snapshot Kruger
+KRU_KRU_S1_14_1_285,plains_zebra,train,Snapshot Kruger
+KRU_KRU_S1_45_1_319,plains_zebra,train,Snapshot Kruger
+KRU_KRU_S1_34_1_78,plains_zebra,train,Snapshot Kruger
+KRU_KRU_S1_24_1_28,plains_zebra,train,Snapshot Kruger
+KRU_KRU_S1_22_1_62,plains_zebra,test,Snapshot Kruger
+KRU_KRU_S1_6_1_46,plains_zebra,train,Snapshot Kruger
+KRU_KRU_S1_44_1_28,plains_zebra,train,Snapshot Kruger
+KRU_KRU_S1_6_1_19,plains_zebra,test,Snapshot Kruger
+KRU_KRU_S1_17_1_37,plains_zebra,train,Snapshot Kruger
+KRU_KRU_S1_11_1_50,plains_zebra,train,Snapshot Kruger
+KRU_KRU_S1_1_1_31,plains_zebra,train,Snapshot Kruger
+KRU_KRU_S1_14_1_286,plains_zebra,train,Snapshot Kruger
+KRU_KRU_S1_21_1_50,plains_zebra,val,Snapshot Kruger
+KRU_KRU_S1_5_1_136,plains_zebra,train,Snapshot Kruger
+KRU_KRU_S1_6_1_48,plains_zebra,train,Snapshot Kruger
+KRU_KRU_S1_4_1_14,plains_zebra,test,Snapshot Kruger
+KRU_KRU_S1_6_1_34,plains_zebra,train,Snapshot Kruger
+KRU_KRU_S1_17_1_55,plains_zebra,train,Snapshot Kruger
+KRU_KRU_S1_17_1_41,plains_zebra,train,Snapshot Kruger
+KRU_KRU_S1_1_1_41,warthog,train,Snapshot Kruger
+KRU_KRU_S1_5_1_132,warthog,train,Snapshot Kruger
+KRU_KRU_S1_29_1_41,warthog,train,Snapshot Kruger
+KRU_KRU_S1_2_1_53,warthog,train,Snapshot Kruger
+KRU_KRU_S1_5_1_64,warthog,train,Snapshot Kruger
+KRU_KRU_S1_22_1_47,warthog,test,Snapshot Kruger
+KRU_KRU_S1_41_1_13,warthog,train,Snapshot Kruger
+KRU_KRU_S1_23_1_40,warthog,train,Snapshot Kruger
+KRU_KRU_S1_29_1_5,warthog,train,Snapshot Kruger
+KRU_KRU_S1_18_1_12,warthog,train,Snapshot Kruger
+KRU_KRU_S1_48_1_29,warthog,train,Snapshot Kruger
+KRU_KRU_S1_27_1_114,warthog,test,Snapshot Kruger
+KRU_KRU_S1_5_1_135,warthog,val,Snapshot Kruger
+KRU_KRU_S1_48_1_43,warthog,train,Snapshot Kruger
+KRU_KRU_S1_23_1_46,warthog,train,Snapshot Kruger
+KRU_KRU_S1_1_1_13,warthog,train,Snapshot Kruger
+KRU_KRU_S1_5_1_133,warthog,val,Snapshot Kruger
+KRU_KRU_S1_11_1_40,warthog,train,Snapshot Kruger
+KRU_KRU_S1_1_1_42,warthog,train,Snapshot Kruger
+KRU_KRU_S1_11_1_51,warthog,train,Snapshot Kruger
+KRU_KRU_S1_5_1_138,warthog,train,Snapshot Kruger
+KRU_KRU_S1_23_1_35,warthog,val,Snapshot Kruger
+KRU_KRU_S1_45_1_321,warthog,test,Snapshot Kruger
+KRU_KRU_S1_5_1_181,warthog,test,Snapshot Kruger
+KRU_KRU_S1_23_1_48,warthog,val,Snapshot Kruger
+KRU_KRU_S1_2_1_26,warthog,train,Snapshot Kruger
+KRU_KRU_S1_5_1_174,warthog,train,Snapshot Kruger
+KRU_KRU_S1_41_1_6,warthog,train,Snapshot Kruger
+KRU_KRU_S1_6_1_62,african_buffalo,train,Snapshot Kruger
+KRU_KRU_S1_10_1_4,african_buffalo,train,Snapshot Kruger
+KRU_KRU_S1_15_1_7,african_buffalo,train,Snapshot Kruger
+KRU_KRU_S1_29_1_13,african_buffalo,val,Snapshot Kruger
+KRU_KRU_S1_23_1_28,african_buffalo,train,Snapshot Kruger
+KRU_KRU_S1_6_1_56,african_buffalo,train,Snapshot Kruger
+KRU_KRU_S1_24_1_20,african_buffalo,val,Snapshot Kruger
+KRU_KRU_S1_35_1_36,african_buffalo,test,Snapshot Kruger
+KRU_KRU_S1_7_1_79,african_buffalo,val,Snapshot Kruger
+KRU_KRU_S1_6_1_17,african_buffalo,test,Snapshot Kruger
+KRU_KRU_S1_7_1_33,african_buffalo,train,Snapshot Kruger
+KRU_KRU_S1_7_1_74,african_buffalo,train,Snapshot Kruger
+KRU_KRU_S1_7_1_71,african_buffalo,train,Snapshot Kruger
+KRU_KRU_S1_6_1_14,african_buffalo,test,Snapshot Kruger
+KRU_KRU_S1_6_1_59,african_buffalo,train,Snapshot Kruger
+KRU_KRU_S1_7_1_83,african_buffalo,train,Snapshot Kruger
+KRU_KRU_S1_6_1_12,african_buffalo,train,Snapshot Kruger
+KRU_KRU_S1_6_1_15,african_buffalo,train,Snapshot Kruger
+KRU_KRU_S1_6_1_63,african_buffalo,train,Snapshot Kruger
+KRU_KRU_S1_25_1_5,african_buffalo,train,Snapshot Kruger
+KRU_KRU_S1_7_1_89,african_buffalo,val,Snapshot Kruger
+KRU_KRU_S1_24_1_21,african_buffalo,train,Snapshot Kruger
+KRU_KRU_S1_23_1_29,african_buffalo,train,Snapshot Kruger
+KRU_KRU_S1_2_1_15,african_buffalo,train,Snapshot Kruger
+KRU_KRU_S1_23_1_24,african_buffalo,train,Snapshot Kruger
+KRU_KRU_S1_45_1_311,african_buffalo,test,Snapshot Kruger
+KRU_KRU_S1_7_1_70,african_buffalo,train,Snapshot Kruger
+KRU_KRU_S1_7_1_86,african_buffalo,train,Snapshot Kruger
+KRU_KRU_S1_42_1_61,greater_kudu,train,Snapshot Kruger
+KRU_KRU_S1_42_1_62,greater_kudu,train,Snapshot Kruger
+KRU_KRU_S1_42_1_75,greater_kudu,train,Snapshot Kruger
+KRU_KRU_S1_7_1_191,greater_kudu,train,Snapshot Kruger
+KRU_KRU_S1_45_1_322,greater_kudu,train,Snapshot Kruger
+KRU_KRU_S1_22_1_27,greater_kudu,train,Snapshot Kruger
+KRU_KRU_S1_8_1_448,greater_kudu,val,Snapshot Kruger
+KRU_KRU_S1_6_1_32,greater_kudu,val,Snapshot Kruger
+KRU_KRU_S1_7_1_192,greater_kudu,val,Snapshot Kruger
+KRU_KRU_S1_49_1_83,greater_kudu,test,Snapshot Kruger
+KRU_KRU_S1_7_1_107,greater_kudu,train,Snapshot Kruger
+KRU_KRU_S1_29_1_40,greater_kudu,train,Snapshot Kruger
+KRU_KRU_S1_1_1_55,greater_kudu,train,Snapshot Kruger
+KRU_KRU_S1_17_1_16,greater_kudu,train,Snapshot Kruger
+KRU_KRU_S1_7_1_19,greater_kudu,train,Snapshot Kruger
+KRU_KRU_S1_17_1_35,greater_kudu,train,Snapshot Kruger
+KRU_KRU_S1_9_1_41,greater_kudu,train,Snapshot Kruger
+KRU_KRU_S1_11_1_88,greater_kudu,train,Snapshot Kruger
+KRU_KRU_S1_7_1_39,greater_kudu,train,Snapshot Kruger
+KRU_KRU_S1_1_1_34,greater_kudu,train,Snapshot Kruger
+KRU_KRU_S1_5_1_68,greater_kudu,train,Snapshot Kruger
+KRU_KRU_S1_7_1_87,greater_kudu,train,Snapshot Kruger
+KRU_KRU_S1_1_1_47,greater_kudu,train,Snapshot Kruger
+KRU_KRU_S1_1_1_56,greater_kudu,train,Snapshot Kruger
+KRU_KRU_S1_45_1_299,greater_kudu,test,Snapshot Kruger
+KRU_KRU_S1_8_1_348,greater_kudu,test,Snapshot Kruger
+KRU_KRU_S1_4_1_15,greater_kudu,test,Snapshot Kruger
+KRU_KRU_S1_7_1_193,greater_kudu,val,Snapshot Kruger
+KRU_KRU_S1_49_1_123,chacma_baboon,val,Snapshot Kruger
+KRU_KRU_S1_7_1_163,chacma_baboon,train,Snapshot Kruger
+KRU_KRU_S1_8_1_378,chacma_baboon,train,Snapshot Kruger
+KRU_KRU_S1_8_1_18,chacma_baboon,train,Snapshot Kruger
+KRU_KRU_S1_49_1_94,chacma_baboon,val,Snapshot Kruger
+KRU_KRU_S1_2_1_36,chacma_baboon,train,Snapshot Kruger
+KRU_KRU_S1_1_1_57,chacma_baboon,val,Snapshot Kruger
+KRU_KRU_S1_7_1_130,chacma_baboon,train,Snapshot Kruger
+KRU_KRU_S1_49_1_43,chacma_baboon,train,Snapshot Kruger
+KRU_KRU_S1_8_1_401,chacma_baboon,train,Snapshot Kruger
+KRU_KRU_S1_7_1_9,chacma_baboon,train,Snapshot Kruger
+KRU_KRU_S1_49_1_93,chacma_baboon,train,Snapshot Kruger
+KRU_KRU_S1_49_1_44,chacma_baboon,train,Snapshot Kruger
+KRU_KRU_S1_47_1_79,chacma_baboon,train,Snapshot Kruger
+KRU_KRU_S1_1_1_58,chacma_baboon,train,Snapshot Kruger
+KRU_KRU_S1_9_1_36,chacma_baboon,train,Snapshot Kruger
+KRU_KRU_S1_7_1_8,chacma_baboon,train,Snapshot Kruger
+KRU_KRU_S1_7_1_11,chacma_baboon,train,Snapshot Kruger
+KRU_KRU_S1_49_1_92,chacma_baboon,test,Snapshot Kruger
+KRU_KRU_S1_8_1_402,chacma_baboon,train,Snapshot Kruger
+KRU_KRU_S1_48_1_22,chacma_baboon,train,Snapshot Kruger
+KRU_KRU_S1_49_1_119,chacma_baboon,train,Snapshot Kruger
+KRU_KRU_S1_49_1_61,chacma_baboon,test,Snapshot Kruger
+KRU_KRU_S1_8_1_351,chacma_baboon,val,Snapshot Kruger
+KRU_KRU_S1_2_1_23,chacma_baboon,train,Snapshot Kruger
+KRU_KRU_S1_8_1_17,chacma_baboon,test,Snapshot Kruger
+KRU_KRU_S1_47_1_57,chacma_baboon,train,Snapshot Kruger
+KRU_KRU_S1_7_1_144,chacma_baboon,test,Snapshot Kruger
+KRU_KRU_S1_10_1_8,african_elephant,train,Snapshot Kruger
+KRU_KRU_S1_13_1_7,african_elephant,test,Snapshot Kruger
+KRU_KRU_S1_11_1_131,african_elephant,train,Snapshot Kruger
+KRU_KRU_S1_27_1_80,african_elephant,train,Snapshot Kruger
+KRU_KRU_S1_21_1_35,african_elephant,val,Snapshot Kruger
+KRU_KRU_S1_46_1_13,african_elephant,train,Snapshot Kruger
+KRU_KRU_S1_45_1_325,african_elephant,train,Snapshot Kruger
+KRU_KRU_S1_46_1_7,african_elephant,train,Snapshot Kruger
+KRU_KRU_S1_13_1_25,african_elephant,val,Snapshot Kruger
+KRU_KRU_S1_27_1_30,african_elephant,train,Snapshot Kruger
+KRU_KRU_S1_2_1_63,african_elephant,train,Snapshot Kruger
+KRU_KRU_S1_21_1_59,african_elephant,train,Snapshot Kruger
+KRU_KRU_S1_21_1_56,african_elephant,val,Snapshot Kruger
+KRU_KRU_S1_17_1_7,african_elephant,train,Snapshot Kruger
+KRU_KRU_S1_42_1_5,african_elephant,train,Snapshot Kruger
+KRU_KRU_S1_21_1_38,african_elephant,train,Snapshot Kruger
+KRU_KRU_S1_17_1_9,african_elephant,train,Snapshot Kruger
+KRU_KRU_S1_29_1_6,african_elephant,train,Snapshot Kruger
+KRU_KRU_S1_8_1_420,african_elephant,train,Snapshot Kruger
+KRU_KRU_S1_10_1_11,african_elephant,train,Snapshot Kruger
+KRU_KRU_S1_46_1_16,african_elephant,train,Snapshot Kruger
+KRU_KRU_S1_11_1_104,african_elephant,train,Snapshot Kruger
+KRU_KRU_S1_13_1_16,african_elephant,val,Snapshot Kruger
+KRU_KRU_S1_47_1_11,african_elephant,test,Snapshot Kruger
+KRU_KRU_S1_13_1_19,african_elephant,test,Snapshot Kruger
+KRU_KRU_S1_17_1_10,african_elephant,train,Snapshot Kruger
+KRU_KRU_S1_47_1_74,african_elephant,train,Snapshot Kruger
+KRU_KRU_S1_10_1_7,african_elephant,test,Snapshot Kruger
+KRU_KRU_S1_48_1_46,waterbuck,train,Snapshot Kruger
+KRU_KRU_S1_49_1_82,waterbuck,train,Snapshot Kruger
+KRU_KRU_S1_48_1_8,waterbuck,train,Snapshot Kruger
+KRU_KRU_S1_42_1_73,waterbuck,test,Snapshot Kruger
+KRU_KRU_S1_43_1_20,waterbuck,train,Snapshot Kruger
+KRU_KRU_S1_10_1_24,waterbuck,train,Snapshot Kruger
+KRU_KRU_S1_49_1_70,waterbuck,val,Snapshot Kruger
+KRU_KRU_S1_49_1_81,waterbuck,train,Snapshot Kruger
+KRU_KRU_S1_7_1_197,waterbuck,val,Snapshot Kruger
+KRU_KRU_S1_7_1_138,waterbuck,train,Snapshot Kruger
+KRU_KRU_S1_8_1_388,waterbuck,train,Snapshot Kruger
+KRU_KRU_S1_48_1_35,waterbuck,train,Snapshot Kruger
+KRU_KRU_S1_11_1_141,waterbuck,train,Snapshot Kruger
+KRU_KRU_S1_48_1_19,waterbuck,test,Snapshot Kruger
+KRU_KRU_S1_7_1_198,waterbuck,train,Snapshot Kruger
+KRU_KRU_S1_7_1_14,waterbuck,val,Snapshot Kruger
+KRU_KRU_S1_7_1_24,waterbuck,train,Snapshot Kruger
+KRU_KRU_S1_11_1_20,waterbuck,train,Snapshot Kruger
+KRU_KRU_S1_7_1_195,waterbuck,train,Snapshot Kruger
+KRU_KRU_S1_48_1_33,waterbuck,train,Snapshot Kruger
+KRU_KRU_S1_49_1_100,waterbuck,train,Snapshot Kruger
+KRU_KRU_S1_7_1_13,waterbuck,train,Snapshot Kruger
+KRU_KRU_S1_9_1_8,waterbuck,train,Snapshot Kruger
+KRU_KRU_S1_7_1_200,waterbuck,test,Snapshot Kruger
+KRU_KRU_S1_7_1_84,waterbuck,val,Snapshot Kruger
+KRU_KRU_S1_42_1_65,waterbuck,train,Snapshot Kruger
+KRU_KRU_S1_48_1_18,waterbuck,train,Snapshot Kruger
+KRU_KRU_S1_7_1_21,waterbuck,test,Snapshot Kruger
+KRU_KRU_S1_7_1_65,spotted_hyena,train,Snapshot Kruger
+KRU_KRU_S1_42_1_16,spotted_hyena,val,Snapshot Kruger
+KRU_KRU_S1_27_1_107,spotted_hyena,test,Snapshot Kruger
+KRU_KRU_S1_42_1_25,spotted_hyena,train,Snapshot Kruger
+KRU_KRU_S1_25_1_2,spotted_hyena,train,Snapshot Kruger
+KRU_KRU_S1_17_1_6,spotted_hyena,train,Snapshot Kruger
+KRU_KRU_S1_17_1_47,spotted_hyena,test,Snapshot Kruger
+KRU_KRU_S1_27_1_76,spotted_hyena,train,Snapshot Kruger
+KRU_KRU_S1_42_1_31,spotted_hyena,train,Snapshot Kruger
+KRU_KRU_S1_42_1_30,spotted_hyena,train,Snapshot Kruger
+KRU_KRU_S1_42_1_55,spotted_hyena,test,Snapshot Kruger
+KRU_KRU_S1_42_1_77,spotted_hyena,train,Snapshot Kruger
+KRU_KRU_S1_42_1_27,spotted_hyena,train,Snapshot Kruger
+KRU_KRU_S1_48_1_7,spotted_hyena,train,Snapshot Kruger
+KRU_KRU_S1_7_1_22,spotted_hyena,val,Snapshot Kruger
+KRU_KRU_S1_8_1_393,spotted_hyena,train,Snapshot Kruger
+KRU_KRU_S1_7_1_136,spotted_hyena,train,Snapshot Kruger
+KRU_KRU_S1_42_1_17,spotted_hyena,train,Snapshot Kruger
+KRU_KRU_S1_42_1_52,spotted_hyena,train,Snapshot Kruger
+KRU_KRU_S1_9_1_34,spotted_hyena,train,Snapshot Kruger
+KRU_KRU_S1_42_1_9,spotted_hyena,train,Snapshot Kruger
+KRU_KRU_S1_42_1_11,spotted_hyena,val,Snapshot Kruger
+KRU_KRU_S1_23_1_14,spotted_hyena,test,Snapshot Kruger
+KRU_KRU_S1_42_1_22,spotted_hyena,val,Snapshot Kruger
+KRU_KRU_S1_7_1_47,spotted_hyena,train,Snapshot Kruger
+KRU_KRU_S1_42_1_21,spotted_hyena,train,Snapshot Kruger
+KRU_KRU_S1_48_1_30,spotted_hyena,train,Snapshot Kruger
+KRU_KRU_S1_17_1_32,spotted_hyena,train,Snapshot Kruger
+KRU_KRU_S1_7_1_165,giraffe,val,Snapshot Kruger
+KRU_KRU_S1_21_1_49,giraffe,train,Snapshot Kruger
+KRU_KRU_S1_34_1_85,giraffe,train,Snapshot Kruger
+KRU_KRU_S1_34_1_127,giraffe,train,Snapshot Kruger
+KRU_KRU_S1_7_1_186,giraffe,test,Snapshot Kruger
+KRU_KRU_S1_34_1_118,giraffe,train,Snapshot Kruger
+KRU_KRU_S1_21_1_30,giraffe,val,Snapshot Kruger
+KRU_KRU_S1_22_1_35,giraffe,val,Snapshot Kruger
+KRU_KRU_S1_34_1_114,giraffe,train,Snapshot Kruger
+KRU_KRU_S1_6_1_5,giraffe,train,Snapshot Kruger
+KRU_KRU_S1_7_1_164,giraffe,train,Snapshot Kruger
+KRU_KRU_S1_20_1_40,giraffe,train,Snapshot Kruger
+KRU_KRU_S1_34_1_120,giraffe,train,Snapshot Kruger
+KRU_KRU_S1_7_1_45,giraffe,test,Snapshot Kruger
+KRU_KRU_S1_7_1_63,giraffe,test,Snapshot Kruger
+KRU_KRU_S1_34_1_106,giraffe,train,Snapshot Kruger
+KRU_KRU_S1_34_1_96,giraffe,train,Snapshot Kruger
+KRU_KRU_S1_43_1_7,giraffe,train,Snapshot Kruger
+KRU_KRU_S1_34_1_86,giraffe,train,Snapshot Kruger
+KRU_KRU_S1_34_1_121,giraffe,val,Snapshot Kruger
+KRU_KRU_S1_34_1_107,giraffe,train,Snapshot Kruger
+KRU_KRU_S1_7_1_55,giraffe,train,Snapshot Kruger
+KRU_KRU_S1_34_1_98,giraffe,train,Snapshot Kruger
+KRU_KRU_S1_7_1_188,giraffe,train,Snapshot Kruger
+KRU_KRU_S1_34_1_115,giraffe,test,Snapshot Kruger
+KRU_KRU_S1_5_1_65,giraffe,train,Snapshot Kruger
+KRU_KRU_S1_34_1_111,giraffe,train,Snapshot Kruger
+KRU_KRU_S1_34_1_105,giraffe,train,Snapshot Kruger
+KRU_KRU_S1_49_1_73,impala,test,Snapshot Kruger
+KRU_KRU_S1_19_1_58,impala,train,Snapshot Kruger
+KRU_KRU_S1_34_1_19,impala,train,Snapshot Kruger
+KRU_KRU_S1_49_1_89,impala,test,Snapshot Kruger
+KRU_KRU_S1_5_1_60,impala,train,Snapshot Kruger
+KRU_KRU_S1_7_1_184,impala,train,Snapshot Kruger
+KRU_KRU_S1_49_1_28,impala,test,Snapshot Kruger
+KRU_KRU_S1_5_1_47,impala,train,Snapshot Kruger
+KRU_KRU_S1_9_1_26,impala,val,Snapshot Kruger
+KRU_KRU_S1_13_1_37,impala,train,Snapshot Kruger
+KRU_KRU_S1_7_1_100,impala,val,Snapshot Kruger
+KRU_KRU_S1_16_1_49,impala,val,Snapshot Kruger
+KRU_KRU_S1_49_1_65,impala,train,Snapshot Kruger
+KRU_KRU_S1_48_1_50,impala,train,Snapshot Kruger
+KRU_KRU_S1_49_1_76,impala,train,Snapshot Kruger
+KRU_KRU_S1_22_1_29,impala,train,Snapshot Kruger
+KRU_KRU_S1_5_1_51,impala,train,Snapshot Kruger
+KRU_KRU_S1_7_1_58,impala,train,Snapshot Kruger
+KRU_KRU_S1_11_1_115,impala,train,Snapshot Kruger
+KRU_KRU_S1_9_1_18,impala,train,Snapshot Kruger
+KRU_KRU_S1_7_1_116,impala,train,Snapshot Kruger
+KRU_KRU_S1_5_1_62,impala,train,Snapshot Kruger
+KRU_KRU_S1_16_1_12,impala,train,Snapshot Kruger
+KRU_KRU_S1_34_1_6,impala,train,Snapshot Kruger
+KRU_KRU_S1_7_1_62,impala,val,Snapshot Kruger
+KRU_KRU_S1_5_1_14,impala,train,Snapshot Kruger
+KRU_KRU_S1_7_1_23,impala,train,Snapshot Kruger
+KRU_KRU_S1_5_1_98,impala,test,Snapshot Kruger
+KRU_KRU_S1_11_1_11,hippopotamus,test,Snapshot Kruger
+KRU_KRU_S1_11_1_49,hippopotamus,train,Snapshot Kruger
+KRU_KRU_S1_11_1_75,hippopotamus,val,Snapshot Kruger
+KRU_KRU_S1_47_1_47,hippopotamus,train,Snapshot Kruger
+KRU_KRU_S1_11_1_136,hippopotamus,train,Snapshot Kruger
+KRU_KRU_S1_11_1_87,hippopotamus,train,Snapshot Kruger
+KRU_KRU_S1_27_1_93,hippopotamus,test,Snapshot Kruger
+KRU_KRU_S1_34_1_94,hippopotamus,train,Snapshot Kruger
+KRU_KRU_S1_11_1_128,hippopotamus,train,Snapshot Kruger
+KRU_KRU_S1_11_1_106,hippopotamus,train,Snapshot Kruger
+KRU_KRU_S1_11_1_72,hippopotamus,train,Snapshot Kruger
+KRU_KRU_S1_11_1_15,hippopotamus,val,Snapshot Kruger
+KRU_KRU_S1_11_1_9,hippopotamus,train,Snapshot Kruger
+KRU_KRU_S1_11_1_101,hippopotamus,train,Snapshot Kruger
+KRU_KRU_S1_27_1_87,hippopotamus,val,Snapshot Kruger
+KRU_KRU_S1_11_1_121,hippopotamus,test,Snapshot Kruger
+KRU_KRU_S1_11_1_71,hippopotamus,train,Snapshot Kruger
+KRU_KRU_S1_43_1_5,hippopotamus,train,Snapshot Kruger
+KRU_KRU_S1_27_1_94,hippopotamus,train,Snapshot Kruger
+KRU_KRU_S1_9_1_31,hippopotamus,test,Snapshot Kruger
+KRU_KRU_S1_8_1_12,hippopotamus,train,Snapshot Kruger
+KRU_KRU_S1_8_1_13,hippopotamus,val,Snapshot Kruger
+KRU_KRU_S1_11_1_95,hippopotamus,train,Snapshot Kruger
+KRU_KRU_S1_11_1_117,hippopotamus,train,Snapshot Kruger
+KRU_KRU_S1_48_1_24,hippopotamus,train,Snapshot Kruger
+KRU_KRU_S1_11_1_98,hippopotamus,train,Snapshot Kruger
+KRU_KRU_S1_11_1_143,hippopotamus,train,Snapshot Kruger
+KRU_KRU_S1_11_1_74,hippopotamus,train,Snapshot Kruger
+KRU_KRU_S1_22_1_15,blue_wildebeest,train,Snapshot Kruger
+KRU_KRU_S1_22_1_60,blue_wildebeest,test,Snapshot Kruger
+KRU_KRU_S1_22_1_66,blue_wildebeest,val,Snapshot Kruger
+KRU_KRU_S1_21_1_41,blue_wildebeest,test,Snapshot Kruger
+KRU_KRU_S1_22_1_65,blue_wildebeest,train,Snapshot Kruger
+KRU_KRU_S1_19_1_55,blue_wildebeest,train,Snapshot Kruger
+KRU_KRU_S1_22_1_59,blue_wildebeest,train,Snapshot Kruger
+KRU_KRU_S1_22_1_69,blue_wildebeest,train,Snapshot Kruger
+KRU_KRU_S1_19_1_53,blue_wildebeest,train,Snapshot Kruger
+KRU_KRU_S1_20_1_23,blue_wildebeest,train,Snapshot Kruger
+KRU_KRU_S1_19_1_52,blue_wildebeest,train,Snapshot Kruger
+KRU_KRU_S1_19_1_57,blue_wildebeest,train,Snapshot Kruger
+KRU_KRU_S1_19_1_62,blue_wildebeest,train,Snapshot Kruger
+KRU_KRU_S1_22_1_54,blue_wildebeest,train,Snapshot Kruger
+KRU_KRU_S1_11_1_17,blue_wildebeest,test,Snapshot Kruger
+KRU_KRU_S1_22_1_57,blue_wildebeest,train,Snapshot Kruger
+KRU_KRU_S1_22_1_53,blue_wildebeest,val,Snapshot Kruger
+KRU_KRU_S1_27_1_111,african_hare,train,Snapshot Kruger
+KRU_KRU_S1_47_1_10,african_hare,train,Snapshot Kruger
+KRU_KRU_S1_20_1_38,african_hare,test,Snapshot Kruger
+KRU_KRU_S1_11_1_114,african_hare,val,Snapshot Kruger
+KRU_KRU_S1_25_1_13,african_hare,train,Snapshot Kruger
+KRU_KRU_S1_27_1_100,african_hare,val,Snapshot Kruger
+KRU_KRU_S1_47_1_62,african_hare,train,Snapshot Kruger
+KRU_KRU_S1_47_1_70,african_hare,train,Snapshot Kruger
+KRU_KRU_S1_45_1_317,african_hare,val,Snapshot Kruger
+KRU_KRU_S1_2_1_32,african_hare,train,Snapshot Kruger
+KRU_KRU_S1_42_1_36,african_hare,train,Snapshot Kruger
+KRU_KRU_S1_47_1_44,african_hare,test,Snapshot Kruger
+KRU_KRU_S1_43_1_17,african_hare,train,Snapshot Kruger
+KRU_KRU_S1_27_1_112,african_hare,train,Snapshot Kruger
+KRU_KRU_S1_48_1_56,african_hare,train,Snapshot Kruger
+KRU_KRU_S1_27_1_13,african_hare,train,Snapshot Kruger
+KRU_KRU_S1_2_1_49,african_hare,train,Snapshot Kruger
+KRU_KRU_S1_42_1_74,african_hare,train,Snapshot Kruger
+KRU_KRU_S1_2_1_33,african_hare,train,Snapshot Kruger
+KRU_KRU_S1_27_1_71,african_hare,train,Snapshot Kruger
+KRU_KRU_S1_2_1_12,african_hare,train,Snapshot Kruger
+KRU_KRU_S1_47_1_31,african_hare,train,Snapshot Kruger
+KRU_KRU_S1_2_1_21,african_hare,val,Snapshot Kruger
+KRU_KRU_S1_47_1_76,african_hare,train,Snapshot Kruger
+KRU_KRU_S1_2_1_38,african_hare,train,Snapshot Kruger
+KRU_KRU_S1_47_1_64,african_hare,test,Snapshot Kruger
+KRU_KRU_S1_2_1_47,african_hare,train,Snapshot Kruger
+KRU_KRU_S1_11_1_129,african_hare,test,Snapshot Kruger
+KRU_KRU_S1_49_1_47,dik_dik,val,Snapshot Kruger
+KRU_KRU_S1_6_1_66,dik_dik,train,Snapshot Kruger
+KRU_KRU_S1_5_1_185,dik_dik,train,Snapshot Kruger
+KRU_KRU_S1_7_1_160,dik_dik,val,Snapshot Kruger
+KRU_KRU_S1_9_1_37,dik_dik,train,Snapshot Kruger
+KRU_KRU_S1_8_1_9,dik_dik,train,Snapshot Kruger
+KRU_KRU_S1_5_1_9,dik_dik,train,Snapshot Kruger
+KRU_KRU_S1_18_1_4,dik_dik,val,Snapshot Kruger
+KRU_KRU_S1_30_1_8,dik_dik,train,Snapshot Kruger
+KRU_KRU_S1_11_1_140,dik_dik,test,Snapshot Kruger
+KRU_KRU_S1_5_1_143,dik_dik,train,Snapshot Kruger
+KRU_KRU_S1_25_1_9,dik_dik,train,Snapshot Kruger
+KRU_KRU_S1_27_1_83,dik_dik,train,Snapshot Kruger
+KRU_KRU_S1_45_1_331,dik_dik,train,Snapshot Kruger
+KRU_KRU_S1_22_1_14,dik_dik,test,Snapshot Kruger
+KRU_KRU_S1_5_1_67,dik_dik,train,Snapshot Kruger
+KRU_KRU_S1_41_1_18,dik_dik,train,Snapshot Kruger
+KRU_KRU_S1_14_1_251,dik_dik,test,Snapshot Kruger
+KRU_KRU_S1_25_1_11,dik_dik,train,Snapshot Kruger
+KRU_KRU_S1_49_1_84,steenbok,val,Snapshot Kruger
+KRU_KRU_S1_18_1_11,steenbok,train,Snapshot Kruger
+KRU_KRU_S1_30_1_16,steenbok,train,Snapshot Kruger
+KRU_KRU_S1_45_1_318,steenbok,train,Snapshot Kruger
+KRU_KRU_S1_5_1_144,steenbok,train,Snapshot Kruger
+KRU_KRU_S1_14_1_287,steenbok,train,Snapshot Kruger
+KRU_KRU_S1_34_1_46,steenbok,train,Snapshot Kruger
+KRU_KRU_S1_2_1_20,steenbok,train,Snapshot Kruger
+KRU_KRU_S1_20_1_32,steenbok,train,Snapshot Kruger
+KRU_KRU_S1_20_1_43,steenbok,train,Snapshot Kruger
+KRU_KRU_S1_49_1_7,steenbok,train,Snapshot Kruger
+KRU_KRU_S1_43_1_16,steenbok,test,Snapshot Kruger
+KRU_KRU_S1_42_1_18,steenbok,train,Snapshot Kruger
+KRU_KRU_S1_18_1_15,steenbok,train,Snapshot Kruger
+KRU_KRU_S1_34_1_55,steenbok,train,Snapshot Kruger
+KRU_KRU_S1_20_1_42,steenbok,val,Snapshot Kruger
+KRU_KRU_S1_18_1_9,steenbok,train,Snapshot Kruger
+KRU_KRU_S1_5_1_141,steenbok,train,Snapshot Kruger
+KRU_KRU_S1_14_1_253,steenbok,test,Snapshot Kruger
+KRU_KRU_S1_14_1_284,steenbok,train,Snapshot Kruger
+KRU_KRU_S1_17_1_17,steenbok,test,Snapshot Kruger
+KRU_KRU_S1_30_1_5,steenbok,train,Snapshot Kruger
+KRU_KRU_S1_18_1_5,steenbok,train,Snapshot Kruger
+KRU_KRU_S1_41_1_9,steenbok,val,Snapshot Kruger
+KRU_KRU_S1_5_1_142,steenbok,test,Snapshot Kruger
+KRU_KRU_S1_8_1_350,steenbok,val,Snapshot Kruger
+KRU_KRU_S1_20_1_27,steenbok,train,Snapshot Kruger
+KRU_KRU_S1_48_1_21,steenbok,train,Snapshot Kruger

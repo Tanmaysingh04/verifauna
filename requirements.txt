@@ -1,0 +1,21 @@
+# Demo and training (developed on Python 3.14, torch 2.10, Apple Silicon)
+torch>=2.2
+torchvision>=0.17
+timm>=1.0
+numpy
+pillow
+opencv-python
+scikit-learn
+scikit-fuzzy>=0.5
+scipy
+matplotlib
+requests
+tqdm
+fastapi
+uvicorn
+python-multipart
+# MegaDetector runtime and weights loader
+speciesnet>=5.0
+# only needed for the scripts in experiments/
+pybioclip>=2.1
+open_clip_torch>=3.0
